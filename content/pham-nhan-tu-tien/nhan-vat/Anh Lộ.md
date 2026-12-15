@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 858-879#Chương 877 — Thương Lộ Bộ|Ch.877]], [[Chương 858-879#Chương 878 — Ngũ Quỷ Tỏa Thần Đại Pháp|Ch.878]]
+6 chương: [[Chương 858-879#Chương 877 — Thương Lộ Bộ|Ch.877]], [[Chương 858-879#Chương 878 — Ngũ Quỷ Tỏa Thần Đại Pháp|Ch.878]], [[Chương 880-900#Chương 880 — Lòng Mang Tâm Sự|Ch.880]], [[Chương 880-900#Chương 882 — Viên Thứu|Ch.882]], [[Chương 880-900#Chương 884 — Trú Địa|Ch.884]], [[Chương 880-900#Chương 889 — Cự Phúc|Ch.889]]
 %%tu-dong-ket-thuc%%

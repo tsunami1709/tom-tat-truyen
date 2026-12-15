@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 858-879#Chương 877 — Thương Lộ Bộ|Ch.877]]
+2 chương: [[Chương 858-879#Chương 877 — Thương Lộ Bộ|Ch.877]], [[Chương 880-900#Chương 888 — Nguy Cơ|Ch.888]]
 %%tu-dong-ket-thuc%%

@@ -9,6 +9,8 @@ title: "Thuật ngữ — Phàm Nhân Tu Tiên"
 - [[Cấm Thần Thuật]] — Cấm chế Hàn Lập hạ trên Mộ Phái Linh.
 - [[Huyết Ảnh Độn]] — Độn thuật bảo mệnh Hàn Lập dùng để thoát thân.
 - [[Huyền Âm Đại Pháp]] — Công pháp có thuật biến hóa mà đệ nhị Nguyên Anh của Hàn Lập tu luyện.
+- [[Huyễn Hóa Chi Thuật]] — Thuật tạo hư ảnh đánh lừa đối thủ của thánh nữ.
+- [[Lôi Độn]] — Độn thuật dùng đôi cánh lôi điện, né xa trong chớp mắt.
 - [[Minh Thanh Linh Mục]] — Đồng thuật của Hàn Lập, nhìn thấu cấm chế và vật ẩn giấu.
 - [[Ngũ Quỷ Tỏa Thần Đại Pháp]] — Bí thuật phong tạm sát khí nhưng phong luôn 7–8 phần tu vi.
 - [[Phong Hồn Chú]] — Độc chú phong ấn thần hồn mà Nam Cung Uyển đang trúng.
@@ -18,16 +20,22 @@ title: "Thuật ngữ — Phàm Nhân Tu Tiên"
 - [[Thông Bảo Quyết]] — Công pháp ôn dưỡng Thông Thiên Linh Bảo trong cơ thể, cần để khu sử Hư Thiên Đỉnh. Có 3 tầng ứng với Nguyên Anh trung kỳ, hậu kỳ và Hóa Thần.
 - [[Điên Phượng Bồi Nguyên Công]] — Song tu công pháp: tu nhanh gấp 3, không hậu họa, nhưng đánh nhau kém; bên nam hưởng lợi nhiều hơn.
 - [[Đại Canh Kiếm Trận]] — Kiếm trận từng đánh nát Âm La Phiến.
+- [[Đại Ngũ Hành Cầm Tiên Thủ]] — Thần thông của Hô đại tiên sư.
 
 ## Tài liệu & linh vật
 
 - [[Canh Tinh]] — Tài liệu luyện khí quý, dùng để luyện Nguyên Anh Khôi Lỗi.
 - [[Cửu Khúc Linh Sâm]] — Linh dược quý Hàn Lập cất giữ, dự định dùng giúp Mộ Phái Linh kết anh.
+- [[Hàn Tuyết Ngô Công]] — Linh trùng rết của Hàn Lập, phun hàn khí đóng băng.
+- [[Hạo Nguyên Đan]] — Đan dược quý giúp Kết Đan đột phá; mỗi viên áp chế được Khổ Độc khoảng 1 ngày, trị giá vài ngàn linh thạch.
 - [[Hỏa Thiềm Thú]] — Yêu thú có yêu đan (Hỏa Thiềm Đan) làm yếu Phong Hồn Chú.
+- [[Khổ Độc]] — Kịch độc thuộc Thập Tuyệt Độc, linh lực bức độc cũng bị nhiễm ngược.
+- [[Kim Diễm Thạch]] — Đá nửa trong suốt có ngọn lửa vàng bên trong, tài liệu quan trọng để luyện Thất Diễm Phiến bản mô phỏng; Thiên Nam đã tuyệt tích.
 - [[Kim Lôi Trúc]] — Linh trúc sinh Tịch Tà Thần Lôi, nguyên liệu bộ phi kiếm của Hàn Lập.
 - [[Lục Dực Sương Công]] — Linh trùng Hàn Lập nuôi để tăng tốc độ và lấy hàn khí.
 - [[Ma Tủy Toản]] — Tinh thể kết ở trận nhãn đầy ma khí, tài liệu luyện chí bảo ma đạo.
 - [[Phệ Kim Trùng]] — Linh trùng Hàn Lập nuôi; người Đột Ngột cũng có.
+- [[Viên Thứu]] — Yêu cầm nhị cấp đầu vượn thân chim, tiếng rú làm choáng, rất thù dai.
 - [[Vạn Niên Linh Dịch]] — Linh dịch quý giúp hồi phục; cần để giải phong Ngũ Quỷ Tỏa Thần Đại Pháp.
 
 ## Pháp bảo
@@ -36,8 +44,11 @@ title: "Thuật ngữ — Phàm Nhân Tu Tiên"
 - [[Hư Thiên Đỉnh]] — Thông Thiên Linh Bảo của Hàn Lập; khu sử cần Kiềm Lam Băng Diễm và Thông Bảo Quyết.
 - [[Nguyên Anh Khôi Lỗi]] — Khôi lỗi thượng cổ cấp Nguyên Anh, luyện bằng Canh Tinh.
 - [[Thanh Trúc Phong Vân Kiếm]] — Bộ phi kiếm luyện từ Kim Lôi Trúc của Hàn Lập.
+- [[Thánh đỉnh]] — Cổ đỉnh của Thiên Lan Thánh Nữ, hình dạng và hoa văn giống hệt Hư Thiên Đỉnh.
 - [[Thông Thiên Linh Bảo]] — Cấp bảo vật rất cao; cần công pháp riêng (Thông Bảo Quyết) để ôn dưỡng.
+- [[Thông linh chi bảo]] — Cấp bảo vật mà thánh nữ cho rằng Hư Thiên Đỉnh là bản mô phỏng của nó.
 - [[Thất Diễm Phiến]] — Quạt hỏa thuộc tính; bản của Thần Quân cắt từ 81 xuống 31 loại linh vật nên chỉ đáng gọi Tam Diễm Phiến.
+- [[Tuyết Tinh Châu]] — Bảo châu băng thuộc tính tạo hàn vụ; Hàn Lập thu được sau vụ tu sĩ Đại Tấn.
 - [[Âm La Phiến]] — Ma bảo hình quạt; hút ma khí để khôi phục.
 
 ## Khác
@@ -45,6 +56,8 @@ title: "Thuật ngữ — Phàm Nhân Tu Tiên"
 - [[Cổ Ma]] — Ma vật từ Ma giới; có loại “thánh tổ” nguyên thủy và loại yêu tộc tu ma rồi phi thăng.
 - [[Khai Linh Nhật]] — Ngày lễ 20 năm 1 lần ở Thiên Lan Thánh Điện, đưa trẻ có linh căn tới.
 - [[Tam đại tu sĩ]] — Ba tu sĩ mạnh nhất Thiên Nam: Chí Dương Thượng Nhân, Ngụy Vô Nhai, Hợp Hoan lão ma.
+- [[Thiên Lan Thánh Thú]] — Thánh thú của Thiên Lan Thánh Điện (đồ án Ngưu Thủ Giao Thân); phân thân giáng xuống thân yêu thú để truy lùng kẻ địch.
+- [[Xá lợi tử]] — Thứ ngưng kết khi tu Phật môn; là điều kiện để tu pháp môn giải sát khí (theo Thần Quân).
 - [[Đại Tuyền Qua]] — Xoáy nước khổng lồ ở Thất Linh Đảo, là trận nhãn của 1 phong ấn thượng cổ; dưới đáy là vô biên ma khí.
 - [[Đệ nhị Nguyên Anh]] — Nguyên Anh thứ hai Hàn Lập luyện từ Mộc linh anh, cao 1 tấc, màu xanh đen.
 

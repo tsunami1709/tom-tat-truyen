@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 858-879#Chương 859 — Uy Đan|Ch.859]], [[Chương 858-879#Chương 870 — Vô Biên Ma Khí|Ch.870]], [[Chương 858-879#Chương 872 — Ma Khí Chi Uyên|Ch.872]], [[Chương 858-879#Chương 873 — Đắc Linh Đảo|Ch.873]]
+5 chương: [[Chương 858-879#Chương 859 — Uy Đan|Ch.859]], [[Chương 858-879#Chương 870 — Vô Biên Ma Khí|Ch.870]], [[Chương 858-879#Chương 872 — Ma Khí Chi Uyên|Ch.872]], [[Chương 858-879#Chương 873 — Đắc Linh Đảo|Ch.873]], [[Chương 880-900#Chương 890 — Kim Diễm Thạch|Ch.890]]
 %%tu-dong-ket-thuc%%

@@ -22,16 +22,14 @@
   }
 }
 
-// Từ khóa (nhân vật / thuật ngữ / địa danh) trông như chữ thường, chỉ có gạch chấm mờ
+// Từ khóa (nhân vật / thuật ngữ / địa danh) trông y hệt chữ thường
 html.doc-tron article :is(a[data-slug*="/thuat-ngu/"], a[data-slug*="/nhan-vat/"], a[data-slug*="/dia-danh/"]) {
   color: inherit;
   background: none;
   font-weight: inherit;
   padding: 0;
   border-radius: 0;
-  text-decoration: underline dotted;
-  text-decoration-color: color-mix(in srgb, var(--gray) 45%, transparent);
-  text-underline-offset: 3px;
+  text-decoration: none;
   -webkit-tap-highlight-color: transparent;
 }
 

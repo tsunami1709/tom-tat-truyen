@@ -9,8 +9,12 @@ tags:
 > [!abstract] Tông môn & thế lực
 > Thánh điện trên Thiên Lan thảo nguyên, nơi tổ chức Khai Linh Nhật.
 
+## Diễn biến
+
+- Ch.892: truy lùng “trưởng lão Âm La Tông”.
+
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 858-879#Chương 877 — Thương Lộ Bộ|Ch.877]]
+2 chương: [[Chương 858-879#Chương 877 — Thương Lộ Bộ|Ch.877]], [[Chương 880-900#Chương 892 — Thiên Lan Thánh Nữ|Ch.892]]
 %%tu-dong-ket-thuc%%

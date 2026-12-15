@@ -13,9 +13,11 @@ tags:
 
 - Ch.875: hút ma khí dưới Đại Tuyền Qua, khôi phục hoàn chỉnh.
 - Ch.876, 879: đệ nhị Nguyên Anh cầm phiến để tu luyện.
+- Ch.880–881: dùng ma khí rút nguyên thần Phệ Kim Trùng.
+- Ch.891: hóa ma vân thu sạch pháp bảo của tu sĩ Đại Tấn.
 
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 858-879#Chương 875 — Tu Phiến|Ch.875]], [[Chương 858-879#Chương 876 — Rời Xa|Ch.876]], [[Chương 858-879#Chương 879 — Vô Vọng Chi Tai|Ch.879]]
+8 chương: [[Chương 858-879#Chương 875 — Tu Phiến|Ch.875]], [[Chương 858-879#Chương 876 — Rời Xa|Ch.876]], [[Chương 858-879#Chương 879 — Vô Vọng Chi Tai|Ch.879]], [[Chương 880-900#Chương 880 — Lòng Mang Tâm Sự|Ch.880]], [[Chương 880-900#Chương 881 — Ma Trùng Yêu Thi|Ch.881]], [[Chương 880-900#Chương 882 — Viên Thứu|Ch.882]], [[Chương 880-900#Chương 891 — Xuất Thủ|Ch.891]], [[Chương 880-900#Chương 894 — Dụ Địch|Ch.894]]
 %%tu-dong-ket-thuc%%

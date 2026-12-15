@@ -12,6 +12,8 @@ tags:
 ## Diễn biến
 
 - Ch.879: mỗi lần giải phong tốn 2 giọt Vạn Niên Linh Dịch, được khoảng 1 canh giờ; dùng 5–6 lần ngũ quỷ có thể mất khống chế.
+- Ch.889: Hàn Lập nắm xong khẩu quyết giải phong.
+- Ch.893: giải phong 3 lần khi bị truy đuổi.
 
 ## Xuất hiện ở
 
