@@ -1,0 +1,25 @@
+---
+title: "Nguyên Từ Thần Sơn"
+description: "Thần sơn luyện từ Nguyên Từ Sơn, đi kèm Nguyên Từ Thần Quang."
+nhom: "Pháp bảo"
+aliases:
+  - "Nguyên Từ Sơn"
+  - "Nguyên Từ thần sơn"
+tags:
+  - thuat-ngu
+---
+
+> [!abstract] Pháp bảo
+> Thần sơn luyện từ Nguyên Từ Sơn, đi kèm Nguyên Từ Thần Quang.
+
+## Diễn biến
+
+- Ch.1133: Song Thánh tính dùng Nguyên Từ Sơn phục kích Hàn Lập.
+- Ch.1216–1218: Hàn Lập có được.
+- Ch.1445: diệt Linh Tướng cao giai trong 1 hơi thở.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+18 chương: [[Chương 1101-1150#Chương 1133 — Đã từng quen biết|Ch.1133]], [[Chương 1151-1200#Chương 1155 — Yêu thú chi loạn|Ch.1155]], [[Chương 1151-1200#Chương 1200 — Tinh Cung chi chiến (1)|Ch.1200]], [[Chương 1201-1250#Chương 1205 — Tinh Cung chi chiến (6)|Ch.1205]], [[Chương 1201-1250#Chương 1218 — Ngũ Hành chi lực|Ch.1218]], [[Chương 1201-1250#Chương 1219 — Xích Hồn Phiên|Ch.1219]], [[Chương 1201-1250#Chương 1247 — Tiên Đằng phục sinh|Ch.1247]], [[Chương 1201-1250#Chương 1248 — Huyền Thiên chi bảo|Ch.1248]], [[Chương 1201-1250#Chương 1249 — Mai phục tại hoang đảo|Ch.1249]], [[Chương 1251-1300#Chương 1253 — Tiến giai Hóa Thần|Ch.1253]], [[Chương 1301-1350#Chương 1310 — Lưỡng sắc lôi kiếp|Ch.1310]], [[Chương 1301-1350#Chương 1328 — Man Thú Nhân|Ch.1328]], [[Chương 1351-1400#Chương 1368 — Trùng uy|Ch.1368]], [[Chương 1401-1450#Chương 1404 — Kim Tủy Tinh Trùng và Kim Mẫu San Hô Sa|Ch.1404]], [[Chương 1401-1450#Chương 1405 — Thạch đôn|Ch.1405]], [[Chương 1401-1450#Chương 1445 — Phích lịch diệt địch|Ch.1445]], [[Chương 1451-1500#Chương 1495 — Minh Hà thần nhũ|Ch.1495]], [[Chương 1451-1500#Chương 1500 — Bất ngờ nối tiếp bất ngờ|Ch.1500]]
+%%tu-dong-ket-thuc%%

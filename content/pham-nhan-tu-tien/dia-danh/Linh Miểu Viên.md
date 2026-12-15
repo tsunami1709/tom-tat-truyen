@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 858-879#Chương 863 — Càn Khôn Tháp|Ch.863]]
+2 chương: [[Chương 858-879#Chương 863 — Càn Khôn Tháp|Ch.863]], [[Chương 1201-1250#Chương 1222 — Thiên Cơ điện|Ch.1222]]
 %%tu-dong-ket-thuc%%

@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 858-879#Chương 859 — Uy Đan|Ch.859]], [[Chương 858-879#Chương 873 — Đắc Linh Đảo|Ch.873]], [[Chương 858-879#Chương 877 — Thương Lộ Bộ|Ch.877]]
+5 chương: [[Chương 858-879#Chương 859 — Uy Đan|Ch.859]], [[Chương 858-879#Chương 873 — Đắc Linh Đảo|Ch.873]], [[Chương 858-879#Chương 877 — Thương Lộ Bộ|Ch.877]], [[Chương 1201-1250#Chương 1222 — Thiên Cơ điện|Ch.1222]], [[Chương 1201-1250#Chương 1223 — Vị khách ngoài ý muốn|Ch.1223]]
 %%tu-dong-ket-thuc%%

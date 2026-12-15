@@ -15,9 +15,10 @@ tags:
 
 - Ch.936–940: Hàn Lập giao dịch, bán yêu đan và dược thảo.
 - Ch.949: lão Phú đưa Hàn Lập tới giao dịch hội dưới đất.
+- Ch.1224–1228: các chủ Sán Khổ giao bí thuật luyện giới tử không gian.
 
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-5 chương: [[Chương 901-940#Chương 936 — Thiên Cơ Các|Ch.936]], [[Chương 901-940#Chương 938 — Giao Dịch Hội Dưới Lòng Đất|Ch.938]], [[Chương 901-940#Chương 939 — Giới Tử Không Gian|Ch.939]], [[Chương 901-940#Chương 940 — Không Hẹn Mà Gặp|Ch.940]], [[Chương 941-1000#Chương 949 — Diệu Âm Bảo Kính|Ch.949]]
+8 chương: [[Chương 901-940#Chương 936 — Thiên Cơ Các|Ch.936]], [[Chương 901-940#Chương 938 — Giao Dịch Hội Dưới Lòng Đất|Ch.938]], [[Chương 901-940#Chương 939 — Giới Tử Không Gian|Ch.939]], [[Chương 901-940#Chương 940 — Không Hẹn Mà Gặp|Ch.940]], [[Chương 941-1000#Chương 949 — Diệu Âm Bảo Kính|Ch.949]], [[Chương 1201-1250#Chương 1223 — Vị khách ngoài ý muốn|Ch.1223]], [[Chương 1201-1250#Chương 1224 — Cao nhân Phật Tông|Ch.1224]], [[Chương 1201-1250#Chương 1228 — Nửa đường chặn giết|Ch.1228]]
 %%tu-dong-ket-thuc%%

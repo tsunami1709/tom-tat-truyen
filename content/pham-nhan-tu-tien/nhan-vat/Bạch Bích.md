@@ -1,0 +1,21 @@
+---
+title: "Bạch Bích"
+description: "Thánh tử Thiên Bằng tộc, người thân của Bạch Lôi và Bạch Ngưng."
+nhom: "Thiên Bằng tộc"
+tags:
+  - nhan-vat
+---
+
+> [!abstract] Thiên Bằng tộc
+> Thánh tử Thiên Bằng tộc, người thân của Bạch Lôi và Bạch Ngưng.
+
+## Diễn biến
+
+- Ch.1428: đón Hàn Lập.
+- Ch.1444–1455: cùng Hàn Lập và Lôi Lan đi Địa Uyên, tìm Minh Diễm quả.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+17 chương: [[Chương 1401-1450#Chương 1428 — Thiên Bằng Thánh tử|Ch.1428]], [[Chương 1401-1450#Chương 1436 — Nội dung thí luyện|Ch.1436]], [[Chương 1401-1450#Chương 1437 — Địa Uyên nhất tầng|Ch.1437]], [[Chương 1401-1450#Chương 1438 — Âm chu phong|Ch.1438]], [[Chương 1401-1450#Chương 1439 — Cự linh hoa|Ch.1439]], [[Chương 1401-1450#Chương 1440 — Yêu viên|Ch.1440]], [[Chương 1401-1450#Chương 1441 — Thần bí sơn mạch|Ch.1441]], [[Chương 1401-1450#Chương 1442–1443 — Lục ảnh|Ch.1442–1443]], [[Chương 1401-1450#Chương 1444 — Địa Uyên thâm tằng|Ch.1444]], [[Chương 1401-1450#Chương 1446 — Băng sát chi địa và lời của Vạn Đằng|Ch.1446]], [[Chương 1401-1450#Chương 1447 — Tiểu thú và băng sát|Ch.1447]], [[Chương 1401-1450#Chương 1448 — Băng sát yêu vương|Ch.1448]], [[Chương 1401-1450#Chương 1449 — Tiến giai|Ch.1449]], [[Chương 1401-1450#Chương 1450 — Bích Mộc Yêu|Ch.1450]], [[Chương 1451-1500#Chương 1454 — Hủ Diệp lâm cùng Minh Diễm quả|Ch.1454]], [[Chương 1451-1500#Chương 1455 — Huyết Hà minh châm|Ch.1455]], [[Chương 1451-1500#Chương 1457 — Bỏ chạy|Ch.1457]]
+%%tu-dong-ket-thuc%%

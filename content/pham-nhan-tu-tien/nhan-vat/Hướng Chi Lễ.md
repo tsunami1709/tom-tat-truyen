@@ -15,9 +15,12 @@ tags:
 
 - Ch.958–959: gặp Hàn Lập ở Tàng thư các, chối là người quen cũ.
 - Ch.995–996: bị nữ tử trong phong ấn ở Côn Ngô sơn dùng Huyễn Diệu Thiên Tượng hút đi.
+- Ch.1064: thoát ra, linh hồn mạnh hơn nhờ thân Ngân Lang.
+- Ch.1070: quyết diệt Diệp gia.
+- Ch.1233–1235: gặp lại Hàn Lập, rủ cùng tìm không gian tiết điểm.
 
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 941-1000#Chương 959 — Chuyện Hóa Thần|Ch.959]], [[Chương 941-1000#Chương 975 — Nửa Năm|Ch.975]], [[Chương 941-1000#Chương 995 — Tinh Bi|Ch.995]], [[Chương 941-1000#Chương 996 — Huyễn Diệu Thiên Tượng|Ch.996]]
+19 chương: [[Chương 941-1000#Chương 959 — Chuyện Hóa Thần|Ch.959]], [[Chương 941-1000#Chương 975 — Nửa Năm|Ch.975]], [[Chương 941-1000#Chương 995 — Tinh Bi|Ch.995]], [[Chương 941-1000#Chương 996 — Huyễn Diệu Thiên Tượng|Ch.996]], [[Chương 1051-1100#Chương 1064 — Hắc Động|Ch.1064]], [[Chương 1051-1100#Chương 1065 — Đào Thoát|Ch.1065]], [[Chương 1051-1100#Chương 1066 — Nghịch Linh Thông Đạo|Ch.1066]], [[Chương 1051-1100#Chương 1067 — Phong Linh Đại Pháp|Ch.1067]], [[Chương 1051-1100#Chương 1070 — Thoát Khốn|Ch.1070]], [[Chương 1201-1250#Chương 1233 — Gặp lại Hướng Chi Lễ|Ch.1233]], [[Chương 1201-1250#Chương 1234 — Hợp tác|Ch.1234]], [[Chương 1201-1250#Chương 1235 — Ma Đà Sơn|Ch.1235]], [[Chương 1201-1250#Chương 1236 — Khách tới Ma Cung|Ch.1236]], [[Chương 1201-1250#Chương 1239 — Hàn Lập trao đổi|Ch.1239]], [[Chương 1201-1250#Chương 1240 — Thúy Phong|Ch.1240]], [[Chương 1201-1250#Chương 1241 — Bát Xích Linh và Đề Hồn Thú|Ch.1241]], [[Chương 1251-1300#Chương 1254 — Ngũ Long Hải|Ch.1254]], [[Chương 1251-1300#Chương 1255 — Hải Vụ|Ch.1255]], [[Chương 1251-1300#Chương 1256 — Không gian tiết điểm|Ch.1256]]
 %%tu-dong-ket-thuc%%

@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 858-879#Chương 869 — Thông Bảo Quyết|Ch.869]]
+8 chương: [[Chương 858-879#Chương 869 — Thông Bảo Quyết|Ch.869]], [[Chương 1001-1050#Chương 1028 — Linh Bảo Xuất Thế|Ch.1028]], [[Chương 1001-1050#Chương 1029 — Ma Nhận Nghi Vấn|Ch.1029]], [[Chương 1001-1050#Chương 1031 — Bát Linh Thước|Ch.1031]], [[Chương 1001-1050#Chương 1034 — Cấm Ma Hoàn, Băng Hồn Cốc|Ch.1034]], [[Chương 1001-1050#Chương 1039 — Hắc Phong Kỳ|Ch.1039]], [[Chương 1051-1100#Chương 1069 — Linh Hồn Cắn Nuốt|Ch.1069]], [[Chương 1051-1100#Chương 1099 — Phản Bội|Ch.1099]]
 %%tu-dong-ket-thuc%%

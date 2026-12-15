@@ -20,5 +20,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 880-900#Chương 895 — Cấm Mạt Ngân Tàm|Ch.895]], [[Chương 941-1000#Chương 958 — Lý Sư Điệt|Ch.958]], [[Chương 941-1000#Chương 960 — Mật Phù Cùng Bát Cấp Ác Giao|Ch.960]], [[Chương 941-1000#Chương 986 — Một Kích Phá Pháp|Ch.986]]
+5 chương: [[Chương 880-900#Chương 895 — Cấm Mạt Ngân Tàm|Ch.895]], [[Chương 941-1000#Chương 958 — Lý Sư Điệt|Ch.958]], [[Chương 941-1000#Chương 960 — Mật Phù Cùng Bát Cấp Ác Giao|Ch.960]], [[Chương 941-1000#Chương 986 — Một Kích Phá Pháp|Ch.986]], [[Chương 1001-1050#Chương 1015 — Kim Từ Linh Mộc|Ch.1015]]
 %%tu-dong-ket-thuc%%

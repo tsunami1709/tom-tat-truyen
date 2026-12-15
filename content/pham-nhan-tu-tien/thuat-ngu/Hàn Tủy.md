@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-5 chương: [[Chương 941-1000#Chương 944 — Hàn Tủy|Ch.944]], [[Chương 941-1000#Chương 945 — Hồi Dương Thủy Và Thái Dương Tinh Hỏa|Ch.945]], [[Chương 941-1000#Chương 946 — Hàn Trưởng Lão|Ch.946]], [[Chương 941-1000#Chương 969 — Hàng Thú|Ch.969]], [[Chương 941-1000#Chương 971 — Khách Tới|Ch.971]]
+10 chương: [[Chương 941-1000#Chương 944 — Hàn Tủy|Ch.944]], [[Chương 941-1000#Chương 945 — Hồi Dương Thủy Và Thái Dương Tinh Hỏa|Ch.945]], [[Chương 941-1000#Chương 946 — Hàn Trưởng Lão|Ch.946]], [[Chương 941-1000#Chương 969 — Hàng Thú|Ch.969]], [[Chương 941-1000#Chương 971 — Khách Tới|Ch.971]], [[Chương 1051-1100#Chương 1076 — Băng Thành|Ch.1076]], [[Chương 1051-1100#Chương 1081 — Tam Đại Hàn Diễm|Ch.1081]], [[Chương 1051-1100#Chương 1092 — Tam Đại Yêu Tu|Ch.1092]], [[Chương 1151-1200#Chương 1188 — Liên Hoàn Thiên Lôi|Ch.1188]], [[Chương 1201-1250#Chương 1239 — Hàn Lập trao đổi|Ch.1239]]
 %%tu-dong-ket-thuc%%

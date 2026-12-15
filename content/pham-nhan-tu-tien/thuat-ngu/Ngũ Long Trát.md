@@ -1,0 +1,21 @@
+---
+title: "Ngũ Long Trát"
+description: "Pháp quyết dùng thần niệm phát uy lực."
+nhom: "Công pháp & bí thuật"
+tags:
+  - thuat-ngu
+---
+
+> [!abstract] Công pháp & bí thuật
+> Pháp quyết dùng thần niệm phát uy lực.
+
+## Diễn biến
+
+- Ch.1487: lão giả dạy cho huyết giáp khôi lỗi.
+- Ch.1498: kim giáp khôi lỗi dùng chém xuống.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+6 chương: [[Chương 1451-1500#Chương 1487 — Khống chế|Ch.1487]], [[Chương 1451-1500#Chương 1490 — Ngũ Long Trát|Ch.1490]], [[Chương 1451-1500#Chương 1491 — Kế thoát thân|Ch.1491]], [[Chương 1451-1500#Chương 1498 — Ra tay|Ch.1498]], [[Chương 1451-1500#Chương 1499 — Hỗn chiến|Ch.1499]], [[Chương 1451-1500#Chương 1500 — Bất ngờ nối tiếp bất ngờ|Ch.1500]]
+%%tu-dong-ket-thuc%%

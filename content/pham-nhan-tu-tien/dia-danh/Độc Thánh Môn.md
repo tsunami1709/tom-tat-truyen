@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 941-1000#Chương 967 — Khô Trúc Đảo Lão Nhân|Ch.967]], [[Chương 941-1000#Chương 992 — Tử Vụ, Độc Thánh Môn|Ch.992]], [[Chương 941-1000#Chương 993 — Chia Phần Đan|Ch.993]], [[Chương 941-1000#Chương 996 — Huyễn Diệu Thiên Tượng|Ch.996]], [[Chương 941-1000#Chương 997 — Tứ Tán Chân Nhân|Ch.997]], [[Chương 941-1000#Chương 1000 — Thạch Khôi Lỗi|Ch.1000]]
+12 chương: [[Chương 941-1000#Chương 967 — Khô Trúc Đảo Lão Nhân|Ch.967]], [[Chương 941-1000#Chương 992 — Tử Vụ, Độc Thánh Môn|Ch.992]], [[Chương 941-1000#Chương 993 — Chia Phần Đan|Ch.993]], [[Chương 941-1000#Chương 996 — Huyễn Diệu Thiên Tượng|Ch.996]], [[Chương 941-1000#Chương 997 — Tứ Tán Chân Nhân|Ch.997]], [[Chương 941-1000#Chương 1000 — Thạch Khôi Lỗi|Ch.1000]], [[Chương 1001-1050#Chương 1003 — Quần Ma Ẩn Hiện|Ch.1003]], [[Chương 1001-1050#Chương 1005 — Cự Vật, Cung Điện Và Phá Trận|Ch.1005]], [[Chương 1001-1050#Chương 1009 — Âm Phách Ngưng Hình|Ch.1009]], [[Chương 1001-1050#Chương 1010 — Tu Di Ngũ Hành Bích|Ch.1010]], [[Chương 1001-1050#Chương 1017 — Dung Hồn|Ch.1017]], [[Chương 1001-1050#Chương 1036 — Ngân Nguyệt, Tuyết Linh, Lung Mộng|Ch.1036]]
 %%tu-dong-ket-thuc%%

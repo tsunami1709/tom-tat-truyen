@@ -9,8 +9,13 @@ tags:
 > [!abstract] Công pháp & bí thuật
 > Đôi cánh giúp Hàn Lập di chuyển cực nhanh.
 
+## Diễn biến
+
+- Ch.1176: Phong Lôi Sí bị mất, Đồng tử truyền Hỏa Linh Ti bù lại.
+- Ch.1388: Hàn Lập luyện lại.
+
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 858-879#Chương 867 — Thắng Bại|Ch.867]]
+22 chương: [[Chương 858-879#Chương 867 — Thắng Bại|Ch.867]], [[Chương 1001-1050#Chương 1020 — Đoạt Bảo|Ch.1020]], [[Chương 1001-1050#Chương 1030 — Huyết Đao|Ch.1030]], [[Chương 1001-1050#Chương 1041 — Đánh Lén|Ch.1041]], [[Chương 1051-1100#Chương 1085 — Băng Hải Yêu Ảnh|Ch.1085]], [[Chương 1101-1150#Chương 1136 — Cự cầm|Ch.1136]], [[Chương 1101-1150#Chương 1141 — Chặn giết|Ch.1141]], [[Chương 1101-1150#Chương 1150 — Đoạt bảo|Ch.1150]], [[Chương 1151-1200#Chương 1161 — Côn Bằng chi vũ|Ch.1161]], [[Chương 1151-1200#Chương 1176 — Hỏa Linh Ti và Phá Diệt Pháp Mục|Ch.1176]], [[Chương 1151-1200#Chương 1183 — Ma Hóa|Ch.1183]], [[Chương 1151-1200#Chương 1184 — Thu Anh|Ch.1184]], [[Chương 1201-1250#Chương 1211 — Tinh Cung chi chiến (12)|Ch.1211]], [[Chương 1201-1250#Chương 1230 — Mưu đồ với Âm La Tông|Ch.1230]], [[Chương 1201-1250#Chương 1232 — Ngoài ý muốn|Ch.1232]], [[Chương 1201-1250#Chương 1250 — Long Lân Quả|Ch.1250]], [[Chương 1251-1300#Chương 1251 — Lực áp nhị yêu|Ch.1251]], [[Chương 1301-1350#Chương 1345 — Không gian gió lốc|Ch.1345]], [[Chương 1351-1400#Chương 1367 — Ác chiến sa mạc|Ch.1367]], [[Chương 1351-1400#Chương 1373 — Lục thủ sơ hiện|Ch.1373]], [[Chương 1351-1400#Chương 1388 — Luyện lại Phong Lôi Sí|Ch.1388]], [[Chương 1401-1450#Chương 1410 — Lộ diện|Ch.1410]]
 %%tu-dong-ket-thuc%%

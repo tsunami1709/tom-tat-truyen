@@ -14,9 +14,11 @@ tags:
 ## Diễn biến
 
 - Ch.938–939: Vương trưởng lão cho Hàn Lập xem.
+- Ch.1227–1228: Hàn Lập nhận bí thuật luyện giới tử không gian từ Thiên Cơ Các.
+- Ch.1247: luyện xong ở Trụy Ma Cốc.
 
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 901-940#Chương 938 — Giao Dịch Hội Dưới Lòng Đất|Ch.938]]
+10 chương: [[Chương 901-940#Chương 938 — Giao Dịch Hội Dưới Lòng Đất|Ch.938]], [[Chương 1201-1250#Chương 1222 — Thiên Cơ điện|Ch.1222]], [[Chương 1201-1250#Chương 1223 — Vị khách ngoài ý muốn|Ch.1223]], [[Chương 1201-1250#Chương 1224 — Cao nhân Phật Tông|Ch.1224]], [[Chương 1201-1250#Chương 1225 — Giao Thủ|Ch.1225]], [[Chương 1201-1250#Chương 1227 — Tân Long Ngâm|Ch.1227]], [[Chương 1201-1250#Chương 1228 — Nửa đường chặn giết|Ch.1228]], [[Chương 1201-1250#Chương 1247 — Tiên Đằng phục sinh|Ch.1247]], [[Chương 1251-1300#Chương 1253 — Tiến giai Hóa Thần|Ch.1253]], [[Chương 1251-1300#Chương 1254 — Ngũ Long Hải|Ch.1254]]
 %%tu-dong-ket-thuc%%

@@ -127,7 +127,11 @@ def link_section(text, ents):
 
 
 def chapter_files(base):
-    return sorted(f for f in os.listdir(base) if f.startswith("Chương") and f.endswith(".md"))
+    def key(f):
+        m = re.search(r"\d+", f)
+        return (int(m.group()) if m else 0, f)
+
+    return sorted((f for f in os.listdir(base) if f.startswith("Chương") and f.endswith(".md")), key=key)
 
 
 def process(base):

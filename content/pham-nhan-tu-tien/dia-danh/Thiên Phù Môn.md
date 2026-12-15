@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 941-1000#Chương 957 — Thiên Phù Môn|Ch.957]], [[Chương 941-1000#Chương 961 — Ác Giao|Ch.961]], [[Chương 941-1000#Chương 975 — Nửa Năm|Ch.975]]
+4 chương: [[Chương 941-1000#Chương 957 — Thiên Phù Môn|Ch.957]], [[Chương 941-1000#Chương 961 — Ác Giao|Ch.961]], [[Chương 941-1000#Chương 975 — Nửa Năm|Ch.975]], [[Chương 1251-1300#Chương 1260 — Lục Đinh Thiên Giáp Phù|Ch.1260]]
 %%tu-dong-ket-thuc%%

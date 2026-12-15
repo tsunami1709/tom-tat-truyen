@@ -1,0 +1,21 @@
+---
+title: "Liễu Ngọc"
+description: "Nữ tu Lạc Vân Tông, hay đi cùng Mộ Phái Linh."
+nhom: "Lạc Vân Tông"
+tags:
+  - nhan-vat
+---
+
+> [!abstract] Lạc Vân Tông
+> Nữ tu Lạc Vân Tông, hay đi cùng Mộ Phái Linh.
+
+## Diễn biến
+
+- Ch.1169–1172: vào Trụy Ma Cốc tìm Huyễn Linh Thảo.
+- Ch.1181: kể về Hắc Bào Nhân.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+9 chương: [[Chương 1151-1200#Chương 1169 — Trụy ma dị biến|Ch.1169]], [[Chương 1151-1200#Chương 1170 — An bài|Ch.1170]], [[Chương 1151-1200#Chương 1172 — Bị bắt|Ch.1172]], [[Chương 1151-1200#Chương 1178 — Trở lại Trụy Ma Cốc|Ch.1178]], [[Chương 1151-1200#Chương 1181 — Tái Ngộ Thất Linh Đảo|Ch.1181]], [[Chương 1151-1200#Chương 1184 — Thu Anh|Ch.1184]], [[Chương 1151-1200#Chương 1185 — Trong phủ (An bài môn sự)|Ch.1185]], [[Chương 1201-1250#Chương 1220 — Trùng Kích Hóa Thần Kỳ|Ch.1220]], [[Chương 1201-1250#Chương 1221 — Một lần nữa đi xa|Ch.1221]]
+%%tu-dong-ket-thuc%%

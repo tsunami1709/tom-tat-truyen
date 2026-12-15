@@ -15,9 +15,11 @@ tags:
 
 - Ch.974: tới hoàng cung Đại Tấn, Diệp gia dần tin.
 - Ch.990–995: cùng Diệp gia vào Côn Ngô sơn.
+- Ch.1036: bị truy sát, mất 1 cánh tay.
+- Ch.1045: bị nho sinh Diệp gia buộc tội cấu kết Cổ Ma thánh tổ.
 
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 941-1000#Chương 974 — Quái Nhân|Ch.974]], [[Chương 941-1000#Chương 990 — Thiên Tượng Cự Biến|Ch.990]], [[Chương 941-1000#Chương 992 — Tử Vụ, Độc Thánh Môn|Ch.992]], [[Chương 941-1000#Chương 995 — Tinh Bi|Ch.995]]
+12 chương: [[Chương 941-1000#Chương 974 — Quái Nhân|Ch.974]], [[Chương 941-1000#Chương 990 — Thiên Tượng Cự Biến|Ch.990]], [[Chương 941-1000#Chương 992 — Tử Vụ, Độc Thánh Môn|Ch.992]], [[Chương 941-1000#Chương 995 — Tinh Bi|Ch.995]], [[Chương 1001-1050#Chương 1009 — Âm Phách Ngưng Hình|Ch.1009]], [[Chương 1001-1050#Chương 1010 — Tu Di Ngũ Hành Bích|Ch.1010]], [[Chương 1001-1050#Chương 1016 — Nguyên Sát Thánh Tổ|Ch.1016]], [[Chương 1001-1050#Chương 1036 — Ngân Nguyệt, Tuyết Linh, Lung Mộng|Ch.1036]], [[Chương 1001-1050#Chương 1037 — Cửu Chân Phục Ma Trận|Ch.1037]], [[Chương 1001-1050#Chương 1038 — Ma Hiện|Ch.1038]], [[Chương 1001-1050#Chương 1044 — Phản Bội|Ch.1044]], [[Chương 1001-1050#Chương 1045 — Thôn Anh|Ch.1045]]
 %%tu-dong-ket-thuc%%

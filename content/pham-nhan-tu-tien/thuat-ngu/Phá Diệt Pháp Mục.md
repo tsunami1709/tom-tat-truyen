@@ -1,0 +1,23 @@
+---
+title: "Phá Diệt Pháp Mục"
+description: "Thần thông con mắt, giúp đi qua không gian tiết điểm."
+nhom: "Công pháp & bí thuật"
+aliases:
+  - "Pháp Mục"
+tags:
+  - thuat-ngu
+---
+
+> [!abstract] Công pháp & bí thuật
+> Thần thông con mắt, giúp đi qua không gian tiết điểm.
+
+## Diễn biến
+
+- Ch.1176: Đồng tử nhận xét.
+- Ch.1367: Hàn Lập dùng đánh lão đạo Ảnh tộc.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+7 chương: [[Chương 1151-1200#Chương 1176 — Hỏa Linh Ti và Phá Diệt Pháp Mục|Ch.1176]], [[Chương 1201-1250#Chương 1230 — Mưu đồ với Âm La Tông|Ch.1230]], [[Chương 1301-1350#Chương 1323 — Huyền Thiên Quả Thực|Ch.1323]], [[Chương 1351-1400#Chương 1367 — Ác chiến sa mạc|Ch.1367]], [[Chương 1351-1400#Chương 1380 — Lực áp Hắc Phượng|Ch.1380]], [[Chương 1451-1500#Chương 1481 — Quỷ Nữ|Ch.1481]], [[Chương 1451-1500#Chương 1489 — Mồi|Ch.1489]]
+%%tu-dong-ket-thuc%%

@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 901-940#Chương 926 — Ô Phong Linh|Ch.926]], [[Chương 941-1000#Chương 947 — Đấu Giá Đại Hội|Ch.947]], [[Chương 941-1000#Chương 954 — Bình Sơn Ấn|Ch.954]], [[Chương 941-1000#Chương 955 — Tái Ngộ Cổ Ma|Ch.955]]
+5 chương: [[Chương 901-940#Chương 926 — Ô Phong Linh|Ch.926]], [[Chương 941-1000#Chương 947 — Đấu Giá Đại Hội|Ch.947]], [[Chương 941-1000#Chương 954 — Bình Sơn Ấn|Ch.954]], [[Chương 941-1000#Chương 955 — Tái Ngộ Cổ Ma|Ch.955]], [[Chương 1051-1100#Chương 1057 — Tam Bảo Liên Thủ|Ch.1057]]
 %%tu-dong-ket-thuc%%
