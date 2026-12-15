@@ -1,3 +1,152 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// ===== Chế độ "Đọc trơn" (xem quartz/static/doc-tron.js) =====
+
+.doc-tron-btn {
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: none;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--darkgray);
+  border-radius: 6px;
+
+  &[aria-pressed="true"] {
+    color: var(--secondary);
+    background: var(--highlight);
+  }
+}
+
+// Từ khóa (nhân vật / thuật ngữ / địa danh) trông như chữ thường, chỉ có gạch chấm mờ
+html.doc-tron article :is(a[data-slug*="/thuat-ngu/"], a[data-slug*="/nhan-vat/"], a[data-slug*="/dia-danh/"]) {
+  color: inherit;
+  background: none;
+  font-weight: inherit;
+  padding: 0;
+  border-radius: 0;
+  text-decoration: underline dotted;
+  text-decoration-color: color-mix(in srgb, var(--gray) 45%, transparent);
+  text-underline-offset: 3px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+// Tắt khung xem nhanh khi rê chuột của Quartz trong chế độ này
+html.doc-tron .popover {
+  display: none !important;
+}
+
+html.dt-lock {
+  overflow: hidden;
+}
+
+.dt-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.35);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+
+  &.open {
+    display: flex;
+  }
+}
+
+.dt-sheet {
+  background: var(--light);
+  color: var(--darkgray);
+  width: min(520px, 100%);
+  max-height: 75vh;
+  overflow-y: auto;
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+  padding: 0 1.2rem 1rem;
+  animation: dt-in 0.15s ease-out;
+
+  .dt-head {
+    position: sticky;
+    top: 0;
+    background: var(--light);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.9rem 0 0.4rem;
+    border-bottom: 1px solid var(--lightgray);
+    z-index: 1;
+  }
+
+  .dt-title {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--dark);
+  }
+
+  .dt-close {
+    border: none;
+    background: var(--lightgray);
+    color: var(--dark);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+  }
+
+  .dt-body {
+    font-size: 0.95rem;
+
+    h2 {
+      font-size: 1rem;
+      margin: 1rem 0 0.3rem;
+    }
+
+    ul {
+      margin: 0.3rem 0;
+    }
+
+    .callout {
+      margin: 0.8rem 0;
+    }
+  }
+
+  .dt-full {
+    display: inline-block;
+    margin-top: 0.6rem;
+    font-weight: 600;
+  }
+}
+
+@keyframes dt-in {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+// Điện thoại: khung trượt lên từ dưới
+@media (max-width: 800px) {
+  .dt-overlay {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .dt-sheet {
+    width: 100%;
+    max-height: 70vh;
+    border-radius: 16px 16px 0 0;
+    padding-bottom: calc(1rem + env(safe-area-inset-bottom));
+  }
+}
