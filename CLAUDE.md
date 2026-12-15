@@ -72,3 +72,4 @@ Các nhóm đang dùng:
 ## Tính năng giao diện tự thêm
 
 - Chế độ **đọc trơn** (nút "Aa"): `quartz/static/doc-tron.js` + `quartz/styles/custom.scss`. Script được nạp qua thẻ `<script>` trong `message` của plugin footer (`quartz.config.yaml`). Pop-up chỉ áp dụng cho link tới `nhan-vat/`, `thuat-ngu/`, `dia-danh/`.
+- **Đọc tiếp** (nhớ chỗ đang đọc): `quartz/static/doc-tiep.js` + phần "Đọc tiếp" trong `quartz/styles/custom.scss`. Lưu chương đang đọc trong `localStorage` của trình duyệt (khóa `doc-tiep:<slug truyện>`), hiện ô "Đọc tiếp" ở trang chủ và trang giới thiệu truyện, hiện thông báo khi mở lại đúng file chương. Nạp cùng loader với `doc-tron.js` trong `message` của plugin footer.

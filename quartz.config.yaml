@@ -229,7 +229,7 @@ plugins:
     options:
       links:
         Dựng bằng Quartz: https://quartz.jzhao.xyz
-      message: 'Đây là web tóm tắt truyện cá nhân. Nếu có vấn đề liên quan đến bản quyền, vui lòng liên hệ: <a href="mailto:thangnq53.hrc@gmail.com">thangnq53.hrc@gmail.com</a><script>(function(){if(window.__docTronLoader)return;window.__docTronLoader=1;var a=document.querySelector(".page-title a");var r=(a?a.getAttribute("href"):".").replace(/\/$/,"");var s=document.createElement("script");s.src=r+"/static/doc-tron.js";document.head.appendChild(s)})()</script>'
+      message: 'Đây là web tóm tắt truyện cá nhân. Nếu có vấn đề liên quan đến bản quyền, vui lòng liên hệ: <a href="mailto:thangnq53.hrc@gmail.com">thangnq53.hrc@gmail.com</a><script>(function(){if(window.__docTronLoader)return;window.__docTronLoader=1;var a=document.querySelector(".page-title a");var r=(a?a.getAttribute("href"):".").replace(/\/$/,"");["doc-tron.js","doc-tiep.js"].forEach(function(f){var s=document.createElement("script");s.src=r+"/static/"+f;document.head.appendChild(s)})})()</script>'
     layout:
       position: footer
       priority: 50
