@@ -22,10 +22,10 @@
   }
 
   var ICON =
-    '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">' +
-    '<text x="1" y="17" font-size="15" font-weight="700" font-family="serif" fill="currentColor">A</text>' +
-    '<text x="12" y="17" font-size="11" font-family="serif" fill="currentColor">a</text>' +
-    '<path d="M2 21h20" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2 2"/></svg>'
+    '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">' +
+    '<text x="0" y="18" font-size="19" font-weight="700" font-family="Georgia,serif" fill="currentColor">A</text>' +
+    '<text x="13" y="18" font-size="14" font-weight="700" font-family="Georgia,serif" fill="currentColor">a</text>' +
+    '<path d="M1 22.5h22" stroke="currentColor" stroke-width="1.8" stroke-dasharray="2.5 2"/></svg>'
 
   function addButtons() {
     document.querySelectorAll(".readermode").forEach(function (rm) {

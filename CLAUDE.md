@@ -68,3 +68,7 @@ Các nhóm đang dùng:
 - `title` và `description` **luôn đặt trong ngoặc kép**, vì dấu `:` không có ngoặc sẽ làm build lỗi.
 - Không bịa đặt. Phần giải thích chỉ viết những gì truyện đã nói tới. Chỗ nào chưa rõ thì ghi *"Chưa rõ: ..."*.
 - Spoiler lớn đặt trong callout thu gọn: `> [!warning]- Spoiler`.
+
+## Tính năng giao diện tự thêm
+
+- Chế độ **đọc trơn** (nút "Aa"): `quartz/static/doc-tron.js` + `quartz/styles/custom.scss`. Script được nạp qua thẻ `<script>` trong `message` của plugin footer (`quartz.config.yaml`). Pop-up chỉ áp dụng cho link tới `nhan-vat/`, `thuat-ngu/`, `dia-danh/`.
