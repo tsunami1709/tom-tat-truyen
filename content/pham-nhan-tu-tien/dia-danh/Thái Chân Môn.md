@@ -1,0 +1,16 @@
+---
+title: "Thái Chân Môn"
+description: "Tông môn của Chí Dương; xưa là nhánh của 1 trong 3 đại đạo môn Đại Tấn, trông coi phong ấn ở Thất Linh Đảo."
+nhom: "Tông môn & thế lực"
+tags:
+  - dia-danh
+---
+
+> [!abstract] Tông môn & thế lực
+> Tông môn của Chí Dương; xưa là nhánh của 1 trong 3 đại đạo môn Đại Tấn, trông coi phong ấn ở Thất Linh Đảo.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+3 chương: [[Chương 858-879#Chương 865 — Khách Không Mời|Ch.865]], [[Chương 858-879#Chương 870 — Vô Biên Ma Khí|Ch.870]], [[Chương 858-879#Chương 871 — Thăm Dò Đại Tuyền Qua|Ch.871]]
+%%tu-dong-ket-thuc%%

@@ -1,0 +1,16 @@
+---
+title: "Điên Phượng Bồi Nguyên Công"
+description: "Song tu công pháp: tu nhanh gấp 3, không hậu họa, nhưng đánh nhau kém; bên nam hưởng lợi nhiều hơn."
+nhom: "Công pháp & bí thuật"
+tags:
+  - thuat-ngu
+---
+
+> [!abstract] Công pháp & bí thuật
+> Song tu công pháp: tu nhanh gấp 3, không hậu họa, nhưng đánh nhau kém; bên nam hưởng lợi nhiều hơn.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+3 chương: [[Chương 858-879#Chương 859 — Uy Đan|Ch.859]], [[Chương 858-879#Chương 860 — Thản Ngôn|Ch.860]], [[Chương 858-879#Chương 876 — Rời Xa|Ch.876]]
+%%tu-dong-ket-thuc%%

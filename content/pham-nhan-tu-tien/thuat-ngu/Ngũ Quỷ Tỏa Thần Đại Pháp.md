@@ -1,0 +1,20 @@
+---
+title: "Ngũ Quỷ Tỏa Thần Đại Pháp"
+description: "Bí thuật phong tạm sát khí nhưng phong luôn 7–8 phần tu vi."
+nhom: "Công pháp & bí thuật"
+tags:
+  - thuat-ngu
+---
+
+> [!abstract] Công pháp & bí thuật
+> Bí thuật phong tạm sát khí nhưng phong luôn 7–8 phần tu vi.
+
+## Diễn biến
+
+- Ch.879: mỗi lần giải phong tốn 2 giọt Vạn Niên Linh Dịch, được khoảng 1 canh giờ; dùng 5–6 lần ngũ quỷ có thể mất khống chế.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+2 chương: [[Chương 858-879#Chương 878 — Ngũ Quỷ Tỏa Thần Đại Pháp|Ch.878]], [[Chương 858-879#Chương 879 — Vô Vọng Chi Tai|Ch.879]]
+%%tu-dong-ket-thuc%%

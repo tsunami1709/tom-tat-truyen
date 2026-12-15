@@ -11,11 +11,11 @@ Chào bạn! Đây là nơi tóm tắt **truyện chữ** theo từng đợt ch�
 
 - Mỗi truyện có trang **giới thiệu** và **mục lục tóm tắt**.
 - Chữ có gạch chân/màu là **thuật ngữ** hoặc **nhân vật**: rê chuột (máy tính) để xem nhanh, bấm (điện thoại) để mở trang.
-- Ở trang thuật ngữ, mục **Liên kết ngược** cho biết thuật ngữ đó **xuất hiện ở những chương nào**.
+- Ở trang thuật ngữ, mục **Xuất hiện ở** cho biết thuật ngữ đó **xuất hiện ở những chương nào**; bấm số chương để nhảy tới.
 - Dùng ô **Tìm kiếm** để tìm tên nhân vật, môn phái, cảnh giới…
 
 ## Danh sách truyện
 
 | Truyện | Thể loại | Đã tóm tắt | Trạng thái |
 |---|---|---|---|
-| [[kiem-tam-luc/index\|Kiếm Tâm Lục (truyện mẫu)]] | Tiên hiệp | Chương 1–20 | Đang cập nhật |
+| [[pham-nhan-tu-tien/index\|Phàm Nhân Tu Tiên Truyện (Phần 1)]] | Tiên hiệp | Chương 858–879 | Đang cập nhật |
