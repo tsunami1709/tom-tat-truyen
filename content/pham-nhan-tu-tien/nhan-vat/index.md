@@ -9,15 +9,29 @@ title: "Nhân vật — Phàm Nhân Tu Tiên"
 - [[Anh San]] — Cháu gái Anh Lộ, được giao theo hầu Hàn Lập.
 - [[Thố Mãnh]] — Người của Thương Lộ Bộ, vô tình thấy mặt Hàn Lập trong bụi cây.
 
+## Tu sĩ Đại Tấn
+
+- [[Cam Trì]] — Người Cam gia, nhận ra Hàn Lập nhờ nửa miếng bạch ngọc.
+- [[Cuồng Sa thượng nhân]] — Nguyên Anh áo vàng dùng hồ lô và hoàng sa, cầm đầu trận vây săn Huyễn Diệp vương.
+- [[Cát Thiên Hào]] — Tu sĩ Âm La Tông, đi cùng Thiên Lan Thánh Nữ ở Tấn kinh.
+- [[Cố thống lĩnh]] — Tu sĩ Kết Đan Đại Tấn cưỡi cự bức, tranh Kim Diễm Thạch và bị Hàn Lập diệt.
+- [[Huyễn Vương]] — Thi vương vạn năm, chủ cổ mộ trong dãy Tuyết Lăng; còn gọi là Huyễn Diệp vương.
+- [[Kim Nguyên]] — Tán tu Thổ thuộc tính, bán cho Hàn Lập viên Kim Cương xá lợi lấy từ cổ mộ Huyễn vương.
+- [[Lão Phú]] — Nguyên Anh mặt đỏ, trung kỳ đỉnh giai; chủ khối Lôi Linh thạch ở Thiên Cơ Các.
+- [[Phương Xử]] — Tu sĩ Trúc Cơ giữ thú của Nhạc Dương Cung.
+- [[Tôn lão ẩu]] — Nguyên Anh hậu kỳ của Nhạc Dương Cung, nghi Hàn Lập trộm Hạo Dương Điểu.
+
 ## Tam đại tu sĩ
 
 - [[Chí Dương Thượng Nhân]] — Tu sĩ của Thái Chân Môn, 1 trong tam đại tu sĩ Thiên Nam.
 - [[Hợp Hoan lão ma]] — Tu sĩ Hợp Hoan Tông tu ma công, 1 trong tam đại tu sĩ Thiên Nam; e ngại Tịch Tà Thần Lôi.
 - [[Ngụy Vô Nhai]] — 1 trong tam đại tu sĩ Thiên Nam.
 
-## Tu sĩ Đại Tấn
+## Hoàng Thanh quan
 
-- [[Cố thống lĩnh]] — Tu sĩ Kết Đan Đại Tấn cưỡi cự bức, tranh Kim Diễm Thạch và bị Hàn Lập diệt.
+- [[Hoa Liên tiên cô]] — Đạo cô Trúc Cơ hậu kỳ của Hoàng Thanh quan, kéo Hàn Lập về làm trợ thủ luyện khí.
+- [[Lục Tú quận chúa]] — Nhờ Hàn Lập luyện Huyết ty ngân; danh hiệu quận chúa được ban, là cháu của 1 trong Tứ đại tán tu.
+- [[Vi lão]] — Sư phụ Trúc Cơ sơ kỳ ở Luyện Khí điện, nhận Hàn Lập làm trợ thủ.
 
 ## Nhân vật chính
 
@@ -37,6 +51,11 @@ title: "Nhân vật — Phàm Nhân Tu Tiên"
 ## Bách Xảo Viện
 
 - [[Liệt Hỏa lão quái]] — Đại trưởng lão Bách Xảo Viện, tu Thiên Hỏa Quyết.
+
+## Bạch Lộ thư viện
+
+- [[Lỗ Đại tiên sinh]] — Người của Bạch Lộ thư viện, thử linh căn cho Hàn Lập.
+- [[Nghiêm]] — Nho sinh đưa Hàn Lập tới Bạch Lộ thư viện; muốn báo thù Hắc Dương tông.
 
 ## Lạc Vân Tông
 
@@ -69,4 +88,8 @@ title: "Nhân vật — Phàm Nhân Tu Tiên"
 ## Liêu Châu
 
 - [[Tào Mộng Dung]] — Nhị tiểu thư nhà huyện úy họ Tào, ký danh đệ tử Huyền Ngọc Đạo; vớt Hàn Lập từ sông Thuấn Giang lên.
+
+## Thiên Cơ Các
+
+- [[Vương trưởng lão]] — Nguyên Anh sơ kỳ của Thiên Cơ Các, giữ các Thiên Cơ Phủ.
 %%tu-dong-ket-thuc%%

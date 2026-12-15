@@ -12,9 +12,10 @@ tags:
 ## Diễn biến
 
 - Ch.899: mời Hàn Lập ở lại thuyền trao đổi tu luyện.
+- Ch.932: gặp lại Hàn Lập ở Tấn kinh, đi cùng Vương sư tỷ.
 
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 880-900#Chương 899 — Tào Mộng Dung|Ch.899]], [[Chương 880-900#Chương 900 — Ác Khách|Ch.900]]
+3 chương: [[Chương 880-900#Chương 899 — Tào Mộng Dung|Ch.899]], [[Chương 880-900#Chương 900 — Ác Khách|Ch.900]], [[Chương 901-940#Chương 932 — Bất Ngờ Gặp Cố Nhân|Ch.932]]
 %%tu-dong-ket-thuc%%

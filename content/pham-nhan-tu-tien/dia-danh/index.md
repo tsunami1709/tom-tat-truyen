@@ -6,22 +6,28 @@ title: "Địa danh & thế lực — Phàm Nhân Tu Tiên"
 ## Tông môn & thế lực
 
 - [[Bách Xảo Viện]] — Tông môn giỏi luyện khí ở Vân Mộng Sơn.
+- [[Bạch Lộ thư viện]] — Thư viện Nho môn trên Huyễn Vân phong (Ngọc Điền Sơn).
+- [[Cam gia]] — Gia tộc ở Thái Xương thành, cho Hàn Lập mượn thân phận thế tục.
 - [[Cổ Kiếm Môn]] — Tông môn kiếm tu ở Vân Mộng Sơn.
 - [[Hoàng Phong Cốc]] — Tông môn xuất thân của Hàn Lập.
+- [[Hoàng Thanh quan]] — Đạo quán của Hoa Liên tiên cô, có Luyện Khí điện.
 - [[Huyền Ngọc Đạo]] — Tiểu phái ở Liêu Châu, sư môn của Tào Mộng Dung.
 - [[Hợp Hoan Tông]] — Tông môn ma đạo của Hợp Hoan lão ma.
 - [[Khổng gia]] — Thế gia ở Quan Trữ phủ, cấu kết Phùng Chẩm hại Phùng gia.
 - [[Kim La Tông]] — 1 trong tứ đại tông Phật môn Đại Tấn.
 - [[Lạc Vân Tông]] — Tông môn Hàn Lập làm trưởng lão.
+- [[Ma Mộc Tông]] — Thế lực cùng Nhạc Dương Cung khống chế Lũng châu, biên giới tây Đại Tấn.
 - [[Nhạc Dương Cung]] — Thế lực ở Đại Tấn, nơi có Hạo Dương Điểu.
 - [[Phùng gia]] — Tiểu thế gia ở Quan Trữ phủ, tổ tiên từng tu Phật ở Thiên Quang Tự, sau chuyển sang tu Nho; có mật quật bí ẩn.
 - [[Quỷ Linh Môn]] — Tông môn ở Thiên Nam.
+- [[Thiên Cơ Các]] — Nơi giao dịch ở Tấn kinh; các luyện khí đại sư tạo ra giới tử không gian và Thiên Cơ Phủ.
 - [[Thiên Lan Thánh Điện]] — Thánh điện trên Thiên Lan thảo nguyên, nơi tổ chức Khai Linh Nhật.
 - [[Thiên Quang Tự]] — Chùa Phật môn, chi nhánh của Kim La Tông, từng ở Liêu Châu.
 - [[Thái Chân Môn]] — Tông môn của Chí Dương; xưa là nhánh của 1 trong 3 đại đạo môn Đại Tấn, trông coi phong ấn ở Thất Linh Đảo.
 - [[Thương Lộ Bộ]] — Bộ lạc nhỏ của người Đột Ngột, do Anh Lộ làm tộc trưởng.
 - [[Tê Linh Tông]] — Tông môn ở Liêu Châu, có chấp pháp đệ tử Mã Ngọc Lâm.
 - [[Tố Hồng Lang]] — Bộ lạc Đột Ngột, thủ lĩnh họ Bạt quen biết Anh Lộ.
+- [[Vạn Yêu Cốc]] — Thế lực ở Đại Tấn; Hùng Sư là phó cốc.
 - [[Âm La Tông]] — Tông môn ở Đại Tấn; Hàn Lập muốn tìm khẩu quyết giải chú ở đây.
 
 ## Vùng đất
@@ -38,6 +44,8 @@ title: "Địa danh & thế lực — Phàm Nhân Tu Tiên"
 - [[Thuấn Giang]] — Sông ở Liêu Châu, nơi Hàn Lập bị đóng băng trôi tới.
 - [[Thất Linh Đảo]] — 7 hòn đảo linh khí dồi dào, là bộ phận của phong ấn thượng cổ quanh Đại Tuyền Qua.
 - [[Trụy Ma Cốc]] — Hiểm địa nơi Hàn Lập từng gặp Cổ Ma; Thiên Tuyệt Ma Thi đang bị nhốt trong cốc.
+- [[Tuyết Lăng sơn]] — Dãy núi ở Đại Tấn, nơi mở Tham Vương đại hội và có cổ mộ Huyễn vương, mật khố Phùng gia.
+- [[Tấn Kinh]] — Kinh thành Đại Tấn, nơi có đấu giá hội và Thiên Cơ Các.
 - [[Tử Mẫu Phong]] — Ngọn núi đặt động phủ của Hàn Lập.
 - [[Vân Mộng Sơn]] — Nơi đặt Lạc Vân Tông.
 - [[Vô Biên Hải]] — Biển lớn phía bắc, có Thất Linh Hải.

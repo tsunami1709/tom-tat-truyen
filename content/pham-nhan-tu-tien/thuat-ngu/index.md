@@ -7,11 +7,14 @@ title: "Thuật ngữ — Phàm Nhân Tu Tiên"
 
 - [[Bách Hoa Dương Xuân Quyết]] — Công pháp của Minh Hĩnh, có vẻ kèm mị công.
 - [[Cấm Thần Thuật]] — Cấm chế Hàn Lập hạ trên Mộ Phái Linh.
+- [[Giới Tử Không Gian]] — Bí thuật luyện khe nứt không gian thành không gian riêng, do Thiên Cơ Các vô tình luyện ra.
 - [[Huyết Ảnh Độn]] — Độn thuật bảo mệnh Hàn Lập dùng để thoát thân.
 - [[Huyền Âm Đại Pháp]] — Công pháp có thuật biến hóa mà đệ nhị Nguyên Anh của Hàn Lập tu luyện.
 - [[Huyễn Hóa Chi Thuật]] — Thuật tạo hư ảnh đánh lừa đối thủ của thánh nữ.
 - [[Lôi Độn]] — Độn thuật dùng đôi cánh lôi điện, né xa trong chớp mắt.
 - [[Minh Thanh Linh Mục]] — Đồng thuật của Hàn Lập, nhìn thấu cấm chế và vật ẩn giấu.
+- [[Minh Vương Quyết]] — Công pháp Phật môn hơi tà trong mật khố Phùng gia, biến sát khí thành lực dùng được; cần kim cương xá lợi tử.
+- [[Mộng Dẫn Thuật]] — Bí thuật Hàn Lập dùng để dò xét, tra ký ức.
 - [[Ngũ Quỷ Tỏa Thần Đại Pháp]] — Bí thuật phong tạm sát khí nhưng phong luôn 7–8 phần tu vi.
 - [[Phong Hồn Chú]] — Độc chú phong ấn thần hồn mà Nam Cung Uyển đang trúng.
 - [[Phong Lôi Sí]] — Đôi cánh giúp Hàn Lập di chuyển cực nhanh.
@@ -27,7 +30,9 @@ title: "Thuật ngữ — Phàm Nhân Tu Tiên"
 - [[Canh Tinh]] — Tài liệu luyện khí quý, dùng để luyện Nguyên Anh Khôi Lỗi.
 - [[Cửu Khúc Linh Sâm]] — Linh dược quý Hàn Lập cất giữ, dự định dùng giúp Mộ Phái Linh kết anh.
 - [[Hàn Tuyết Ngô Công]] — Linh trùng rết của Hàn Lập, phun hàn khí đóng băng.
+- [[Hạo Dương Điểu]] — Linh điểu của Nhạc Dương Cung; lông đuôi là vật liệu luyện Tam Diễm Phiến.
 - [[Hạo Nguyên Đan]] — Đan dược quý giúp Kết Đan đột phá; mỗi viên áp chế được Khổ Độc khoảng 1 ngày, trị giá vài ngàn linh thạch.
+- [[Hỏa Dong Tinh]] — Tinh hóa yêu đan, dùng được cho phi châm, ẩn hình, kịch độc.
 - [[Hỏa Thiềm Thú]] — Yêu thú có yêu đan (Hỏa Thiềm Đan) làm yếu Phong Hồn Chú.
 - [[Khổ Độc]] — Kịch độc thuộc Thập Tuyệt Độc, linh lực bức độc cũng bị nhiễm ngược.
 - [[Kim Diễm Thạch]] — Đá nửa trong suốt có ngọn lửa vàng bên trong, tài liệu quan trọng để luyện Thất Diễm Phiến bản mô phỏng; Thiên Nam đã tuyệt tích.
@@ -37,13 +42,18 @@ title: "Thuật ngữ — Phàm Nhân Tu Tiên"
 - [[Phệ Kim Trùng]] — Linh trùng Hàn Lập nuôi; người Đột Ngột cũng có.
 - [[Viên Thứu]] — Yêu cầm nhị cấp đầu vượn thân chim, tiếng rú làm choáng, rất thù dai.
 - [[Vạn Niên Linh Dịch]] — Linh dịch quý giúp hồi phục; cần để giải phong Ngũ Quỷ Tỏa Thần Đại Pháp.
+- [[Đề Hồn Thú]] — Linh thú của Hàn Lập; hóa được vượn khổng lồ hơn 10 trượng.
 
 ## Pháp bảo
 
 - [[Càn Khôn Tháp]] — 1 trong tam đại trấn phái chi bảo của Bách Xảo Viện.
 - [[Hư Thiên Đỉnh]] — Thông Thiên Linh Bảo của Hàn Lập; khu sử cần Kiềm Lam Băng Diễm và Thông Bảo Quyết.
+- [[Kim Cương xá lợi]] — Hộ tráo do cao tăng luyện từ thi vương vạn năm; Hàn Lập mua từ Kim Nguyên.
 - [[Nguyên Anh Khôi Lỗi]] — Khôi lỗi thượng cổ cấp Nguyên Anh, luyện bằng Canh Tinh.
 - [[Thanh Trúc Phong Vân Kiếm]] — Bộ phi kiếm luyện từ Kim Lôi Trúc của Hàn Lập.
+- [[Thiên Cơ Phủ]] — Thiên Cơ ốc cấp cao, hóa thành động phủ; không chứa được sinh vật sống.
+- [[Thiên Cơ Ốc]] — Gian phòng phóng to thu nhỏ được; bản cấp cao gọi là Thiên Cơ Phủ.
+- [[Thiên Thi Châu]] — Thi châu do Huyễn Vương tự ngộ ra, giao cho Hàn Lập làm thù lao.
 - [[Thánh đỉnh]] — Cổ đỉnh của Thiên Lan Thánh Nữ, hình dạng và hoa văn giống hệt Hư Thiên Đỉnh.
 - [[Thông Thiên Linh Bảo]] — Cấp bảo vật rất cao; cần công pháp riêng (Thông Bảo Quyết) để ôn dưỡng.
 - [[Thông linh chi bảo]] — Cấp bảo vật mà thánh nữ cho rằng Hư Thiên Đỉnh là bản mô phỏng của nó.

@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 858-879#Chương 877 — Thương Lộ Bộ|Ch.877]], [[Chương 858-879#Chương 879 — Vô Vọng Chi Tai|Ch.879]]
+3 chương: [[Chương 858-879#Chương 877 — Thương Lộ Bộ|Ch.877]], [[Chương 858-879#Chương 879 — Vô Vọng Chi Tai|Ch.879]], [[Chương 901-940#Chương 926 — Ô Phong Linh|Ch.926]]
 %%tu-dong-ket-thuc%%

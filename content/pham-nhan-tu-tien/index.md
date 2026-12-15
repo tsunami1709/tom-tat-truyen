@@ -10,7 +10,7 @@ tags:
 | **Tác giả** | Vong Ngữ |
 | **Thể loại** | Tiên hiệp, tu luyện |
 | **Nhân vật chính** | [[Hàn Lập]] |
-| **Đã tóm tắt** | Chương 858–900 |
+| **Đã tóm tắt** | Chương 858–940 |
 
 ## Giới thiệu ngắn
 
@@ -20,6 +20,7 @@ tags:
 
 1. [[Chương 858-879]] — Trở về Lạc Vân Tông · Thất Linh Đảo · Thiên Lan thảo nguyên
 2. [[Chương 880-900]] — Thiên Lan thảo nguyên · Thiên Lan Thánh Nữ · Trôi dạt sang Đại Tấn
+3. [[Chương 901-940]] — Đại Tấn: Tham Vương đại hội · Huyễn Vương cổ mộ · Bạch Lộ thư viện · Tấn kinh
 
 > [!note] Các chương trước 858 sẽ được bổ sung sau.
 

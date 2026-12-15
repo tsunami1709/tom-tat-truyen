@@ -1,0 +1,22 @@
+---
+title: "Tấn Kinh"
+description: "Kinh thành Đại Tấn, nơi có đấu giá hội và Thiên Cơ Các."
+nhom: "Vùng đất"
+aliases:
+  - "Tấn kinh"
+tags:
+  - dia-danh
+---
+
+> [!abstract] Vùng đất
+> Kinh thành Đại Tấn, nơi có đấu giá hội và Thiên Cơ Các.
+
+## Diễn biến
+
+- Ch.932: Hàn Lập tới Tấn kinh.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+5 chương: [[Chương 901-940#Chương 928 — Nhạc Dương Cung|Ch.928]], [[Chương 901-940#Chương 931 — Ám Lưu|Ch.931]], [[Chương 901-940#Chương 932 — Bất Ngờ Gặp Cố Nhân|Ch.932]], [[Chương 901-940#Chương 934 — Khiêu Lương Tiểu Sửu|Ch.934]], [[Chương 901-940#Chương 936 — Thiên Cơ Các|Ch.936]]
+%%tu-dong-ket-thuc%%

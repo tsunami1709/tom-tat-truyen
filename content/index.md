@@ -18,4 +18,4 @@ Chào bạn! Đây là nơi tóm tắt **truyện chữ** theo từng đợt ch�
 
 | Truyện | Thể loại | Đã tóm tắt | Trạng thái |
 |---|---|---|---|
-| [[pham-nhan-tu-tien/index\|Phàm Nhân Tu Tiên Truyện (Phần 1)]] | Tiên hiệp | Chương 858–900 | Đang cập nhật |
+| [[pham-nhan-tu-tien/index\|Phàm Nhân Tu Tiên Truyện (Phần 1)]] | Tiên hiệp | Chương 858–940 | Đang cập nhật |
