@@ -1,0 +1,23 @@
+---
+title: "Sát Hồn Ti"
+description: "Thần thông Quỷ đạo dùng thi sát khí, hấp thụ hỏa cầu, làm ô uế pháp bảo."
+nhom: "Công pháp & bí thuật"
+aliases:
+  - "sát hồn ti"
+  - "Sát Hồn ti"
+tags:
+  - thuat-ngu
+---
+
+> [!abstract] Công pháp & bí thuật
+> Thần thông Quỷ đạo dùng thi sát khí, hấp thụ hỏa cầu, làm ô uế pháp bảo.
+
+## Diễn biến
+
+- Ch.982–988: thây khô và Ngân Sí Dạ Xoa dùng.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+5 chương: [[Chương 941-1000#Chương 982 — Sát Hồn Ti|Ch.982]], [[Chương 941-1000#Chương 983 — Ngân Sí Dạ Xoa|Ch.983]], [[Chương 941-1000#Chương 984 — Ngân Đồng Huyễn Thuật|Ch.984]], [[Chương 941-1000#Chương 987 — Theo Gió Ẩn Hình|Ch.987]], [[Chương 941-1000#Chương 988 — Kim Đơn Và Băng Diễm Tinh|Ch.988]]
+%%tu-dong-ket-thuc%%

@@ -12,9 +12,10 @@ tags:
 ## Diễn biến
 
 - Ch.875: Hàn Lập có 4 viên.
+- Ch.952–953: Hàn Lập đem đổi Ngũ Hành Ngọc, Huyễn Quang Tinh và canh tinh.
 
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 858-879#Chương 874 — Thạch Bi Tàn Phiến|Ch.874]], [[Chương 858-879#Chương 875 — Tu Phiến|Ch.875]]
+5 chương: [[Chương 858-879#Chương 874 — Thạch Bi Tàn Phiến|Ch.874]], [[Chương 858-879#Chương 875 — Tu Phiến|Ch.875]], [[Chương 941-1000#Chương 952 — Xôn Xao|Ch.952]], [[Chương 941-1000#Chương 953 — Thu Hoạch Ngoài Ý Muốn|Ch.953]], [[Chương 941-1000#Chương 964 — Liệt Hồn|Ch.964]]
 %%tu-dong-ket-thuc%%

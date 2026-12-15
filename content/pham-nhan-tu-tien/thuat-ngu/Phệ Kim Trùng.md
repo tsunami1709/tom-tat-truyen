@@ -2,6 +2,9 @@
 title: "Phệ Kim Trùng"
 description: "Linh trùng Hàn Lập nuôi; người Đột Ngột cũng có."
 nhom: "Tài liệu & linh vật"
+aliases:
+  - "phệ kim trùng"
+  - "Tam Sắc Phệ Kim Trùng"
 tags:
   - thuat-ngu
 ---
@@ -17,5 +20,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 858-879#Chương 879 — Vô Vọng Chi Tai|Ch.879]], [[Chương 880-900#Chương 880 — Lòng Mang Tâm Sự|Ch.880]], [[Chương 880-900#Chương 881 — Ma Trùng Yêu Thi|Ch.881]], [[Chương 880-900#Chương 891 — Xuất Thủ|Ch.891]], [[Chương 880-900#Chương 894 — Dụ Địch|Ch.894]], [[Chương 880-900#Chương 895 — Cấm Mạt Ngân Tàm|Ch.895]]
+10 chương: [[Chương 858-879#Chương 879 — Vô Vọng Chi Tai|Ch.879]], [[Chương 880-900#Chương 880 — Lòng Mang Tâm Sự|Ch.880]], [[Chương 880-900#Chương 881 — Ma Trùng Yêu Thi|Ch.881]], [[Chương 880-900#Chương 891 — Xuất Thủ|Ch.891]], [[Chương 880-900#Chương 894 — Dụ Địch|Ch.894]], [[Chương 880-900#Chương 895 — Cấm Mạt Ngân Tàm|Ch.895]], [[Chương 941-1000#Chương 943 — Xảo Trá|Ch.943]], [[Chương 941-1000#Chương 955 — Tái Ngộ Cổ Ma|Ch.955]], [[Chương 941-1000#Chương 980 — Hắc Tinh|Ch.980]], [[Chương 941-1000#Chương 985 — Tà Nguyệt Huyễn Kính|Ch.985]]
 %%tu-dong-ket-thuc%%

@@ -1,11 +1,12 @@
 ---
-title: "Hỏa Dong Tinh"
+title: "Hỏa Dung Tinh"
 description: "Tinh hóa yêu đan, dùng được cho phi châm, ẩn hình, kịch độc."
 nhom: "Tài liệu & linh vật"
 aliases:
   - "hỏa dong tinh"
   - "Hỏa dong tinh"
   - "Hỏa Dòng Tinh"
+  - "Hỏa Dong Tinh"
 tags:
   - thuat-ngu
 ---
@@ -20,5 +21,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 901-940#Chương 907 — Hỏa Dòng Tinh|Ch.907]], [[Chương 901-940#Chương 908|Ch.908]]
+*Chưa xuất hiện trong phần đã tóm tắt.*
 %%tu-dong-ket-thuc%%

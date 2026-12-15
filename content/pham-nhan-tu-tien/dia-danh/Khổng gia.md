@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 880-900#Chương 886 — Hạo Nguyên Đan|Ch.886]], [[Chương 880-900#Chương 887 — Phùng Gia Mật Quật|Ch.887]], [[Chương 901-940#Chương 901 — Đại Hội Tham Vương|Ch.901]], [[Chương 901-940#Chương 908|Ch.908]], [[Chương 901-940#Chương 909 — Khách Điếm|Ch.909]], [[Chương 901-940#Chương 935 — Ra Oai|Ch.935]]
+6 chương: [[Chương 880-900#Chương 886 — Hạo Nguyên Đan|Ch.886]], [[Chương 880-900#Chương 887 — Phùng Gia Mật Quật|Ch.887]], [[Chương 901-940#Chương 901 — Đại Hội Tham Vương|Ch.901]], [[Chương 901-940#Chương 908 — Tinh Hóa Yêu Đan|Ch.908]], [[Chương 901-940#Chương 909 — Khách Điếm|Ch.909]], [[Chương 901-940#Chương 935 — Ra Oai|Ch.935]]
 %%tu-dong-ket-thuc%%

@@ -1,0 +1,23 @@
+---
+title: "Bình Sơn Ấn"
+description: "Phỏng chế Chưởng Thiên Ấn thượng cổ, uy lực chừng 1–2 phần mười bản gốc; Diệp gia đem bán."
+nhom: "Pháp bảo"
+aliases:
+  - "Bình Sơn ấn"
+tags:
+  - thuat-ngu
+---
+
+> [!abstract] Pháp bảo
+> Phỏng chế Chưởng Thiên Ấn thượng cổ, uy lực chừng 1–2 phần mười bản gốc; Diệp gia đem bán.
+
+## Diễn biến
+
+- Ch.926: Diệp gia định luyện.
+- Ch.954–955: Diệp gia đem đấu giá, khởi điểm 300 vạn linh thạch.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+4 chương: [[Chương 901-940#Chương 926 — Ô Phong Linh|Ch.926]], [[Chương 941-1000#Chương 947 — Đấu Giá Đại Hội|Ch.947]], [[Chương 941-1000#Chương 954 — Bình Sơn Ấn|Ch.954]], [[Chương 941-1000#Chương 955 — Tái Ngộ Cổ Ma|Ch.955]]
+%%tu-dong-ket-thuc%%

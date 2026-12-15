@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 901-940#Chương 903 — Thiên Cơ Ốc|Ch.903]], [[Chương 901-940#Chương 907 — Hỏa Dòng Tinh|Ch.907]], [[Chương 901-940#Chương 937 — Thiên Cơ Phủ|Ch.937]]
+3 chương: [[Chương 901-940#Chương 903 — Thiên Cơ Ốc|Ch.903]], [[Chương 901-940#Chương 907 — Hỏa Dung Tinh|Ch.907]], [[Chương 901-940#Chương 937 — Thiên Cơ Phủ|Ch.937]]
 %%tu-dong-ket-thuc%%

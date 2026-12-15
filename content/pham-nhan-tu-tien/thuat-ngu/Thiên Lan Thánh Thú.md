@@ -21,5 +21,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 880-900#Chương 888 — Nguy Cơ|Ch.888]], [[Chương 880-900#Chương 893 — Thánh Thú Chú Thân|Ch.893]], [[Chương 880-900#Chương 894 — Dụ Địch|Ch.894]], [[Chương 880-900#Chương 896 — Song Đỉnh|Ch.896]], [[Chương 880-900#Chương 897 — Kinh Chuyến|Ch.897]], [[Chương 901-940#Chương 917 — Song Châu|Ch.917]]
+8 chương: [[Chương 880-900#Chương 888 — Nguy Cơ|Ch.888]], [[Chương 880-900#Chương 893 — Thánh Thú Chú Thân|Ch.893]], [[Chương 880-900#Chương 894 — Dụ Địch|Ch.894]], [[Chương 880-900#Chương 896 — Song Đỉnh|Ch.896]], [[Chương 880-900#Chương 897 — Kinh Chuyến|Ch.897]], [[Chương 901-940#Chương 917 — Song Châu|Ch.917]], [[Chương 941-1000#Chương 941 — Uy Hiếp|Ch.941]], [[Chương 941-1000#Chương 975 — Nửa Năm|Ch.975]]
 %%tu-dong-ket-thuc%%

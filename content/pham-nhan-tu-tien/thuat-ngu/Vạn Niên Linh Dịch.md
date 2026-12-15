@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 858-879#Chương 879 — Vô Vọng Chi Tai|Ch.879]], [[Chương 880-900#Chương 894 — Dụ Địch|Ch.894]]
+3 chương: [[Chương 858-879#Chương 879 — Vô Vọng Chi Tai|Ch.879]], [[Chương 880-900#Chương 894 — Dụ Địch|Ch.894]], [[Chương 941-1000#Chương 989 — Linh Phiến Chi Uy|Ch.989]]
 %%tu-dong-ket-thuc%%
