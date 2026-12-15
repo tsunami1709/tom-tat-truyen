@@ -229,6 +229,7 @@ plugins:
     options:
       links:
         Dựng bằng Quartz: https://quartz.jzhao.xyz
+      message: 'Đây là web tóm tắt truyện cá nhân. Nếu có vấn đề liên quan đến bản quyền, vui lòng liên hệ: <a href="mailto:thangnq53.hrc@gmail.com">thangnq53.hrc@gmail.com</a>'
     layout:
       position: footer
       priority: 50
