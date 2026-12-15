@@ -15,7 +15,7 @@ Người dùng có thể đưa 2 loại nguồn:
 ## Quy trình cho mỗi đợt chương
 
 1. Đọc nguồn. Đọc cả các trang có sẵn trong `content/<slug>/nhan-vat|thuat-ngu|dia-danh/` để dùng lại đúng tên đã có.
-2. Viết file `content/<slug>/Chương 858-879.md`. Số chương theo đợt người dùng đưa; nếu tự chia thì khoảng 10 chương một file. Mỗi chương là một mục `## Chương N — Tên chương`.
+2. Viết file `content/<slug>/Chương 1001-1050.md`. Mỗi file 50 chương, chia theo mốc tròn (…-1000, 1001-1050, 1051-1100…); riêng file đầu là 858-900. Chương đã có trên web thì bỏ qua. Mỗi chương là một mục `## Chương N — Tên chương`.
 3. Tạo trang cho **nhân vật / thuật ngữ / địa danh mới** (xem mẫu bên dưới). Với trang đã có, chỉ thêm dòng vào mục `## Diễn biến`, dạng `- Ch.N: ...`.
 4. Chạy `python scripts/cap-nhat.py <slug>`. Script tự gắn `[[link]]` vào các file chương, tự ghi mục "Xuất hiện ở" trên từng trang, và tự cập nhật các trang index.
 5. Cập nhật mục lục trong `content/<slug>/index.md` và bảng truyện ở `content/index.md`.
@@ -27,7 +27,7 @@ Người dùng có thể đưa 2 loại nguồn:
 ```
 content/<slug>/                 slug viết không dấu, ví dụ pham-nhan-tu-tien
   index.md                      giới thiệu và mục lục
-  Chương 858-879.md             mỗi đợt một file
+  Chương 1001-1050.md           50 chương một file
   nhan-vat/<Tên>.md   thuat-ngu/<Tên>.md   dia-danh/<Tên>.md      tên file giữ nguyên dấu tiếng Việt
   */index.md                    do script tự sinh danh sách, không sửa tay phần nằm giữa %%tu-dong...%%
 ```
@@ -72,4 +72,4 @@ Các nhóm đang dùng:
 ## Tính năng giao diện tự thêm
 
 - Chế độ **đọc trơn** (nút "Aa"): `quartz/static/doc-tron.js` + `quartz/styles/custom.scss`. Script được nạp qua thẻ `<script>` trong `message` của plugin footer (`quartz.config.yaml`). Pop-up chỉ áp dụng cho link tới `nhan-vat/`, `thuat-ngu/`, `dia-danh/`.
-- **Đọc tiếp** (nhớ chỗ đang đọc): `quartz/static/doc-tiep.js` + phần "Đọc tiếp" trong `quartz/styles/custom.scss`. Lưu chương đang đọc trong `localStorage` của trình duyệt (khóa `doc-tiep:<slug truyện>`), hiện ô "Đọc tiếp" ở trang chủ và trang giới thiệu truyện, hiện thông báo khi mở lại đúng file chương. Nạp cùng loader với `doc-tron.js` trong `message` của plugin footer.
+- **Đọc tiếp** (nhớ chỗ đang đọc): `quartz/static/doc-tiep.js` + phần "Đọc tiếp" trong `quartz/styles/custom.scss`. Lưu chương đang đọc trong `localStorage` của trình duyệt (khóa `doc-tiep:<slug truyện>`), hiện ô "Đọc tiếp" ở trang chủ và trang giới thiệu truyện, hiện thông báo khi mở lại đúng file chương. Nếu đổi tên file chương, thêm alias `<slug>/chuong-cu` vào frontmatter file mới (để link cũ tự chuyển hướng) và thêm vào bảng `RENAMED` trong `doc-tiep.js`. Nạp cùng loader với `doc-tron.js` trong `message` của plugin footer.

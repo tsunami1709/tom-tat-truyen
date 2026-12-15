@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-5 chương: [[Chương 901-940#Chương 902 — Quan Trung Nhân|Ch.902]], [[Chương 901-940#Chương 903 — Thiên Cơ Ốc|Ch.903]], [[Chương 901-940#Chương 904 — Thượng Cổ Cự Mộ|Ch.904]], [[Chương 901-940#Chương 905 — Tam Thi|Ch.905]], [[Chương 901-940#Chương 906 — Âm Mưu|Ch.906]]
+5 chương: [[Chương 901-950#Chương 902 — Quan Trung Nhân|Ch.902]], [[Chương 901-950#Chương 903 — Thiên Cơ Ốc|Ch.903]], [[Chương 901-950#Chương 904 — Thượng Cổ Cự Mộ|Ch.904]], [[Chương 901-950#Chương 905 — Tam Thi|Ch.905]], [[Chương 901-950#Chương 906 — Âm Mưu|Ch.906]]
 %%tu-dong-ket-thuc%%

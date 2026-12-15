@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 941-1000#Chương 984 — Ngân Đồng Huyễn Thuật|Ch.984]], [[Chương 941-1000#Chương 985 — Tà Nguyệt Huyễn Kính|Ch.985]], [[Chương 941-1000#Chương 986 — Một Kích Phá Pháp|Ch.986]]
+3 chương: [[Chương 951-1000#Chương 984 — Ngân Đồng Huyễn Thuật|Ch.984]], [[Chương 951-1000#Chương 985 — Tà Nguyệt Huyễn Kính|Ch.985]], [[Chương 951-1000#Chương 986 — Một Kích Phá Pháp|Ch.986]]
 %%tu-dong-ket-thuc%%

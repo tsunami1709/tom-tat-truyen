@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 858-879#Chương 870 — Vô Biên Ma Khí|Ch.870]], [[Chương 858-879#Chương 871 — Thăm Dò Đại Tuyền Qua|Ch.871]]
+2 chương: [[Chương 858-900#Chương 870 — Vô Biên Ma Khí|Ch.870]], [[Chương 858-900#Chương 871 — Thăm Dò Đại Tuyền Qua|Ch.871]]
 %%tu-dong-ket-thuc%%

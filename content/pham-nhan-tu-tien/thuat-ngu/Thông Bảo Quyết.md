@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 858-879#Chương 869 — Thông Bảo Quyết|Ch.869]], [[Chương 880-900#Chương 896 — Song Đỉnh|Ch.896]], [[Chương 1051-1100#Chương 1073 — Mật Thất Luyện Bảo|Ch.1073]]
+3 chương: [[Chương 858-900#Chương 869 — Thông Bảo Quyết|Ch.869]], [[Chương 858-900#Chương 896 — Song Đỉnh|Ch.896]], [[Chương 1051-1100#Chương 1073 — Mật Thất Luyện Bảo|Ch.1073]]
 %%tu-dong-ket-thuc%%

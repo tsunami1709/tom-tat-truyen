@@ -14,5 +14,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 880-900#Chương 897 — Kinh Chuyến|Ch.897]], [[Chương 880-900#Chương 898 — Trên Thuyền|Ch.898]]
+2 chương: [[Chương 858-900#Chương 897 — Kinh Chuyến|Ch.897]], [[Chương 858-900#Chương 898 — Trên Thuyền|Ch.898]]
 %%tu-dong-ket-thuc%%

@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-9 chương: [[Chương 858-879#Chương 875 — Tu Phiến|Ch.875]], [[Chương 858-879#Chương 876 — Rời Xa|Ch.876]], [[Chương 858-879#Chương 879 — Vô Vọng Chi Tai|Ch.879]], [[Chương 880-900#Chương 880 — Lòng Mang Tâm Sự|Ch.880]], [[Chương 880-900#Chương 881 — Ma Trùng Yêu Thi|Ch.881]], [[Chương 880-900#Chương 882 — Viên Thứu|Ch.882]], [[Chương 880-900#Chương 891 — Xuất Thủ|Ch.891]], [[Chương 880-900#Chương 894 — Dụ Địch|Ch.894]], [[Chương 1151-1200#Chương 1183 — Ma Hóa|Ch.1183]]
+9 chương: [[Chương 858-900#Chương 875 — Tu Phiến|Ch.875]], [[Chương 858-900#Chương 876 — Rời Xa|Ch.876]], [[Chương 858-900#Chương 879 — Vô Vọng Chi Tai|Ch.879]], [[Chương 858-900#Chương 880 — Lòng Mang Tâm Sự|Ch.880]], [[Chương 858-900#Chương 881 — Ma Trùng Yêu Thi|Ch.881]], [[Chương 858-900#Chương 882 — Viên Thứu|Ch.882]], [[Chương 858-900#Chương 891 — Xuất Thủ|Ch.891]], [[Chương 858-900#Chương 894 — Dụ Địch|Ch.894]], [[Chương 1151-1200#Chương 1183 — Ma Hóa|Ch.1183]]
 %%tu-dong-ket-thuc%%

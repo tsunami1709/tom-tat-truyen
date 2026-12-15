@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 858-879#Chương 858 — Trở Về Lạc Vân Tông|Ch.858]], [[Chương 858-879#Chương 859 — Uy Đan|Ch.859]], [[Chương 858-879#Chương 861 — Thư Mời|Ch.861]], [[Chương 858-879#Chương 862 — Phi Kiếm Cùng Khôi Lỗi|Ch.862]], [[Chương 858-879#Chương 864 — Xem Lễ|Ch.864]], [[Chương 858-879#Chương 867 — Thắng Bại|Ch.867]], [[Chương 1151-1200#Chương 1168 — Hồi Tông|Ch.1168]]
+7 chương: [[Chương 858-900#Chương 858 — Trở Về Lạc Vân Tông|Ch.858]], [[Chương 858-900#Chương 859 — Uy Đan|Ch.859]], [[Chương 858-900#Chương 861 — Thư Mời|Ch.861]], [[Chương 858-900#Chương 862 — Phi Kiếm Cùng Khôi Lỗi|Ch.862]], [[Chương 858-900#Chương 864 — Xem Lễ|Ch.864]], [[Chương 858-900#Chương 867 — Thắng Bại|Ch.867]], [[Chương 1151-1200#Chương 1168 — Hồi Tông|Ch.1168]]
 %%tu-dong-ket-thuc%%

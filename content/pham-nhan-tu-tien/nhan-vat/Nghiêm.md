@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 901-940#Chương 920 — Bạch Lộ Thư Viện|Ch.920]], [[Chương 901-940#Chương 921 — Đạo Cô Và Hoàng Thanh Quan|Ch.921]], [[Chương 901-940#Chương 922 — Phệ Chân Hợp Nguyên Quyết|Ch.922]], [[Chương 901-940#Chương 927 — Phong Khởi Sạ Khởi|Ch.927]]
+4 chương: [[Chương 901-950#Chương 920 — Bạch Lộ Thư Viện|Ch.920]], [[Chương 901-950#Chương 921 — Đạo Cô Và Hoàng Thanh Quan|Ch.921]], [[Chương 901-950#Chương 922 — Phệ Chân Hợp Nguyên Quyết|Ch.922]], [[Chương 901-950#Chương 927 — Phong Khởi Sạ Khởi|Ch.927]]
 %%tu-dong-ket-thuc%%

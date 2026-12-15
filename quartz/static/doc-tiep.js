@@ -23,10 +23,27 @@
     var s = store()
     if (!s) return null
     try {
-      return JSON.parse(s.getItem(key))
+      return migrate(JSON.parse(s.getItem(key)))
     } catch (e) {
       return null
     }
+  }
+  // File chương đã đổi tên (gộp lại thành 50 chương/file): sửa vị trí cũ cho đúng file mới.
+  var RENAMED = {
+    "pham-nhan-tu-tien/chuong-858-879": function () { return "pham-nhan-tu-tien/chuong-858-900" },
+    "pham-nhan-tu-tien/chuong-880-900": function () { return "pham-nhan-tu-tien/chuong-858-900" },
+    "pham-nhan-tu-tien/chuong-901-940": function () { return "pham-nhan-tu-tien/chuong-901-950" },
+    "pham-nhan-tu-tien/chuong-941-1000": function (n) {
+      return n <= 950 ? "pham-nhan-tu-tien/chuong-901-950" : "pham-nhan-tu-tien/chuong-951-1000"
+    },
+  }
+  function migrate(p) {
+    if (p && p.slug && RENAMED[p.slug]) {
+      var n = parseInt((/\d+/.exec(p.heading || "") || ["0"])[0], 10)
+      p.slug = RENAMED[p.slug](n)
+      p.title = (p.title || "").replace(/\s*—\s*Chương.*$/, "")
+    }
+    return p
   }
   function set(key, val) {
     var s = store()

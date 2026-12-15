@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 941-1000#Chương 952 — Xôn Xao|Ch.952]], [[Chương 941-1000#Chương 953 — Thu Hoạch Ngoài Ý Muốn|Ch.953]]
+2 chương: [[Chương 951-1000#Chương 952 — Xôn Xao|Ch.952]], [[Chương 951-1000#Chương 953 — Thu Hoạch Ngoài Ý Muốn|Ch.953]]
 %%tu-dong-ket-thuc%%

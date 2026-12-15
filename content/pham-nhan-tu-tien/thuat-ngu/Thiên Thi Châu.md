@@ -23,5 +23,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 901-940#Chương 911 — Vào Mật Quật|Ch.911]], [[Chương 901-940#Chương 913 — Nhất Xúc Tức Phát|Ch.913]], [[Chương 901-940#Chương 917 — Song Châu|Ch.917]], [[Chương 901-940#Chương 918 — Thu Bảo|Ch.918]], [[Chương 901-940#Chương 919 — Cam Gia|Ch.919]], [[Chương 901-940#Chương 935 — Ra Oai|Ch.935]], [[Chương 1001-1050#Chương 1013 — Vạn Cân Áp Thân|Ch.1013]]
+7 chương: [[Chương 901-950#Chương 911 — Vào Mật Quật|Ch.911]], [[Chương 901-950#Chương 913 — Nhất Xúc Tức Phát|Ch.913]], [[Chương 901-950#Chương 917 — Song Châu|Ch.917]], [[Chương 901-950#Chương 918 — Thu Bảo|Ch.918]], [[Chương 901-950#Chương 919 — Cam Gia|Ch.919]], [[Chương 901-950#Chương 935 — Ra Oai|Ch.935]], [[Chương 1001-1050#Chương 1013 — Vạn Cân Áp Thân|Ch.1013]]
 %%tu-dong-ket-thuc%%

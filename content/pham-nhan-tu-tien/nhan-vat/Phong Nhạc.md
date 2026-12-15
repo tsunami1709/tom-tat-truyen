@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-8 chương: [[Chương 880-900#Chương 883 — Lãnh Mạc|Ch.883]], [[Chương 880-900#Chương 884 — Trú Địa|Ch.884]], [[Chương 880-900#Chương 885 — Khổ Độc|Ch.885]], [[Chương 880-900#Chương 886 — Hạo Nguyên Đan|Ch.886]], [[Chương 880-900#Chương 887 — Phùng Gia Mật Quật|Ch.887]], [[Chương 880-900#Chương 888 — Nguy Cơ|Ch.888]], [[Chương 880-900#Chương 889 — Cự Phúc|Ch.889]], [[Chương 880-900#Chương 892 — Thiên Lan Thánh Nữ|Ch.892]]
+8 chương: [[Chương 858-900#Chương 883 — Lãnh Mạc|Ch.883]], [[Chương 858-900#Chương 884 — Trú Địa|Ch.884]], [[Chương 858-900#Chương 885 — Khổ Độc|Ch.885]], [[Chương 858-900#Chương 886 — Hạo Nguyên Đan|Ch.886]], [[Chương 858-900#Chương 887 — Phùng Gia Mật Quật|Ch.887]], [[Chương 858-900#Chương 888 — Nguy Cơ|Ch.888]], [[Chương 858-900#Chương 889 — Cự Phúc|Ch.889]], [[Chương 858-900#Chương 892 — Thiên Lan Thánh Nữ|Ch.892]]
 %%tu-dong-ket-thuc%%

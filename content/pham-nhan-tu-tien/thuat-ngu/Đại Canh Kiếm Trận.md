@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 858-879#Chương 875 — Tu Phiến|Ch.875]], [[Chương 1101-1150#Chương 1106 — Thu diễm|Ch.1106]], [[Chương 1351-1400#Chương 1374 — Lui địch|Ch.1374]], [[Chương 1351-1400#Chương 1386 — Người, cây hợp nhất|Ch.1386]], [[Chương 1351-1400#Chương 1398 — Quang trận|Ch.1398]], [[Chương 1401-1450#Chương 1450 — Bích Mộc Yêu|Ch.1450]], [[Chương 1451-1500#Chương 1451 — Huyết khôi lỗi|Ch.1451]]
+7 chương: [[Chương 858-900#Chương 875 — Tu Phiến|Ch.875]], [[Chương 1101-1150#Chương 1106 — Thu diễm|Ch.1106]], [[Chương 1351-1400#Chương 1374 — Lui địch|Ch.1374]], [[Chương 1351-1400#Chương 1386 — Người, cây hợp nhất|Ch.1386]], [[Chương 1351-1400#Chương 1398 — Quang trận|Ch.1398]], [[Chương 1401-1450#Chương 1450 — Bích Mộc Yêu|Ch.1450]], [[Chương 1451-1500#Chương 1451 — Huyết khôi lỗi|Ch.1451]]
 %%tu-dong-ket-thuc%%

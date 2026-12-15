@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 858-879#Chương 860 — Thản Ngôn|Ch.860]], [[Chương 858-879#Chương 861 — Thư Mời|Ch.861]]
+2 chương: [[Chương 858-900#Chương 860 — Thản Ngôn|Ch.860]], [[Chương 858-900#Chương 861 — Thư Mời|Ch.861]]
 %%tu-dong-ket-thuc%%

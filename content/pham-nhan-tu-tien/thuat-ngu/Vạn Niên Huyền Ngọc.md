@@ -20,5 +20,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-9 chương: [[Chương 941-1000#Chương 944 — Hàn Tủy|Ch.944]], [[Chương 1051-1100#Chương 1089 — Huyền Ngọc Động|Ch.1089]], [[Chương 1051-1100#Chương 1090 — Âm Linh Thủy, Thái Dương Tinh Thạch|Ch.1090]], [[Chương 1051-1100#Chương 1091 — Quần Yêu Tiếp Cận|Ch.1091]], [[Chương 1051-1100#Chương 1094 — Hàn Diễm Tẩy Tủy|Ch.1094]], [[Chương 1101-1150#Chương 1109 — Trầm Thủy và Huyền Ngọc|Ch.1109]], [[Chương 1101-1150#Chương 1118 — Không gian thần thông|Ch.1118]], [[Chương 1201-1250#Chương 1247 — Tiên Đằng phục sinh|Ch.1247]], [[Chương 1351-1400#Chương 1352 — Phi thăng tu sĩ|Ch.1352]]
+9 chương: [[Chương 901-950#Chương 944 — Hàn Tủy|Ch.944]], [[Chương 1051-1100#Chương 1089 — Huyền Ngọc Động|Ch.1089]], [[Chương 1051-1100#Chương 1090 — Âm Linh Thủy, Thái Dương Tinh Thạch|Ch.1090]], [[Chương 1051-1100#Chương 1091 — Quần Yêu Tiếp Cận|Ch.1091]], [[Chương 1051-1100#Chương 1094 — Hàn Diễm Tẩy Tủy|Ch.1094]], [[Chương 1101-1150#Chương 1109 — Trầm Thủy và Huyền Ngọc|Ch.1109]], [[Chương 1101-1150#Chương 1118 — Không gian thần thông|Ch.1118]], [[Chương 1201-1250#Chương 1247 — Tiên Đằng phục sinh|Ch.1247]], [[Chương 1351-1400#Chương 1352 — Phi thăng tu sĩ|Ch.1352]]
 %%tu-dong-ket-thuc%%

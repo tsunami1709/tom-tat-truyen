@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 858-879#Chương 869 — Thông Bảo Quyết|Ch.869]]
+1 chương: [[Chương 858-900#Chương 869 — Thông Bảo Quyết|Ch.869]]
 %%tu-dong-ket-thuc%%

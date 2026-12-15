@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 880-900#Chương 889 — Cự Phúc|Ch.889]], [[Chương 880-900#Chương 893 — Thánh Thú Chú Thân|Ch.893]]
+2 chương: [[Chương 858-900#Chương 889 — Cự Phúc|Ch.889]], [[Chương 858-900#Chương 893 — Thánh Thú Chú Thân|Ch.893]]
 %%tu-dong-ket-thuc%%

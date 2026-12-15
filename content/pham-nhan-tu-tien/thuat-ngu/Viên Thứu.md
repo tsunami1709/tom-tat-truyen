@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 880-900#Chương 882 — Viên Thứu|Ch.882]]
+1 chương: [[Chương 858-900#Chương 882 — Viên Thứu|Ch.882]]
 %%tu-dong-ket-thuc%%

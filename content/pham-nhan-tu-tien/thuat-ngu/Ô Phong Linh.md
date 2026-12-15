@@ -20,5 +20,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 901-940#Chương 926 — Ô Phong Linh|Ch.926]], [[Chương 941-1000#Chương 966 — Khô Trúc Đảo|Ch.966]], [[Chương 941-1000#Chương 967 — Khô Trúc Đảo Lão Nhân|Ch.967]], [[Chương 941-1000#Chương 968 — Lôi Hỏa Cung|Ch.968]]
+4 chương: [[Chương 901-950#Chương 926 — Ô Phong Linh|Ch.926]], [[Chương 951-1000#Chương 966 — Khô Trúc Đảo|Ch.966]], [[Chương 951-1000#Chương 967 — Khô Trúc Đảo Lão Nhân|Ch.967]], [[Chương 951-1000#Chương 968 — Lôi Hỏa Cung|Ch.968]]
 %%tu-dong-ket-thuc%%

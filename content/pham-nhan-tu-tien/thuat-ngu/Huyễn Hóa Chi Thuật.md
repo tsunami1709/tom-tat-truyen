@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 880-900#Chương 896 — Song Đỉnh|Ch.896]]
+1 chương: [[Chương 858-900#Chương 896 — Song Đỉnh|Ch.896]]
 %%tu-dong-ket-thuc%%

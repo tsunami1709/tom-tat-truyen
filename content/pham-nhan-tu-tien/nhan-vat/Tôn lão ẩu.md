@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 901-940#Chương 931 — Ám Lưu|Ch.931]]
+1 chương: [[Chương 901-950#Chương 931 — Ám Lưu|Ch.931]]
 %%tu-dong-ket-thuc%%

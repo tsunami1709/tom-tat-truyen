@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 901-940#Chương 913 — Nhất Xúc Tức Phát|Ch.913]], [[Chương 901-940#Chương 914 — Tham Chiến|Ch.914]], [[Chương 901-940#Chương 916 — Kinh Sợ Thối Lui|Ch.916]]
+3 chương: [[Chương 901-950#Chương 913 — Nhất Xúc Tức Phát|Ch.913]], [[Chương 901-950#Chương 914 — Tham Chiến|Ch.914]], [[Chương 901-950#Chương 916 — Kinh Sợ Thối Lui|Ch.916]]
 %%tu-dong-ket-thuc%%

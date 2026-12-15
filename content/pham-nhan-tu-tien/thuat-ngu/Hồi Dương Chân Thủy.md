@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 941-1000#Chương 945 — Hồi Dương Thủy Và Thái Dương Tinh Hỏa|Ch.945]], [[Chương 1201-1250#Chương 1222 — Thiên Cơ điện|Ch.1222]], [[Chương 1201-1250#Chương 1239 — Hàn Lập trao đổi|Ch.1239]]
+3 chương: [[Chương 901-950#Chương 945 — Hồi Dương Thủy Và Thái Dương Tinh Hỏa|Ch.945]], [[Chương 1201-1250#Chương 1222 — Thiên Cơ điện|Ch.1222]], [[Chương 1201-1250#Chương 1239 — Hàn Lập trao đổi|Ch.1239]]
 %%tu-dong-ket-thuc%%

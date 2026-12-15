@@ -20,5 +20,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-9 chương: [[Chương 941-1000#Chương 945 — Hồi Dương Thủy Và Thái Dương Tinh Hỏa|Ch.945]], [[Chương 1001-1050#Chương 1007 — Cự Đỉnh|Ch.1007]], [[Chương 1001-1050#Chương 1008 — Thái Âm Chân Hỏa|Ch.1008]], [[Chương 1051-1100#Chương 1071 — Băng Hàn Chi Địa|Ch.1071]], [[Chương 1051-1100#Chương 1086 — Hàn Diễm Tu Sĩ|Ch.1086]], [[Chương 1051-1100#Chương 1090 — Âm Linh Thủy, Thái Dương Tinh Thạch|Ch.1090]], [[Chương 1201-1250#Chương 1222 — Thiên Cơ điện|Ch.1222]], [[Chương 1201-1250#Chương 1245 — Hoả Tinh Xuất Hiện|Ch.1245]], [[Chương 1201-1250#Chương 1246 — Bắt giữ Thái Dương Tinh Hoả|Ch.1246]]
+9 chương: [[Chương 901-950#Chương 945 — Hồi Dương Thủy Và Thái Dương Tinh Hỏa|Ch.945]], [[Chương 1001-1050#Chương 1007 — Cự Đỉnh|Ch.1007]], [[Chương 1001-1050#Chương 1008 — Thái Âm Chân Hỏa|Ch.1008]], [[Chương 1051-1100#Chương 1071 — Băng Hàn Chi Địa|Ch.1071]], [[Chương 1051-1100#Chương 1086 — Hàn Diễm Tu Sĩ|Ch.1086]], [[Chương 1051-1100#Chương 1090 — Âm Linh Thủy, Thái Dương Tinh Thạch|Ch.1090]], [[Chương 1201-1250#Chương 1222 — Thiên Cơ điện|Ch.1222]], [[Chương 1201-1250#Chương 1245 — Hoả Tinh Xuất Hiện|Ch.1245]], [[Chương 1201-1250#Chương 1246 — Bắt giữ Thái Dương Tinh Hoả|Ch.1246]]
 %%tu-dong-ket-thuc%%

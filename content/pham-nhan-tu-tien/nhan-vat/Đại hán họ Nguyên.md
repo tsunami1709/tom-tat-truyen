@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-5 chương: [[Chương 941-1000#Chương 972 — Bội Anh Đan Và Âm Chi Mã|Ch.972]], [[Chương 941-1000#Chương 973 — Minh Hà Chi Hiệt|Ch.973]], [[Chương 941-1000#Chương 974 — Quái Nhân|Ch.974]], [[Chương 941-1000#Chương 975 — Nửa Năm|Ch.975]], [[Chương 941-1000#Chương 983 — Ngân Sí Dạ Xoa|Ch.983]]
+5 chương: [[Chương 951-1000#Chương 972 — Bội Anh Đan Và Âm Chi Mã|Ch.972]], [[Chương 951-1000#Chương 973 — Minh Hà Chi Hiệt|Ch.973]], [[Chương 951-1000#Chương 974 — Quái Nhân|Ch.974]], [[Chương 951-1000#Chương 975 — Nửa Năm|Ch.975]], [[Chương 951-1000#Chương 983 — Ngân Sí Dạ Xoa|Ch.983]]
 %%tu-dong-ket-thuc%%
