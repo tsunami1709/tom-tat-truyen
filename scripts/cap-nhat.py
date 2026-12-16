@@ -142,10 +142,19 @@ def process(base):
     for fn in chapter_files(base):
         p = os.path.join(base, fn)
         fm, body = split_fm(read(p))
+        # Frontmatter "khong-gan-link": các trang KHÔNG gắn link trong file này (trùng tên người khác).
+        skip = set()
+        m_skip = re.search(r"(?m)^khong-gan-link:\s*\n((?:\s+- .*\n?)+)", fm)
+        if m_skip:
+            skip = {x.strip().strip('"') for x in re.findall(r"- (.*)", m_skip.group(1))}
+            for s_ in skip:
+                body = re.sub(r"\[\[" + re.escape(s_) + r"\|([^\]]+)\]\]", r"\1", body)
+                body = body.replace("[[" + s_ + "]]", s_)
+        file_ents = [e for e in ents if e["file"] not in skip]
         parts = re.split(r"(?m)^(?=## )", body)
         new_parts = []
         for part in parts:
-            new = link_section(part, ents)
+            new = link_section(part, file_ents)
             new_parts.append(new)
             h = re.match(r"## (.+)", new)
             if not h:

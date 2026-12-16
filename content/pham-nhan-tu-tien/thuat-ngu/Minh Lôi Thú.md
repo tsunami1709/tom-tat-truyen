@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 1451-1500#Chương 1492 — Đại chiến Minh Lôi Thú|Ch.1492]], [[Chương 1451-1500#Chương 1493 — Cửu Cung Thiên Càn Phù|Ch.1493]], [[Chương 1451-1500#Chương 1494 — Giáp Nguyên Phù|Ch.1494]], [[Chương 1451-1500#Chương 1495 — Minh Hà thần nhũ|Ch.1495]], [[Chương 1451-1500#Chương 1496 — Cơ hội|Ch.1496]], [[Chương 1451-1500#Chương 1497 — Hoàng tước|Ch.1497]], [[Chương 1451-1500#Chương 1498 — Ra tay|Ch.1498]]
+8 chương: [[Chương 1451-1500#Chương 1492 — Đại chiến Minh Lôi Thú|Ch.1492]], [[Chương 1451-1500#Chương 1493 — Cửu Cung Thiên Càn Phù|Ch.1493]], [[Chương 1451-1500#Chương 1494 — Giáp Nguyên Phù|Ch.1494]], [[Chương 1451-1500#Chương 1495 — Minh Hà thần nhũ|Ch.1495]], [[Chương 1451-1500#Chương 1496 — Cơ hội|Ch.1496]], [[Chương 1451-1500#Chương 1497 — Hoàng tước|Ch.1497]], [[Chương 1451-1500#Chương 1498 — Ra tay|Ch.1498]], [[Chương 1501-1550#Chương 1501 — Vây địch thoát thân|Ch.1501]]
 %%tu-dong-ket-thuc%%

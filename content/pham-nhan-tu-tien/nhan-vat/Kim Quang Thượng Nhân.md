@@ -1,0 +1,24 @@
+---
+title: "Kim Quang Thượng Nhân"
+description: "Tu sĩ được Cổ Thiên Long thuê giá 3.000 lượng, dùng Kim Quang Tráo."
+nhom: "Dã Lang Bang"
+aliases:
+  - "Kim quang thượng nhân"
+  - "Kim Quang thượng nhân"
+tags:
+  - nhan-vat
+---
+
+> [!abstract] Dã Lang Bang
+> Tu sĩ được Cổ Thiên Long thuê giá 3.000 lượng, dùng Kim Quang Tráo.
+
+## Diễn biến
+
+- Ch.89: khiêu khích đệ tử Thất Huyền Môn.
+- Ch.95: bị Hàn Lập giết.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+9 chương: [[Chương 51-100#Chương 82 — Kim Quang Thượng Nhân|Ch.82]], [[Chương 51-100#Chương 84 — Địa động sơn diao|Ch.84]], [[Chương 51-100#Chương 86 — Đột biến|Ch.86]], [[Chương 51-100#Chương 88 — Kim Quang Tráo|Ch.88]], [[Chương 51-100#Chương 89 — Mâu dữ thuẫn|Ch.89]], [[Chương 51-100#Chương 90 — Phi Kiếm|Ch.90]], [[Chương 51-100#Chương 91 — Thưởng bảo|Ch.91]], [[Chương 51-100#Chương 92 — Kiếm Phù|Ch.92]], [[Chương 51-100#Chương 95 — Ma danh hách khởi|Ch.95]]
+%%tu-dong-ket-thuc%%

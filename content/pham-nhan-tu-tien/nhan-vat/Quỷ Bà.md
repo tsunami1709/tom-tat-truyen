@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 1401-1450#Chương 1442–1443 — Lục ảnh|Ch.1442–1443]], [[Chương 1451-1500#Chương 1459 — Thần lôi chi mê|Ch.1459]], [[Chương 1451-1500#Chương 1462 — Tà Long Tộc|Ch.1462]], [[Chương 1451-1500#Chương 1472 — Nhị nữ tới chơi|Ch.1472]], [[Chương 1451-1500#Chương 1473 — Huyết thực|Ch.1473]], [[Chương 1451-1500#Chương 1494 — Giáp Nguyên Phù|Ch.1494]]
+8 chương: [[Chương 1401-1450#Chương 1442–1443 — Lục ảnh|Ch.1442–1443]], [[Chương 1451-1500#Chương 1459 — Thần lôi chi mê|Ch.1459]], [[Chương 1451-1500#Chương 1462 — Tà Long Tộc|Ch.1462]], [[Chương 1451-1500#Chương 1472 — Nhị nữ tới chơi|Ch.1472]], [[Chương 1451-1500#Chương 1473 — Huyết thực|Ch.1473]], [[Chương 1451-1500#Chương 1494 — Giáp Nguyên Phù|Ch.1494]], [[Chương 1501-1550#Chương 1508 — Mộc chi lĩnh vực|Ch.1508]], [[Chương 1501-1550#Chương 1509 — Quỷ vụ tái hiện|Ch.1509]]
 %%tu-dong-ket-thuc%%

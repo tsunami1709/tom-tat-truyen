@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 1451-1500#Chương 1487 — Khống chế|Ch.1487]], [[Chương 1451-1500#Chương 1490 — Ngũ Long Trát|Ch.1490]], [[Chương 1451-1500#Chương 1491 — Kế thoát thân|Ch.1491]], [[Chương 1451-1500#Chương 1498 — Ra tay|Ch.1498]], [[Chương 1451-1500#Chương 1499 — Hỗn chiến|Ch.1499]], [[Chương 1451-1500#Chương 1500 — Bất ngờ nối tiếp bất ngờ|Ch.1500]]
+8 chương: [[Chương 1451-1500#Chương 1487 — Khống chế|Ch.1487]], [[Chương 1451-1500#Chương 1490 — Ngũ Long Trát|Ch.1490]], [[Chương 1451-1500#Chương 1491 — Kế thoát thân|Ch.1491]], [[Chương 1451-1500#Chương 1498 — Ra tay|Ch.1498]], [[Chương 1451-1500#Chương 1499 — Hỗn chiến|Ch.1499]], [[Chương 1451-1500#Chương 1500 — Bất ngờ nối tiếp bất ngờ|Ch.1500]], [[Chương 1501-1550#Chương 1501 — Vây địch thoát thân|Ch.1501]], [[Chương 1501-1550#Chương 1506 — Tử Ngọ Thạch|Ch.1506]]
 %%tu-dong-ket-thuc%%

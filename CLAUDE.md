@@ -15,9 +15,9 @@ Người dùng có thể đưa 2 loại nguồn:
 ## Quy trình cho mỗi đợt chương
 
 1. Đọc nguồn. Đọc cả các trang có sẵn trong `content/<slug>/nhan-vat|thuat-ngu|dia-danh/` để dùng lại đúng tên đã có.
-2. Viết file `content/<slug>/Chương 1001-1050.md`. Mỗi file 50 chương, chia theo mốc tròn (…-1000, 1001-1050, 1051-1100…); riêng file đầu là 858-900. Chương đã có trên web thì bỏ qua. Mỗi chương là một mục `## Chương N — Tên chương`.
+2. Viết file `content/<slug>/Chương 1001-1050.md`. Mỗi file 50 chương, chia theo mốc tròn (…-1000, 1001-1050, 1051-1100…); riêng file 858-900 là ngoại lệ. Chương đã có trên web thì bỏ qua. Mỗi chương là một mục `## Chương N — Tên chương`.
 3. Tạo trang cho **nhân vật / thuật ngữ / địa danh mới** (xem mẫu bên dưới). Với trang đã có, chỉ thêm dòng vào mục `## Diễn biến`, dạng `- Ch.N: ...`.
-4. Chạy `python scripts/cap-nhat.py <slug>`. Script tự gắn `[[link]]` vào các file chương, tự ghi mục "Xuất hiện ở" trên từng trang, và tự cập nhật các trang index.
+4. Chạy `python scripts/cap-nhat.py <slug>`. Nếu 1 tên trong file chương là người/vật khác trùng tên với 1 trang (ví dụ Triệu Tử Linh ≠ Tử Linh), thêm `khong-gan-link:` (danh sách tên trang) vào frontmatter file chương đó. Script tự gắn `[[link]]` vào các file chương, tự ghi mục "Xuất hiện ở" trên từng trang, và tự cập nhật các trang index.
 5. Cập nhật mục lục trong `content/<slug>/index.md` và bảng truyện ở `content/index.md`.
 6. Chạy `npx quartz build` để kiểm tra không lỗi, rồi commit và push.
 7. Báo lại cho người dùng: đợt này có thêm trang tra cứu nào, và chỗ nào chưa rõ nghĩa.

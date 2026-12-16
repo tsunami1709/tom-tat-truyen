@@ -8,20 +8,25 @@ title: "Địa danh & thế lực — Phàm Nhân Tu Tiên"
 - [[An Viễn Thành]] — Thành ở Thiên Nguyên Cảnh, nơi Hàn Lập chống cuồng thú triều.
 - [[Bắc Minh đảo]] — Băng đảo nơi Tiểu Cực Cung tọa lạc.
 - [[Côn Ngô sơn]] — Linh sơn bị phong ấn; Diệp gia tìm suốt 400 năm.
+- [[Gia Nguyên Thành]] — Thành lớn nhất Lam Châu, phía nam Việt quốc, nằm trên đường thủy Hương Lỗ.
 - [[Huyền Ngọc Động]] — Bảo khố Vạn Niên Huyền Ngọc trong Hư Linh Điện.
 - [[Hư Linh Điện]] — 3 tòa điện của Tiểu Cực Cung giống Hư Thiên Điện nhưng chỉ bằng 1/3.
 - [[Hư Thiên Điện]] — Điện ở Loạn Tinh Hải, nơi Hàn Lập từng đoạt Hư Thiên Đỉnh.
+- [[Hắc Minh vụ hải]] — Vùng hắc vụ gần Hắc Ẩn sơn mạch, nơi các dị tộc tranh Huyền Thiên Chi Bảo.
+- [[Hỏa Hô quần đảo]] — Quần đảo có truyền tống trận cũ bị cự thú phá.
 - [[Khô Trúc Đảo]] — Đảo của Khô Trúc lão nhân, có Vạn Mộc đại trận.
 - [[Linh Miểu Viên]] — Nơi cho Hàn Lập cơ duyên tăng tu vi (hắn giấu chuyện này).
 - [[Linh Quy Đảo]] — Đảo của Thái Chân Môn trong Thất Linh Đảo.
 - [[Linh giới]] — Giới trên Nhân giới; tu sĩ Hóa Thần muốn phi thăng lên đó.
 - [[Liêu Châu]] — Châu thuộc Đại Tấn, nơi Hàn Lập trôi dạt tới.
 - [[Loạn Tinh Hải]] — Vùng biển Hàn Lập từng sống, có Tinh Cung và Hư Thiên Điện.
+- [[Lôi Minh đại lục]] — Đại lục phải đi qua để về Phong Nguyên đại lục; có Không Vân tinh.
 - [[Lạc Nhật Chi Mộ]] — Lòng vực do 1 mặt trời rơi xuống thời viễn cổ; Linh Tộc trốn ở đây.
 - [[Lạc Nhật Thành]] — 2 tòa thành quanh Lạc Nhật Chi Mộ, 1 của nhân tộc và 1 của yêu tộc.
 - [[Minh Hà Chi Địa]] — Vùng có kết giới Minh Hà, chứa Minh Ma Chi Khí; chỉ Ích Tà Thần Lôi khắc chế được ma vật canh giữ.
 - [[Mộ Lan]] — Tộc người thảo nguyên có các thần sư; đã bị người Đột Ngột đánh bại khoảng 30 năm trước (tính tới ch.877).
 - [[Nam Cương]] — Vùng nhiều tông môn tự cai quản, có công pháp dùng độc và côn trùng riêng.
+- [[Nghiễm Hàn Giới]] — Không gian tàn tích có thể gần Chân Tiên giới, linh khí đậm gấp 10 Linh giới.
 - [[Nhân giới]] — Giới nơi Hàn Lập tu luyện trước khi phi thăng.
 - [[Phế Hỏa Trì]] — Ao lửa dưới núi của Bách Xảo Viện, lợi cho luyện khí và tu hỏa thuộc tính.
 - [[Quan Trữ phủ]] — Phủ thuộc Liêu Châu, có 4 thế gia Khổng, Trương, Kim, Phùng.
@@ -33,12 +38,14 @@ title: "Địa danh & thế lực — Phàm Nhân Tu Tiên"
 - [[Thiên Uyên Thành]] — Thành lớn ở Linh giới, cửa duy nhất vào vùng hoang dã của nhân yêu nhị giới; tu luyện nhanh gấp đôi.
 - [[Thuấn Giang]] — Sông ở Liêu Châu, nơi Hàn Lập bị đóng băng trôi tới.
 - [[Thất Linh Đảo]] — 7 hòn đảo linh khí dồi dào, là bộ phận của phong ấn thượng cổ quanh Đại Tuyền Qua.
+- [[Thần Thủ Cốc]] — Sơn cốc của Mặc Đại Phu ở Thất Huyền Môn, có vườn dược liệu.
 - [[Trấn Ma Tháp]] — Tháp ở Côn Ngô sơn, nơi Thông Thiên Linh Bảo xuất thế.
 - [[Trụy Ma Cốc]] — Hiểm địa nơi Hàn Lập từng gặp Cổ Ma; Thiên Tuyệt Ma Thi đang bị nhốt trong cốc.
 - [[Tuyết Lăng sơn]] — Dãy núi ở Đại Tấn, nơi mở Tham Vương đại hội và có cổ mộ Huyễn vương, mật khố Phùng gia.
 - [[Tấn Kinh]] — Kinh thành Đại Tấn, nơi có đấu giá hội và Thiên Cơ Các.
 - [[Tử Mẫu Phong]] — Ngọn núi đặt động phủ của Hàn Lập.
 - [[Vân Mộng Sơn]] — Nơi đặt Lạc Vân Tông.
+- [[Vân Thành]] — Thành của Thiên Vân 13 tộc.
 - [[Vô Biên Hải]] — Biển lớn phía bắc, có Thất Linh Hải.
 - [[Vạn Độc Cốc]] — 1 trong 7 đại tuyệt địa Đại Tấn ở Nam Cương; có Âm Dương Quật.
 - [[Âm Dương Quật]] — Sào huyệt của Âm Chi Mã trong Vạn Độc Cốc, có Kinh Phách âm phong.
@@ -54,10 +61,13 @@ title: "Địa danh & thế lực — Phàm Nhân Tu Tiên"
 - [[Cổ Kiếm Môn]] — Tông môn kiếm tu ở Vân Mộng Sơn.
 - [[Cửu U Tông]] — Tông môn của lão Phú (chấp pháp trưởng lão) và Thường Chỉ Phương.
 - [[Diệp gia]] — Thế gia Đại Tấn có nhiều Nguyên Anh, mưu đoạt thông thiên linh bảo và tìm Côn Ngô sơn.
+- [[Dã Lang Bang]] — Bang phái đối đầu Thất Huyền Môn, bang chủ Cổ Thiên Long.
+- [[Giác Xi tộc]] — Dị tộc có sừng, xâm lấn Thiên Vân 13 tộc.
 - [[Hoàng Phong Cốc]] — Tông môn xuất thân của Hàn Lập.
 - [[Hoàng Thanh quan]] — Đạo quán của Hoa Liên tiên cô, có Luyện Khí điện.
 - [[Huyền Ngọc Đạo]] — Tiểu phái ở Liêu Châu, sư môn của Tào Mộng Dung.
 - [[Hắc Phượng tộc]] — Tộc yêu cầm ở Linh giới.
+- [[Hỏa Dương tộc]] — Tộc xà nhân nhỏ yếu ở Hỏa Hô quần đảo.
 - [[Hợp Hoan Tông]] — Tông môn ma đạo của Hợp Hoan lão ma.
 - [[Khổng gia]] — Thế gia ở Quan Trữ phủ, cấu kết Phùng Chẩm hại Phùng gia.
 - [[Kim La Tông]] — 1 trong tứ đại tông Phật môn Đại Tấn.
@@ -68,6 +78,7 @@ title: "Địa danh & thế lực — Phàm Nhân Tu Tiên"
 - [[Mộc Tộc]] — Tộc ở Hắc Diệp Sâm Lâm, dùng Mộng La Linh Thụ canh gác.
 - [[Nghịch Tinh Minh]] — Liên minh chống Tinh Cung ở Loạn Tinh Hải.
 - [[Nhạc Dương Cung]] — Thế lực ở Đại Tấn, nơi có Hạo Dương Điểu.
+- [[Phi Linh tộc]] — Các tộc phi linh ở Linh giới, như Thiên Bằng tộc.
 - [[Phùng gia]] — Tiểu thế gia ở Quan Trữ phủ, tổ tiên từng tu Phật ở Thiên Quang Tự, sau chuyển sang tu Nho; có mật quật bí ẩn.
 - [[Quỷ Linh Môn]] — Tông môn ở Thiên Nam.
 - [[Thiên Bằng tộc]] — Phi linh tộc giữ nửa thánh hồn Côn Bằng trong tháp Phong Linh.
@@ -75,14 +86,19 @@ title: "Địa danh & thế lực — Phàm Nhân Tu Tiên"
 - [[Thiên Lan Thánh Điện]] — Thánh điện trên Thiên Lan thảo nguyên, nơi tổ chức Khai Linh Nhật.
 - [[Thiên Phù Môn]] — Tiểu phái suy tàn ở Vân châu (duyên hải Đại Tấn), giỏi chế phù.
 - [[Thiên Quang Tự]] — Chùa Phật môn, chi nhánh của Kim La Tông, từng ở Liêu Châu.
+- [[Thiên Vân 13 tộc]] — Liên minh các tộc ở Vân Thành, giao chiến lâu dài với Giác Xi tộc.
 - [[Thái Chân Môn]] — Tông môn của Chí Dương; xưa là nhánh của 1 trong 3 đại đạo môn Đại Tấn, trông coi phong ấn ở Thất Linh Đảo.
 - [[Thương Lộ Bộ]] — Bộ lạc nhỏ của người Đột Ngột, do Anh Lộ làm tộc trưởng.
+- [[Thạch Kiền tộc]] — Tộc nửa kim loại nửa xác thịt; bản tóm tắt có chương ghi là Thạch Kiến tộc.
+- [[Thất Huyền Môn]] — Môn phái giang hồ Hàn Lập gia nhập năm 10 tuổi; đối đầu Dã Lang Bang.
 - [[Tinh Cung]] — Thế lực ở Loạn Tinh Hải do Thiên Tinh Song Thánh đứng đầu.
 - [[Tiểu Cực Cung]] — Tông môn trên Bắc Minh đảo, nơi có hàn tủy; hay bị yêu tộc tập kích.
 - [[Tê Linh Tông]] — Tông môn ở Liêu Châu, có chấp pháp đệ tử Mã Ngọc Lâm.
 - [[Tố Hồng Lang]] — Bộ lạc Đột Ngột, thủ lĩnh họ Bạt quen biết Anh Lộ.
+- [[Vạn Cổ tộc]] — 1 trong 4 tộc trông coi truyền tống trận ở Vân Thành.
 - [[Vạn Yêu Cốc]] — Thế lực ở Đại Tấn; Hùng Sư là phó cốc.
 - [[Xích Dung tộc]] — Phi linh tộc đối địch Thiên Bằng tộc.
 - [[Âm La Tông]] — Tông môn ở Đại Tấn; Hàn Lập muốn tìm khẩu quyết giải chú ở đây.
+- [[Ô La tộc]] — Tộc nửa thân rết, từng bị Oa Thị diệt nhiều ngàn năm trước.
 - [[Độc Thánh Môn]] — Tông môn ở Nam Cương; đại trưởng lão là Hoa Thiên Kỳ.
 %%tu-dong-ket-thuc%%

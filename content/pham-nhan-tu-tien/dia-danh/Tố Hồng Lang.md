@@ -14,5 +14,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 858-900#Chương 882 — Viên Thứu|Ch.882]], [[Chương 858-900#Chương 888 — Nguy Cơ|Ch.888]], [[Chương 1251-1300#Chương 1275 — Thanh lang, xích mãng, báo cầm|Ch.1275]]
+2 chương: [[Chương 858-900#Chương 882 — Viên Thứu|Ch.882]], [[Chương 858-900#Chương 888 — Nguy Cơ|Ch.888]]
 %%tu-dong-ket-thuc%%

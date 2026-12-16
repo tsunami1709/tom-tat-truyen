@@ -1,0 +1,24 @@
+---
+title: "Thiên Vân 13 tộc"
+description: "Liên minh các tộc ở Vân Thành, giao chiến lâu dài với Giác Xi tộc."
+nhom: "Tông môn & thế lực"
+aliases:
+  - "Thiên Vân tộc"
+  - "Thiên Vân"
+tags:
+  - dia-danh
+---
+
+> [!abstract] Tông môn & thế lực
+> Liên minh các tộc ở Vân Thành, giao chiến lâu dài với Giác Xi tộc.
+
+## Diễn biến
+
+- Ch.1556: đang bị Giác Xi tộc thâu tóm.
+- Ch.1577: chiến tranh dai dẳng với Giác Xi tộc.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+8 chương: [[Chương 1551-1600#Chương 1556 — Khốn cảnh|Ch.1556]], [[Chương 1551-1600#Chương 1557 — Chiến thuyền|Ch.1557]], [[Chương 1551-1600#Chương 1562 — Thiên Huyền La Bàn|Ch.1562]], [[Chương 1551-1600#Chương 1574 — Liên tiếp diệt đồng giai|Ch.1574]], [[Chương 1551-1600#Chương 1577 — Thiên Vân chư tộc|Ch.1577]], [[Chương 1551-1600#Chương 1578 — Gặp lại người quen|Ch.1578]], [[Chương 1551-1600#Chương 1579 — Tinh tộc|Ch.1579]], [[Chương 1551-1600#Chương 1581 — Ma Kim Sơn Mạch|Ch.1581]]
+%%tu-dong-ket-thuc%%
