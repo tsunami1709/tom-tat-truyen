@@ -61,7 +61,9 @@
   }
   function headings() {
     return Array.prototype.slice.call(
-      document.querySelectorAll('article h2[id][data-heading^="Chương"]'),
+      document.querySelectorAll(
+        'article h2[id][data-heading^="Chương"], article h2[id][data-heading^="Ngoại truyện"]',
+      ),
     )
   }
   function pageTitle() {

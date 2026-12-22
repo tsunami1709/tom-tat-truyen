@@ -2,6 +2,8 @@
 title: "Lục Dực Sương Công"
 description: "Linh trùng Hàn Lập nuôi để tăng tốc độ và lấy hàn khí."
 nhom: "Tài liệu & linh vật"
+aliases:
+  - "Lục Dực"
 tags:
   - thuat-ngu
 ---
@@ -14,9 +16,12 @@ tags:
 - Ch.860: 24 ấu trùng, thiếu lục dịch nên chưa lớn.
 - Ch.876: lột xác 1 lần, sắp mọc cánh.
 - Ch.930: 12 con đóng băng Thổ Giáp Long.
+- Ch.2257: con Lục Dực năm xưa đã hóa hình, hút sạch 1 bầy thú, nói sẽ sang Lôi Minh đại lục.
+- Ch.2373–2413: bị Mã Lương truy đuổi cùng Băng Phượng.
+- Ch.2417: ký giao kèo với Hàn Lập, đổi lấy việc giải huyết khế.
 
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-19 chương: [[Chương 651-700#Chương 664 — Lục Dực Sương Công|Ch.664]], [[Chương 651-700#Chương 667 — Sương hoa dữ Lam diễm|Ch.667]], [[Chương 751-800#Chương 792 — Trước lúc đi xa|Ch.792]], [[Chương 851-900#Chương 860 — Thản Ngôn|Ch.860]], [[Chương 851-900#Chương 876 — Rời Xa|Ch.876]], [[Chương 851-900#Chương 891 — Xuất Thủ|Ch.891]], [[Chương 901-950#Chương 930 — Đắc Linh|Ch.930]], [[Chương 1051-1100#Chương 1072 — Hóa Đan|Ch.1072]], [[Chương 1051-1100#Chương 1083 — Băng Nanh Thú|Ch.1083]], [[Chương 1051-1100#Chương 1084 — Nhị Yêu|Ch.1084]], [[Chương 1151-1200#Chương 1159 — Diệt sát|Ch.1159]], [[Chương 1151-1200#Chương 1160 — Ngân Khoa văn tự|Ch.1160]], [[Chương 1151-1200#Chương 1179 — Huyết Nguyệt Mịch Linh bí thuật|Ch.1179]], [[Chương 1151-1200#Chương 1197 — Bế quan|Ch.1197]], [[Chương 1151-1200#Chương 1198 — Tinh cung lai tấn|Ch.1198]], [[Chương 1201-1250#Chương 1245 — Hoả Tinh Xuất Hiện|Ch.1245]], [[Chương 1251-1300#Chương 1252 — Thối Cốt Quyết|Ch.1252]], [[Chương 1251-1300#Chương 1289 — Phi Hạt|Ch.1289]], [[Chương 1251-1300#Chương 1290 — Thu hồi bảo vật|Ch.1290]]
+40 chương: [[Chương 651-700#Chương 664 — Lục Dực Sương Công|Ch.664]], [[Chương 651-700#Chương 667 — Sương hoa dữ Lam diễm|Ch.667]], [[Chương 751-800#Chương 792 — Trước lúc đi xa|Ch.792]], [[Chương 851-900#Chương 860 — Thản Ngôn|Ch.860]], [[Chương 851-900#Chương 876 — Rời Xa|Ch.876]], [[Chương 851-900#Chương 891 — Xuất Thủ|Ch.891]], [[Chương 901-950#Chương 930 — Đắc Linh|Ch.930]], [[Chương 1051-1100#Chương 1072 — Hóa Đan|Ch.1072]], [[Chương 1051-1100#Chương 1083 — Băng Nanh Thú|Ch.1083]], [[Chương 1051-1100#Chương 1084 — Nhị Yêu|Ch.1084]], [[Chương 1151-1200#Chương 1159 — Diệt sát|Ch.1159]], [[Chương 1151-1200#Chương 1160 — Ngân Khoa văn tự|Ch.1160]], [[Chương 1151-1200#Chương 1179 — Huyết Nguyệt Mịch Linh bí thuật|Ch.1179]], [[Chương 1151-1200#Chương 1197 — Bế quan|Ch.1197]], [[Chương 1151-1200#Chương 1198 — Tinh cung lai tấn|Ch.1198]], [[Chương 1201-1250#Chương 1245 — Hoả Tinh Xuất Hiện|Ch.1245]], [[Chương 1251-1300#Chương 1252 — Thối Cốt Quyết|Ch.1252]], [[Chương 1251-1300#Chương 1289 — Phi Hạt|Ch.1289]], [[Chương 1251-1300#Chương 1290 — Thu hồi bảo vật|Ch.1290]], [[Chương 2151-2200#Chương 2188 — Tin tức của sương công|Ch.2188]], [[Chương 2251-2300#Chương 2257 — Hạo Âm Chi Thạch|Ch.2257]], [[Chương 2351-2400#Chương 2372 — Lục Dực lại xuất hiện|Ch.2372]], [[Chương 2351-2400#Chương 2373 — Thiên Cơ Toái|Ch.2373]], [[Chương 2351-2400#Chương 2383 — Thảo Ma|Ch.2383]], [[Chương 2351-2400#Chương 2384 — Mai phục|Ch.2384]], [[Chương 2351-2400#Chương 2385 — Thiên Địa Lưỡng Trận|Ch.2385]], [[Chương 2351-2400#Chương 2397 — Họa thủy đông di|Ch.2397]], [[Chương 2351-2400#Chương 2398 — Mất tích|Ch.2398]], [[Chương 2351-2400#Chương 2399 — Đề nghị của Minh Tôn|Ch.2399]], [[Chương 2401-2446#Chương 2403 — Lập kế hoạch|Ch.2403]], [[Chương 2401-2446#Chương 2404 — Phòng ngừa chu đáo|Ch.2404]], [[Chương 2401-2446#Chương 2405 — Đại kiếp nạn buông xuống|Ch.2405]], [[Chương 2401-2446#Chương 2407 — Nguy cơ của Thương Minh|Ch.2407]], [[Chương 2401-2446#Chương 2408 — Minh Sát chi địa|Ch.2408]], [[Chương 2401-2446#Chương 2411 — Hiên Cửu Linh|Ch.2411]], [[Chương 2401-2446#Chương 2413 — Đánh cược|Ch.2413]], [[Chương 2401-2446#Chương 2414 — Hắc Nghê Thú|Ch.2414]], [[Chương 2401-2446#Chương 2415 — Kịch chiến bắt đầu|Ch.2415]], [[Chương 2401-2446#Chương 2416 — Thần hồn ấn ký|Ch.2416]], [[Chương 2401-2446#Chương 2417 — Trảm Lộc (thượng)|Ch.2417]]
 %%tu-dong-ket-thuc%%

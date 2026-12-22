@@ -13,9 +13,10 @@ tags:
 
 - Ch.1354: gặp Hàn Lập.
 - Ch.1372: đoạt ngọc giản trước mặt hắn.
+- Ch.1792–1794: gặp lại Hàn Lập ở Nghênh Tiên Cung, đã Luyện Hư sơ kỳ.
 
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 1351-1400#Chương 1354 — Nhiệm vụ|Ch.1354]], [[Chương 1351-1400#Chương 1355 — Ám lưu|Ch.1355]], [[Chương 1351-1400#Chương 1357 — Sá linh tì bà|Ch.1357]], [[Chương 1351-1400#Chương 1372 — Mộc tộc|Ch.1372]], [[Chương 1351-1400#Chương 1375 — Mộc phượng|Ch.1375]], [[Chương 1351-1400#Chương 1383 — Thiên phượng chi linh|Ch.1383]], [[Chương 1351-1400#Chương 1384 — Ám thủ|Ch.1384]]
+11 chương: [[Chương 1351-1400#Chương 1354 — Nhiệm vụ|Ch.1354]], [[Chương 1351-1400#Chương 1355 — Ám lưu|Ch.1355]], [[Chương 1351-1400#Chương 1357 — Sá linh tì bà|Ch.1357]], [[Chương 1351-1400#Chương 1372 — Mộc tộc|Ch.1372]], [[Chương 1351-1400#Chương 1375 — Mộc phượng|Ch.1375]], [[Chương 1351-1400#Chương 1383 — Thiên phượng chi linh|Ch.1383]], [[Chương 1351-1400#Chương 1384 — Ám thủ|Ch.1384]], [[Chương 1751-1800#Chương 1792 — Khuyến giới|Ch.1792]], [[Chương 1751-1800#Chương 1793 — Thảo Hồn Đan Cùng Niết Bàn Thánh Linh Đại Pháp|Ch.1793]], [[Chương 1751-1800#Chương 1794 — Lo Lắng|Ch.1794]], [[Chương 1801-1850#Chương 1826 — Tính toán|Ch.1826]]
 %%tu-dong-ket-thuc%%

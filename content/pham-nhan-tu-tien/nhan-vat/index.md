@@ -9,6 +9,49 @@ title: "Nhân vật — Phàm Nhân Tu Tiên"
 - [[Anh San]] — Cháu gái Anh Lộ, được giao theo hầu Hàn Lập.
 - [[Thố Mãnh]] — Người của Thương Lộ Bộ, vô tình thấy mặt Hàn Lập trong bụi cây.
 
+## Tu La Thù
+
+- [[Anh Nhi]] — Thiếu chủ Tu La Thù, Hợp Thể hậu kỳ, dung hợp được thời không pháp tắc.
+
+## Hách Liên Thương Minh
+
+- [[Bích Ảnh]] — Tổng chấp sự Hách Liên Thương Minh ở Huyết Thiên đại lục.
+- [[Hồ Ngọc Song]] — Tam Vĩ Hồ chủ trì buổi đấu giá.
+- [[Minh Tôn]] — Lão tóc đỏ của Hách Liên Thương Minh, bày trận Minh Sát chi địa.
+
+## Tu sĩ Linh giới
+
+- [[Băng Phách tiên tử]] — Tổ tiên Hứa gia, chủ nhân cũ của Hư Thiên Đỉnh.
+- [[Bất Diệt Thiên Tôn]] — Đại Thừa có Bất Diệt Thân Thể, theo Hoàng Nguyên Tử đánh Thanh Nguyên Tử.
+- [[Hiên Cửu Linh]] — Cường giả tộc Thiên Thiền trong trận Minh Sát chi địa.
+- [[Hiểu Phong tiên tử]] — Nữ tu Cốc gia, mời Hàn Lập giúp Chân Linh Đại Điển.
+- [[Hoàng Nguyên Tử]] — Người Trường Nguyên Tộc, kẻ thù của Thanh Nguyên Tử.
+- [[Huyết Hồn]] — Huyết hồn của Băng Phách tiên tử ở Hứa gia, tự nói mình không hẳn là Băng Phách; nguồn lúc ghi Huyết Linh, lúc ghi Huyết Hồn.
+- [[Huyết Nhiên]] — Đại Thừa của đảo Địa Giao, cùng Hàn Lập vào Tiểu Tu La giới.
+- [[Huyết Phách]] — Hóa thân của Băng Phách tiên tử, cùng Hàn Lập sang Huyết Thiên đại lục.
+- [[Hắc Kiêu Vương]] — Đại Thừa của Dạ Xoa tộc, tới phá đại lễ của Hàn Lập.
+- [[Hắc Lân]] — Đại Thừa của đảo Địa Giao, đi cùng Huyết Nhiên.
+- [[Hắc Vũ thượng nhân]] — Tu sĩ dùng Ngân Tiêu Lôi Võng, giảng cho Hàn Lập về Tế lôi thuật.
+- [[Hứa Thiên Vũ]] — Hứa tiên tử của Hứa gia, hậu nhân Băng Phách tiên tử.
+- [[Kim Diễm Hậu]] — Một Đại Thừa, chủ nhà của buổi trao đổi với Thanh Nguyên Tử.
+- [[Lâm Loan tiên tử]] — Nữ tu Thiên Hoàng tông, giữ Ỷ Thiên thành.
+- [[Lôi Vân Tử]] — Tông sư trận pháp Ngũ Lôi thể, đổi Lôi Quang pháp trận cho Hàn Lập.
+- [[Lũng gia lão tổ]] — Lão tổ Lũng gia, dẫn nhóm vào Ma giới tìm Tẩy Linh Trì; hóa được Bán Long.
+- [[Lục Thạch]] — Đại Thừa cùng nhóm Hàn Lập trong Thủy Ấn.
+- [[Mạc Giản Ly]] — Tu sĩ Đại Thừa của Nhân tộc, trấn Thánh Đảo.
+- [[Ngao Khiếu]] — Lão tổ Đại Thừa của Yêu tộc, ông của Ngân Nguyệt (Linh Lung tiên tử).
+- [[Ngân Cương Tử]] — Người khổng lồ bạc của tộc Thiên Kỵ.
+- [[Tam Toàn đạo nhân]] — Đại Thừa có Cửu Huyễn Như Ý Môn, giúp Hoàng Nguyên Tử.
+- [[Thanh Long thượng nhân]] — Tu sĩ Cửu Tinh tông, giữ Ỷ Thiên thành; có huyết mạch Yêu tộc.
+- [[Thanh Tiểu]] — Sư phụ của Châu nhi, Hóa Thần trung kỳ, tu công pháp phong thuộc tính.
+- [[Thải Lưu Anh]] — Mỹ phụ Tinh tộc, cần 3 người có Nguyên Từ Chi Thể để phá 1 cấm chế.
+- [[Tiêm Tiêm]] — Nữ tử rủ Hàn Lập vào Ma Kim Sơn Mạch.
+- [[Việt Tông]] — Thợ săn ma thú ở Ma Kim Sơn Mạch, Hóa Thần hậu kỳ.
+- [[Vạn Cốt chân nhân]] — Tán tu Hợp Thể lập ra Bạch Cốt môn ở Huyền Vũ cảnh.
+- [[Đoạn Thiên Nhận]] — Cường giả Hợp Thể kỳ ở Vân Thành, cùng Thải Lưu Anh nhắm vào Nghiễm Hàn Giới.
+- [[Đồng Nha]] — Lão già dẫn đầu chín Đại Thừa của Thiên Nha giới.
+- [[Đỗ Vũ]] — Sứ giả Thánh Đảo, Hợp Thể hậu kỳ, muốn mượn linh căn Ẩn Lôi.
+
 ## Yêu tộc
 
 - [[Băng Phượng]] — Yêu thú băng hải cấp 10 thượng cổ, hóa hình nữ tử áo bạc; cùng Hàn Lập vào không gian tiết điểm.
@@ -33,6 +76,42 @@ title: "Nhân vật — Phàm Nhân Tu Tiên"
 - [[Bạch Mộng Hinh]] — Đường tỷ của Bạch Dao Di, trưởng lão nội cung, Nguyên Anh trung kỳ đỉnh phong, tu Phong Ly Băng Diễm.
 - [[Hàn Ly thượng nhân]] — Đại trưởng lão Tiểu Cực Cung, mượn hàn diễm của người ngoài để xung kích Hóa Thần trong Huyền Ngọc Động.
 
+## Đệ tử & tùy tùng của Hàn Lập
+
+- [[Bạch Quả Nhi]] — Đệ tử của Hàn Lập, có thể chất Băng Tủy; con gái Bạch Hóa Cập.
+- [[Chu Quả Nhi]] — Nữ tu tới từ Tiểu Linh Thiên, tu Tố Nữ Luân Hồi công.
+- [[Giải Đạo Nhân]] — Ngụy Tiên Khôi Lỗi, bản thể là Hoàng Kim Cự Giải; ký khế ước theo Hàn Lập, đổi lấy lục dịch mỗi tháng.
+- [[Hoa Thạch lão tổ]] — Yêu tu Thủy tộc Hợp Thể sơ kỳ, theo Hàn Lập đi nhiều nơi.
+- [[Hải Đại Thiếu]] — Đệ tử của Hàn Lập, xuất thân luyện thể sĩ, có linh căn Ẩn Lôi; tên khác là Hải Nguyệt Thiên.
+- [[Hỏa Tu Tử]] — Tiểu nhân đỏ thẫm Mã Lương thả ra, hóa được quái giao; sau làm linh bộc của Hàn Lập.
+- [[Khí Linh Tử]] — Đệ tử của Hàn Lập, xuất thân Vụ Hải môn; trong đan điền có pháp khí truyền thừa bị phong ấn.
+- [[Kim Đồng]] — Phệ Kim Trùng Vương của Hàn Lập; Mã Lương gọi là Phệ Kim Tiên.
+- [[Ma Quang]] — Thiên Ngoại Ma Đầu do Mã Lương gọi tới, sau lập khế ước với Hàn Lập.
+
+## Linh Tộc
+
+- [[Bạch Thích]] — Thánh Linh của Linh tộc, vào Ma giới cùng Hàn Lập.
+- [[Húc Thiên]] — 1 trong Bát Đại Huyền Linh của Khí Linh tộc.
+- [[Linh Vương]] — Người đứng đầu Linh tộc, ở Phục Linh sơn.
+- [[Thiên Thu thánh nữ]] — Thánh nữ Khí Linh tộc, bàn chuyện vào Ma giới tìm Tẩy Linh Trì.
+
+## Ma giới
+
+- [[Bạch Vân Hinh]] — Nữ tử Huyễn Dạ Bạch gia.
+- [[Bảo Hoa]] — Một Thủy tổ Ma tộc, có Huyền Thiên Thánh Thụ và mở được Huyền Thiên Linh Vực.
+- [[Huyết Quang Thánh Tổ]] — Thánh Tổ Ma tộc có nhiều hóa thân, kẻ từng ám toán Xa Kỵ Cung.
+- [[Hắc Ngạc]] — Con Hắc Uyên ngạc có huyết mạch Tà Long, theo hầu Bảo Hoa.
+- [[Lam Bộc Thánh Tổ]] — Thánh Tổ Ma tộc, chủ Lam Bộc hồ.
+- [[Lam Dĩnh]] — Chủ Quảng Nguyên Trai ở Lam Bộc thành.
+- [[Lục Cực Thánh Tổ]] — Thánh Tổ Ma tộc có nhiều hóa thân; sư phụ của Tử Linh ở Ma giới.
+- [[Minh Trùng Mẫu]] — Hung trùng thượng cổ mạnh ngang Chân Tiên, bị phong ấn ở Ma giới, từng hủy diệt nhiều giới diện.
+- [[Nguyên Yểm Thánh Tổ]] — Một Thủy tổ Ma tộc, cầm Huyền Thiên Hắc Chủy ở Khổ Linh Đảo.
+- [[Niết Bàn Thủy Tổ]] — Một trong ba Thủy tổ Ma tộc.
+- [[Phong Tà]] — Lão ma ở trong Trấn Ma Tỏa cùng Xa Kỵ Cung.
+- [[Phúc Thiên cư sĩ]] — Lão tổ Huyễn Dạ Bạch gia, tu Thiên Ma công.
+- [[Tà Liên]] — Nữ Thánh Tổ ở dãy núi Vạn Hoa, cùng Hàn Lập vào Thủy Ấn.
+- [[Xa Kỵ Cung]] — Thánh Tổ Ma tộc giấu nguyên thần trong Trấn Ma Tỏa, chủ cũ của Tử Ngôn đỉnh.
+
 ## Tu sĩ Đại Tấn
 
 - [[Cam Trì]] — Người Cam gia, nhận ra Hàn Lập nhờ nửa miếng bạch ngọc.
@@ -47,6 +126,11 @@ title: "Nhân vật — Phàm Nhân Tu Tiên"
 - [[Thất Diệu chân nhân]] — Tu sĩ Thiên Ma Tông ở Côn Ngô sơn.
 - [[Tôn lão ẩu]] — Nguyên Anh hậu kỳ của Nhạc Dương Cung, nghi Hàn Lập trộm Hạo Dương Điểu.
 - [[Đại hán họ Nguyên]] — Đại hán Nguyên Anh trung kỳ cưỡi rùa xanh, cùng nhóm lão Phú bắt Âm Chi Mã.
+
+## Tiên giới
+
+- [[Cao Thăng]] — Chân Tiên của Thạch Cơ Điện, đón Hàn Lập ở Phi Tiên Đài.
+- [[Mã Lương]] — Chân Tiên của Cửu Nguyên Quan xuống Linh giới, bị gọi là hung ma vì huyết tế.
 
 ## Hoàng Phong Cốc
 
@@ -112,7 +196,9 @@ title: "Nhân vật — Phàm Nhân Tu Tiên"
 
 - [[Diệp Dĩnh]] — Thiếu nữ áo trắng trong đội nhiệm vụ với Hàn Lập.
 - [[Diệp Sở]] — Nữ tử Nhân Tộc mang Mộc Phượng huyết, nằm vùng trong Mộc Tộc.
+- [[Kim Việt thiền sư]] — Trưởng lão Thiên Uyên Thành, 1 trong hai tu sĩ phi thăng của Trưởng lão hội.
 - [[Lũng Đông]] — Tu sĩ có nốt ruồi đỏ, cùng đội nhiệm vụ với Hàn Lập.
+- [[Ngân Quang tiên tử]] — Trưởng lão Hợp Thể của Thiên Uyên Thành.
 - [[Tiểu Hồng]] — Thành viên đội nhiệm vụ cùng Lũng Đông.
 - [[Triệu Vô Quy]] — Người giao nhiệm vụ Thanh Minh Vệ cho Hàn Lập ở Thiên Uyên Thành.
 
@@ -124,6 +210,10 @@ title: "Nhân vật — Phàm Nhân Tu Tiên"
 - [[Trương Thiết]] — Bạn đồng môn của Hàn Lập, luyện Tượng Giáp Công; thi thể bị luyện thành cự hán, sau là Khúc Hồn.
 - [[Trương Tụ Nhi]] — Cháu ngoại Lý trưởng lão, thân thiết với Lệ Phi Vũ.
 - [[Vương Tuyệt Sở]] — Môn chủ Thất Huyền Môn.
+
+## Chân linh
+
+- [[Dương Lộc]] — Chân linh hàng phục Mã Lương để giữ mạng.
 
 ## Vạn Cổ tộc
 
@@ -155,10 +245,6 @@ title: "Nhân vật — Phàm Nhân Tu Tiên"
 - [[Quế sư đệ]] — Trưởng lão Nguyên Anh trung kỳ của người Đột Ngột, bị Hàn Lập phá Nguyên Anh và cướp mất Phệ Kim Trùng.
 - [[Ưng tiền bối]] — Lão trọc mi Nguyên Anh của người Đột Ngột, cảm nhận được áp lực lạ từ Hàn Lập nhưng không dám liều.
 
-## Linh Tộc
-
-- [[Húc Thiên]] — 1 trong Bát Đại Huyền Linh của Khí Linh tộc.
-
 ## Cổ Kiếm Môn
 
 - [[Hỏa Long Đồng Tử]] — Trưởng lão Cổ Kiếm Môn duy nhất thân với Lạc Vân Tông.
@@ -186,6 +272,11 @@ title: "Nhân vật — Phàm Nhân Tu Tiên"
 - [[Lữ Lạc]] — Trưởng lão Lạc Vân Tông, lo việc thu gom tài liệu cho Hàn Lập.
 - [[Trình sư huynh]] — Lão giả họ Trình, Đại trưởng lão Lạc Vân Tông; chỉ còn khoảng 10 năm thọ nguyên.
 - [[Điền Cầm Nhi]] — Thiếu nữ trúng độc được Hàn Lập cứu, có thiên phú trận pháp, nghi là chuyển thế của Tân Như Âm.
+
+## Thiên Vân 13 tộc
+
+- [[Liễu Thủy Nhi]] — Nữ tu đi cùng Hàn Lập và Thạch Côn vào Quảng Hàn Giới.
+- [[Thạch Côn]] — Người Thạch Kiển Tộc, đi cùng Hàn Lập vào Quảng Hàn Giới.
 
 ## Bách Xảo Viện
 
@@ -252,12 +343,17 @@ title: "Nhân vật — Phàm Nhân Tu Tiên"
 - [[Phong Nhạc]] — Tu sĩ Trúc Cơ, trưởng tử Phùng gia (Liêu Châu, Đại Tấn); trúng Khổ Độc, được Hàn Lập giữ mạng bằng Hạo Nguyên Đan.
 - [[Phùng Chẩm]] — Ma đạo tán tu được Phùng gia thu nhận rồi phản bội, hạ Khổ Độc lên Phong Nhạc.
 
-## Tu sĩ Linh giới
+## Chân Long tộc
 
-- [[Thanh Tiểu]] — Sư phụ của Châu nhi, Hóa Thần trung kỳ, tu công pháp phong thuộc tính.
-- [[Thải Lưu Anh]] — Mỹ phụ Tinh tộc, cần 3 người có Nguyên Từ Chi Thể để phá 1 cấm chế.
-- [[Tiêm Tiêm]] — Nữ tử rủ Hàn Lập vào Ma Kim Sơn Mạch.
-- [[Đoạn Thiên Nhận]] — Cường giả Hợp Thể kỳ ở Vân Thành, cùng Thải Lưu Anh nhắm vào Nghiễm Hàn Giới.
+- [[Phàn Bào Tử]] — Tử Tình Chân Long, hóa thiếu niên áo bạc.
+- [[Điền Phi Nhi]] — Người giả trang xin đi nhờ truyền tống trận, bạn của Phàn Bào Tử.
+
+## Huyết Thiên đại lục
+
+- [[Thanh Bình đạo nhân]] — Đại Thừa, vào Thiên Đỉnh cung cùng Tiêu Minh.
+- [[Tiêu Minh]] — Người đeo mặt nạ của Huyết Cốt Môn, có Cửu Mục Huyết Thiềm.
+- [[Văn Tâm Phượng]] — Nữ tu Huyễn Tâm môn, cùng Hàn Lập đấu với Minh giới.
+- [[Vạn Hoa phu nhân]] — Nữ Đại Thừa, vào Thiên Đỉnh cung cùng Tiêu Minh.
 
 ## Thiên Lan Thánh Điện
 
@@ -278,6 +374,10 @@ title: "Nhân vật — Phàm Nhân Tu Tiên"
 ## Dạ Lục tộc
 
 - [[Tần Hiểu]] — Nữ tử Dạ Lục tộc cầu viện nhóm Hàn Lập ở Địa Uyên.
+
+## Phi Linh tộc
+
+- [[Việt Long]] — Quái điểu chín đầu, có bảy đại động phủ ở đất Phi Linh.
 
 ## Quỷ Linh Môn
 

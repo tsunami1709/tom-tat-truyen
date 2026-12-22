@@ -161,7 +161,8 @@ def process(base):
                 continue
             heading = h.group(1).strip()
             num = re.match(r"Chương\s+([\d–-]+)", heading)
-            label = num.group(1) if num else heading
+            nt = re.match(r"Ngoại truyện\s+(\d+)", heading)
+            label = f"Ch.{num.group(1)}" if num else f"Ngoại truyện {nt.group(1)}" if nt else heading
             for m in re.finditer(r"\[\[(.*?)\]\]", new):
                 target = m.group(1).split("|")[0].split("#")[0].strip()
                 if target in appear:
@@ -175,7 +176,7 @@ def process(base):
         text = read(e["path"])
         refs = appear[e["file"]]
         if refs:
-            items = ", ".join(f"[[{f}#{h}|Ch.{lab}]]" for f, h, lab in refs)
+            items = ", ".join(f"[[{f}#{h}|{lab}]]" for f, h, lab in refs)
             block = f"{START}\n{len(refs)} chương: {items}\n{END}"
         else:
             block = f"{START}\n*Chưa xuất hiện trong phần đã tóm tắt.*\n{END}"

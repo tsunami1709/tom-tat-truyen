@@ -10,7 +10,7 @@ tags:
 | **Tác giả** | Vong Ngữ |
 | **Thể loại** | Tiên hiệp, tu luyện |
 | **Nhân vật chính** | [[Hàn Lập]] |
-| **Đã tóm tắt** | Chương 1–1600 |
+| **Đã tóm tắt** | Chương 1–2446 (hết) và ngoại truyện |
 
 ## Giới thiệu ngắn
 
@@ -50,6 +50,23 @@ tags:
 30. [[Chương 1451-1500]] — Địa Uyên · Nguyên Dao, Nghiên Lệ · Minh Hà Chi Địa
 31. [[Chương 1501-1550]] — Thoát Minh Hà · Thanh Nguyên Tử · Tiến giai Luyện Hư · Huyền Thiên chi tranh
 32. [[Chương 1551-1600]] — Giác Xi tộc · Vân Thành · Nghiễm Hàn Giới · Tứ tộc đấu giá
+33. [[Chương 1601-1650]] — Ma Kim Sơn Mạch · Cự viên · Chi tiên · Đa nhãn ma
+34. [[Chương 1651-1700]] — Rời núi · Vân Thành phong tỏa · Quảng Hàn Giới · Ám thú
+35. [[Chương 1701-1750]] — Kim đỉnh · Hư Linh Đan · Nhung tộc · Trở lại Thiên Uyên
+36. [[Chương 1751-1800]] — Tiến giai Hợp Thể · Hứa gia · Bạch Quả Nhi · Vạn Bảo đại hội
+37. [[Chương 1801-1850]] — Cứu Khí Linh Tử · Hắc Vực · Vạn Linh Đài · Hợp Thể trung kỳ
+38. [[Chương 1851-1900]] — Địa Uyên · Phệ Kim Trùng Vương · Ma kiếp · Thiên Uyên Thành bị vây
+39. [[Chương 1901-1950]] — Ỷ Thiên thành · Trấn Ma Tỏa · Huyết Quang Thánh Tổ · Hoàng Lương thạch linh
+40. [[Chương 1951-2000]] — Thoát thân · Bảo Hoa · Thanh Long vẫn lạc · Hợp Thể hậu kỳ
+41. [[Chương 2001-2050]] — Đại thắng · Vào Ma giới · Huyết Nha thành · Huyễn Dạ thành
+42. [[Chương 2051-2100]] — Mỏ Bạch gia · Huyễn Khiếu sa mạc · Khổ Linh Đảo · Nguyên Yểm Thánh Tổ
+43. [[Chương 2101-2150]] — Tịnh Linh Liên · Giải Đạo Nhân · Tử Linh · Về Mộc tộc
+44. [[Chương 2151-2200]] — Đại chiến Mộc tộc · Tiến cấp Đại Thừa · Đỗ Vũ · Đại lễ
+45. [[Chương 2201-2250]] — Hắc Kiêu Vương · Trở lại Ma giới · Minh Trùng Mẫu · Tử Linh tự do
+46. [[Chương 2251-2300]] — Mặc Linh Thánh Thuyền · Kim Đồng ra đời · Linh Vương · Tiểu Tu La giới
+47. [[Chương 2301-2350]] — Ngao Khiếu vẫn lạc · Cứu Thanh Nguyên Tử · Đấu giá · Huyết Thiên đại lục
+48. [[Chương 2351-2400]] — Thiên Đỉnh cung · Đấu Minh giới · Mã Lương · Gặp lại Nam Cung Uyển
+49. [[Chương 2401-2446]] — Trảm Chân Tiên · Đệ nhất Đại Thừa · Long đảo · Phi thăng · Ngoại truyện
 
 ## Tra cứu nhanh
 

@@ -12,9 +12,11 @@ tags:
 ## Diễn biến
 
 - Ch.1595: cùng Đoạn Thiên Nhận gặp Hàn Lập.
+- Ch.1665–1670: hiến kế tra gián điệp, thu Liễu Thủy Nhi làm đồ đệ.
+- Ch.1743–1745: chia linh dược Hàn Lập mang về.
 
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 1551-1600#Chương 1595 — Thải Lưu Anh|Ch.1595]], [[Chương 1551-1600#Chương 1596 — Giám định|Ch.1596]], [[Chương 1551-1600#Chương 1597 — Lưu Ly Thiên Hỏa Dịch|Ch.1597]]
+13 chương: [[Chương 1551-1600#Chương 1595 — Thải Lưu Anh|Ch.1595]], [[Chương 1551-1600#Chương 1596 — Giám định|Ch.1596]], [[Chương 1551-1600#Chương 1597 — Lưu Ly Thiên Hỏa Dịch|Ch.1597]], [[Chương 1651-1700#Chương 1664 — Viêm kim chi tinh|Ch.1664]], [[Chương 1651-1700#Chương 1665 — Sa lão phu nhân|Ch.1665]], [[Chương 1651-1700#Chương 1666 — Lai khách|Ch.1666]], [[Chương 1651-1700#Chương 1667 — Hợp kích bí thuật|Ch.1667]], [[Chương 1651-1700#Chương 1670 — Quảng Hàn Giới|Ch.1670]], [[Chương 1651-1700#Chương 1679 — Thiên Biến Huyễn Diện|Ch.1679]], [[Chương 1701-1750#Chương 1708 — Cân bằng cùng phá cửa|Ch.1708]], [[Chương 1701-1750#Chương 1743 — Linh dược cùng trao đổi|Ch.1743]], [[Chương 1701-1750#Chương 1744 — Dàn xếp ổn thoả|Ch.1744]], [[Chương 1701-1750#Chương 1745 — Cự linh phù và huyết ảnh|Ch.1745]]
 %%tu-dong-ket-thuc%%
