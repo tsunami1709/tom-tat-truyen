@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-11 chương: [[Chương 1-50#Chương 5 — Mặc Đại Phu|Ch.5]], [[Chương 1-50#Chương 6 — Khẩu quyết không tên|Ch.6]], [[Chương 1-50#Chương 7 — Tu luyện gian khổ|Ch.7]], [[Chương 1-50#Chương 8 — Đệ tử nhập môn|Ch.8]], [[Chương 1-50#Chương 9 — Tượng Giáp Công|Ch.9]], [[Chương 1-50#Chương 10 — Chiếc bình thần bí|Ch.10]], [[Chương 1-50#Chương 11 — Chiếc bình khó mở|Ch.11]], [[Chương 1-50#Chương 13 — Dị tượng khởi|Ch.13]], [[Chương 1-50#Chương 15 — Bốn năm sau|Ch.15]], [[Chương 51-100#Chương 63 — Chân dung|Ch.63]], [[Chương 51-100#Chương 64 — Khúc Hồn|Ch.64]]
+12 chương: [[Chương 1-50#Chương 5 — Mặc Đại Phu|Ch.5]], [[Chương 1-50#Chương 6 — Khẩu quyết không tên|Ch.6]], [[Chương 1-50#Chương 7 — Tu luyện gian khổ|Ch.7]], [[Chương 1-50#Chương 8 — Đệ tử nhập môn|Ch.8]], [[Chương 1-50#Chương 9 — Tượng Giáp Công|Ch.9]], [[Chương 1-50#Chương 10 — Chiếc bình thần bí|Ch.10]], [[Chương 1-50#Chương 11 — Chiếc bình khó mở|Ch.11]], [[Chương 1-50#Chương 13 — Dị tượng khởi|Ch.13]], [[Chương 1-50#Chương 15 — Bốn năm sau|Ch.15]], [[Chương 51-100#Chương 63 — Chân dung|Ch.63]], [[Chương 51-100#Chương 64 — Khúc Hồn|Ch.64]], [[Chương 301-350#Chương 337 — Ám thủ, Khúc Hồn|Ch.337]]
 %%tu-dong-ket-thuc%%

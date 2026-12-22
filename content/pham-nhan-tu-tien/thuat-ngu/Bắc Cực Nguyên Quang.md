@@ -15,6 +15,7 @@ tags:
 
 - Ch.1018: chặn cửa Côn Ngô điện.
 - Ch.1022: Hàn Lập thu được.
+- Ch.812: lần đầu gặp trong Trụy Ma Cốc.
 
 ## Xuất hiện ở
 

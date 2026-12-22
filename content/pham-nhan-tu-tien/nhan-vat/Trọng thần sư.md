@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 858-900#Chương 859 — Uy Đan|Ch.859]], [[Chương 858-900#Chương 876 — Rời Xa|Ch.876]]
+2 chương: [[Chương 851-900#Chương 859 — Uy Đan|Ch.859]], [[Chương 851-900#Chương 876 — Rời Xa|Ch.876]]
 %%tu-dong-ket-thuc%%

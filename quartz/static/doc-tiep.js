@@ -30,8 +30,9 @@
   }
   // File chương đã đổi tên (gộp lại thành 50 chương/file): sửa vị trí cũ cho đúng file mới.
   var RENAMED = {
-    "pham-nhan-tu-tien/chuong-858-879": function () { return "pham-nhan-tu-tien/chuong-858-900" },
-    "pham-nhan-tu-tien/chuong-880-900": function () { return "pham-nhan-tu-tien/chuong-858-900" },
+    "pham-nhan-tu-tien/chuong-858-879": function () { return "pham-nhan-tu-tien/chuong-851-900" },
+    "pham-nhan-tu-tien/chuong-880-900": function () { return "pham-nhan-tu-tien/chuong-851-900" },
+    "pham-nhan-tu-tien/chuong-858-900": function () { return "pham-nhan-tu-tien/chuong-851-900" },
     "pham-nhan-tu-tien/chuong-901-940": function () { return "pham-nhan-tu-tien/chuong-901-950" },
     "pham-nhan-tu-tien/chuong-941-1000": function (n) {
       return n <= 950 ? "pham-nhan-tu-tien/chuong-901-950" : "pham-nhan-tu-tien/chuong-951-1000"

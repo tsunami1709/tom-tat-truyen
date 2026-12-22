@@ -14,5 +14,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-8 chương: [[Chương 858-900#Chương 877 — Thương Lộ Bộ|Ch.877]], [[Chương 858-900#Chương 879 — Vô Vọng Chi Tai|Ch.879]], [[Chương 858-900#Chương 881 — Ma Trùng Yêu Thi|Ch.881]], [[Chương 858-900#Chương 884 — Trú Địa|Ch.884]], [[Chương 858-900#Chương 888 — Nguy Cơ|Ch.888]], [[Chương 858-900#Chương 890 — Kim Diễm Thạch|Ch.890]], [[Chương 858-900#Chương 891 — Xuất Thủ|Ch.891]], [[Chương 858-900#Chương 892 — Thiên Lan Thánh Nữ|Ch.892]]
+10 chương: [[Chương 701-750#Chương 733 — Bại lộ|Ch.733]], [[Chương 751-800#Chương 780 — Sau đại chiến|Ch.780]], [[Chương 851-900#Chương 877 — Thương Lộ Bộ|Ch.877]], [[Chương 851-900#Chương 879 — Vô Vọng Chi Tai|Ch.879]], [[Chương 851-900#Chương 881 — Ma Trùng Yêu Thi|Ch.881]], [[Chương 851-900#Chương 884 — Trú Địa|Ch.884]], [[Chương 851-900#Chương 888 — Nguy Cơ|Ch.888]], [[Chương 851-900#Chương 890 — Kim Diễm Thạch|Ch.890]], [[Chương 851-900#Chương 891 — Xuất Thủ|Ch.891]], [[Chương 851-900#Chương 892 — Thiên Lan Thánh Nữ|Ch.892]]
 %%tu-dong-ket-thuc%%

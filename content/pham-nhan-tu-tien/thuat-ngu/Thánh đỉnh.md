@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 858-900#Chương 897 — Kinh Chuyến|Ch.897]], [[Chương 1001-1050#Chương 1011 — Nhất Phiến Kinh Địch|Ch.1011]]
+2 chương: [[Chương 851-900#Chương 897 — Kinh Chuyến|Ch.897]], [[Chương 1001-1050#Chương 1011 — Nhất Phiến Kinh Địch|Ch.1011]]
 %%tu-dong-ket-thuc%%

@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 858-900#Chương 859 — Uy Đan|Ch.859]]
+1 chương: [[Chương 851-900#Chương 859 — Uy Đan|Ch.859]]
 %%tu-dong-ket-thuc%%

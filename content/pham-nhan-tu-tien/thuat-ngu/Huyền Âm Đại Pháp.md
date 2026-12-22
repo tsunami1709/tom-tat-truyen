@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 858-900#Chương 876 — Rời Xa|Ch.876]]
+1 chương: [[Chương 851-900#Chương 876 — Rời Xa|Ch.876]]
 %%tu-dong-ket-thuc%%

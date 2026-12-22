@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 858-900#Chương 858 — Trở Về Lạc Vân Tông|Ch.858]], [[Chương 1251-1300#Chương 1254 — Ngũ Long Hải|Ch.1254]], [[Chương 1301-1350#Chương 1336 — Đấu giá|Ch.1336]], [[Chương 1351-1400#Chương 1357 — Sá linh tì bà|Ch.1357]], [[Chương 1501-1550#Chương 1515 — Tân Thanh Nguyên Kiếm Quyết|Ch.1515]], [[Chương 1501-1550#Chương 1519 — Xuân Lê, Thanh Bàn|Ch.1519]]
+12 chương: [[Chương 501-550#Chương 527 — Bất tốc chi khách|Ch.527]], [[Chương 601-650#Chương 602 — Huyết Ảnh Độn|Ch.602]], [[Chương 601-650#Chương 634 — Kết anh (thượng)|Ch.634]], [[Chương 601-650#Chương 643 — Đại Canh Kiếm Trận|Ch.643]], [[Chương 651-700#Chương 685 — Hoang địa hung hiểm|Ch.685]], [[Chương 751-800#Chương 762 — Địch mưu khải|Ch.762]], [[Chương 851-900#Chương 858 — Trở Về Lạc Vân Tông|Ch.858]], [[Chương 1251-1300#Chương 1254 — Ngũ Long Hải|Ch.1254]], [[Chương 1301-1350#Chương 1336 — Đấu giá|Ch.1336]], [[Chương 1351-1400#Chương 1357 — Sá linh tì bà|Ch.1357]], [[Chương 1501-1550#Chương 1515 — Tân Thanh Nguyên Kiếm Quyết|Ch.1515]], [[Chương 1501-1550#Chương 1519 — Xuân Lê, Thanh Bàn|Ch.1519]]
 %%tu-dong-ket-thuc%%

@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 858-900#Chương 874 — Thạch Bi Tàn Phiến|Ch.874]], [[Chương 858-900#Chương 875 — Tu Phiến|Ch.875]], [[Chương 951-1000#Chương 952 — Xôn Xao|Ch.952]], [[Chương 951-1000#Chương 953 — Thu Hoạch Ngoài Ý Muốn|Ch.953]], [[Chương 951-1000#Chương 964 — Liệt Hồn|Ch.964]], [[Chương 1001-1050#Chương 1029 — Ma Nhận Nghi Vấn|Ch.1029]]
+6 chương: [[Chương 851-900#Chương 874 — Thạch Bi Tàn Phiến|Ch.874]], [[Chương 851-900#Chương 875 — Tu Phiến|Ch.875]], [[Chương 951-1000#Chương 952 — Xôn Xao|Ch.952]], [[Chương 951-1000#Chương 953 — Thu Hoạch Ngoài Ý Muốn|Ch.953]], [[Chương 951-1000#Chương 964 — Liệt Hồn|Ch.964]], [[Chương 1001-1050#Chương 1029 — Ma Nhận Nghi Vấn|Ch.1029]]
 %%tu-dong-ket-thuc%%

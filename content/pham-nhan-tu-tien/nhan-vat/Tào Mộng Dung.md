@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 858-900#Chương 899 — Tào Mộng Dung|Ch.899]], [[Chương 858-900#Chương 900 — Ác Khách|Ch.900]], [[Chương 901-950#Chương 932 — Bất Ngờ Gặp Cố Nhân|Ch.932]], [[Chương 951-1000#Chương 970 — Song Hạt Sơn|Ch.970]]
+4 chương: [[Chương 851-900#Chương 899 — Tào Mộng Dung|Ch.899]], [[Chương 851-900#Chương 900 — Ác Khách|Ch.900]], [[Chương 901-950#Chương 932 — Bất Ngờ Gặp Cố Nhân|Ch.932]], [[Chương 951-1000#Chương 970 — Song Hạt Sơn|Ch.970]]
 %%tu-dong-ket-thuc%%

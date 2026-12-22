@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-5 chương: [[Chương 901-950#Chương 940 — Không Hẹn Mà Gặp|Ch.940]], [[Chương 901-950#Chương 941 — Uy Hiếp|Ch.941]], [[Chương 951-1000#Chương 999 — Sát Tâm Đại Khởi|Ch.999]], [[Chương 1201-1250#Chương 1220 — Trùng Kích Hóa Thần Kỳ|Ch.1220]], [[Chương 1201-1250#Chương 1222 — Thiên Cơ điện|Ch.1222]]
+7 chương: [[Chương 751-800#Chương 786 — Quỷ la phiên|Ch.786]], [[Chương 751-800#Chương 787 — Thôn ma đạm quỷ|Ch.787]], [[Chương 901-950#Chương 940 — Không Hẹn Mà Gặp|Ch.940]], [[Chương 901-950#Chương 941 — Uy Hiếp|Ch.941]], [[Chương 951-1000#Chương 999 — Sát Tâm Đại Khởi|Ch.999]], [[Chương 1201-1250#Chương 1220 — Trùng Kích Hóa Thần Kỳ|Ch.1220]], [[Chương 1201-1250#Chương 1222 — Thiên Cơ điện|Ch.1222]]
 %%tu-dong-ket-thuc%%

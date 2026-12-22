@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 858-900#Chương 862 — Phi Kiếm Cùng Khôi Lỗi|Ch.862]]
+1 chương: [[Chương 851-900#Chương 862 — Phi Kiếm Cùng Khôi Lỗi|Ch.862]]
 %%tu-dong-ket-thuc%%

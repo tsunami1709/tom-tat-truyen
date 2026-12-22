@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 858-900#Chương 866 — Yêu Cầu Của Chí Dương|Ch.866]], [[Chương 858-900#Chương 869 — Thông Bảo Quyết|Ch.869]]
+4 chương: [[Chương 551-600#Chương 593 — Ủy thân chi cử|Ch.593]], [[Chương 851-900#Chương 857 — Xoáy nước|Ch.857]], [[Chương 851-900#Chương 866 — Yêu Cầu Của Chí Dương|Ch.866]], [[Chương 851-900#Chương 869 — Thông Bảo Quyết|Ch.869]]
 %%tu-dong-ket-thuc%%

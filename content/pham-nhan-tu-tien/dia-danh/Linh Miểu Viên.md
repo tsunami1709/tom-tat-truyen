@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 858-900#Chương 863 — Càn Khôn Tháp|Ch.863]], [[Chương 1201-1250#Chương 1222 — Thiên Cơ điện|Ch.1222]]
+9 chương: [[Chương 801-850#Chương 822 — Linh Miểu Viên|Ch.822]], [[Chương 801-850#Chương 826 — Hoạ trục|Ch.826]], [[Chương 801-850#Chương 827 — Thần thức hóa ngàn|Ch.827]], [[Chương 801-850#Chương 834 — Thông đạo|Ch.834]], [[Chương 801-850#Chương 835 — Ma Khu|Ch.835]], [[Chương 851-900#Chương 852 — Ngân diễm|Ch.852]], [[Chương 851-900#Chương 855 — Thoát thân|Ch.855]], [[Chương 851-900#Chương 863 — Càn Khôn Tháp|Ch.863]], [[Chương 1201-1250#Chương 1222 — Thiên Cơ điện|Ch.1222]]
 %%tu-dong-ket-thuc%%

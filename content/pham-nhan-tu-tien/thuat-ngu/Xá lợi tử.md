@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 858-900#Chương 887 — Phùng Gia Mật Quật|Ch.887]], [[Chương 901-950#Chương 911 — Vào Mật Quật|Ch.911]], [[Chương 901-950#Chương 912 — Minh Vương Quyết|Ch.912]]
+3 chương: [[Chương 851-900#Chương 887 — Phùng Gia Mật Quật|Ch.887]], [[Chương 901-950#Chương 911 — Vào Mật Quật|Ch.911]], [[Chương 901-950#Chương 912 — Minh Vương Quyết|Ch.912]]
 %%tu-dong-ket-thuc%%

@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 858-900#Chương 866 — Yêu Cầu Của Chí Dương|Ch.866]], [[Chương 858-900#Chương 868 — Luyện Hóa|Ch.868]], [[Chương 858-900#Chương 869 — Thông Bảo Quyết|Ch.869]], [[Chương 858-900#Chương 873 — Đắc Linh Đảo|Ch.873]], [[Chương 1151-1200#Chương 1180 — Giải cứu|Ch.1180]], [[Chương 1151-1200#Chương 1184 — Thu Anh|Ch.1184]]
+6 chương: [[Chương 851-900#Chương 866 — Yêu Cầu Của Chí Dương|Ch.866]], [[Chương 851-900#Chương 868 — Luyện Hóa|Ch.868]], [[Chương 851-900#Chương 869 — Thông Bảo Quyết|Ch.869]], [[Chương 851-900#Chương 873 — Đắc Linh Đảo|Ch.873]], [[Chương 1151-1200#Chương 1180 — Giải cứu|Ch.1180]], [[Chương 1151-1200#Chương 1184 — Thu Anh|Ch.1184]]
 %%tu-dong-ket-thuc%%

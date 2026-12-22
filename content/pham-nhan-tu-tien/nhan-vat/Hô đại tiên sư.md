@@ -14,5 +14,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 858-900#Chương 879 — Vô Vọng Chi Tai|Ch.879]], [[Chương 858-900#Chương 880 — Lòng Mang Tâm Sự|Ch.880]], [[Chương 858-900#Chương 881 — Ma Trùng Yêu Thi|Ch.881]]
+3 chương: [[Chương 851-900#Chương 879 — Vô Vọng Chi Tai|Ch.879]], [[Chương 851-900#Chương 880 — Lòng Mang Tâm Sự|Ch.880]], [[Chương 851-900#Chương 881 — Ma Trùng Yêu Thi|Ch.881]]
 %%tu-dong-ket-thuc%%

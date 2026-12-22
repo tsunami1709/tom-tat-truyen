@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 858-900#Chương 890 — Kim Diễm Thạch|Ch.890]], [[Chương 858-900#Chương 891 — Xuất Thủ|Ch.891]]
+2 chương: [[Chương 851-900#Chương 890 — Kim Diễm Thạch|Ch.890]], [[Chương 851-900#Chương 891 — Xuất Thủ|Ch.891]]
 %%tu-dong-ket-thuc%%

@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-10 chương: [[Chương 1-50#Chương 42 — Vân Sí Điểu|Ch.42]], [[Chương 51-100#Chương 56 — Quang cầu chi chiến|Ch.56]], [[Chương 51-100#Chương 57 — Thân tỉnh địch vong|Ch.57]], [[Chương 51-100#Chương 58 — Tu tiên giả|Ch.58]], [[Chương 51-100#Chương 59 — Tam đại thiết tắc|Ch.59]], [[Chương 51-100#Chương 60 — Thí độc|Ch.60]], [[Chương 51-100#Chương 61 — Thần diệt|Ch.61]], [[Chương 51-100#Chương 64 — Khúc Hồn|Ch.64]], [[Chương 51-100#Chương 67 — Hỏa Đạn Thuật|Ch.67]], [[Chương 51-100#Chương 75 — Pháp vũ tịnh dụng|Ch.75]]
+11 chương: [[Chương 1-50#Chương 42 — Vân Sí Điểu|Ch.42]], [[Chương 51-100#Chương 56 — Quang cầu chi chiến|Ch.56]], [[Chương 51-100#Chương 57 — Thân tỉnh địch vong|Ch.57]], [[Chương 51-100#Chương 58 — Tu tiên giả|Ch.58]], [[Chương 51-100#Chương 59 — Tam đại thiết tắc|Ch.59]], [[Chương 51-100#Chương 60 — Thí độc|Ch.60]], [[Chương 51-100#Chương 61 — Thần diệt|Ch.61]], [[Chương 51-100#Chương 64 — Khúc Hồn|Ch.64]], [[Chương 51-100#Chương 67 — Hỏa Đạn Thuật|Ch.67]], [[Chương 51-100#Chương 75 — Pháp vũ tịnh dụng|Ch.75]], [[Chương 101-150#Chương 117 — Ngôn hòa|Ch.117]]
 %%tu-dong-ket-thuc%%

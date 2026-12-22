@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 858-900#Chương 864 — Xem Lễ|Ch.864]], [[Chương 1151-1200#Chương 1171 — Áp Phục Lưỡng Tông|Ch.1171]]
+2 chương: [[Chương 851-900#Chương 864 — Xem Lễ|Ch.864]], [[Chương 1151-1200#Chương 1171 — Áp Phục Lưỡng Tông|Ch.1171]]
 %%tu-dong-ket-thuc%%
