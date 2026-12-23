@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 851-900#Chương 863 — Càn Khôn Tháp|Ch.863]], [[Chương 851-900#Chương 867 — Thắng Bại|Ch.867]]
+2 chương: [[pham-nhan-tu-tien/Chương 851-900#Chương 863 — Càn Khôn Tháp|Ch.863]], [[pham-nhan-tu-tien/Chương 851-900#Chương 867 — Thắng Bại|Ch.867]]
 %%tu-dong-ket-thuc%%

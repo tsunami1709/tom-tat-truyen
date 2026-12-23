@@ -21,5 +21,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 901-950#Chương 911 — Vào Mật Quật|Ch.911]], [[Chương 901-950#Chương 928 — Nhạc Dương Cung|Ch.928]], [[Chương 901-950#Chương 935 — Ra Oai|Ch.935]]
+3 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 911 — Vào Mật Quật|Ch.911]], [[pham-nhan-tu-tien/Chương 901-950#Chương 928 — Nhạc Dương Cung|Ch.928]], [[pham-nhan-tu-tien/Chương 901-950#Chương 935 — Ra Oai|Ch.935]]
 %%tu-dong-ket-thuc%%

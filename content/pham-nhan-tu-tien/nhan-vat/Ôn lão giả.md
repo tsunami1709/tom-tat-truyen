@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 951-1000#Chương 958 — Lý Sư Điệt|Ch.958]], [[Chương 951-1000#Chương 960 — Mật Phù Cùng Bát Cấp Ác Giao|Ch.960]]
+2 chương: [[pham-nhan-tu-tien/Chương 951-1000#Chương 958 — Lý Sư Điệt|Ch.958]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 960 — Mật Phù Cùng Bát Cấp Ác Giao|Ch.960]]
 %%tu-dong-ket-thuc%%

@@ -20,5 +20,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 951-1000#Chương 972 — Bội Anh Đan Và Âm Chi Mã|Ch.972]], [[Chương 951-1000#Chương 973 — Minh Hà Chi Hiệt|Ch.973]], [[Chương 951-1000#Chương 981 — Thi Lang|Ch.981]], [[Chương 951-1000#Chương 982 — Sát Hồn Ti|Ch.982]], [[Chương 951-1000#Chương 985 — Tà Nguyệt Huyễn Kính|Ch.985]], [[Chương 951-1000#Chương 986 — Một Kích Phá Pháp|Ch.986]]
+6 chương: [[pham-nhan-tu-tien/Chương 951-1000#Chương 972 — Bội Anh Đan Và Âm Chi Mã|Ch.972]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 973 — Minh Hà Chi Hiệt|Ch.973]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 981 — Thi Lang|Ch.981]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 982 — Sát Hồn Ti|Ch.982]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 985 — Tà Nguyệt Huyễn Kính|Ch.985]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 986 — Một Kích Phá Pháp|Ch.986]]
 %%tu-dong-ket-thuc%%

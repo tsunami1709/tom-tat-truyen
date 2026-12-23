@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 2251-2300#Chương 2267 — Tiểu Tu La giới|Ch.2267]], [[Chương 2251-2300#Chương 2271 — Mã Lương|Ch.2271]], [[Chương 2251-2300#Chương 2300 — Tộc thệ|Ch.2300]], [[Chương 2301-2350#Chương 2301 — Gặp lại Linh Vương|Ch.2301]]
+4 chương: [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2267 — Tiểu Tu La giới|Ch.2267]], [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2271 — Mã Lương|Ch.2271]], [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2300 — Tộc thệ|Ch.2300]], [[pham-nhan-tu-tien/Chương 2301-2350#Chương 2301 — Gặp lại Linh Vương|Ch.2301]]
 %%tu-dong-ket-thuc%%

@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 901-950#Chương 920 — Bạch Lộ Thư Viện|Ch.920]], [[Chương 901-950#Chương 921 — Đạo Cô Và Hoàng Thanh Quan|Ch.921]]
+2 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 920 — Bạch Lộ Thư Viện|Ch.920]], [[pham-nhan-tu-tien/Chương 901-950#Chương 921 — Đạo Cô Và Hoàng Thanh Quan|Ch.921]]
 %%tu-dong-ket-thuc%%

@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 2001-2050#Chương 2030 — Ám huyết ngũ sắc linh|Ch.2030]], [[Chương 2001-2050#Chương 2031 — Thánh chuyên và Huyết nha thành chủ|Ch.2031]], [[Chương 2001-2050#Chương 2035 — Khấp Linh Bí Tàng|Ch.2035]], [[Chương 2001-2050#Chương 2036 — Thất Sát huyết sát cùng Hắc Cốt ma trùng|Ch.2036]], [[Chương 2001-2050#Chương 2038 — Thú triều cùng Trùng triều|Ch.2038]], [[Chương 2001-2050#Chương 2042 — Trùng tu linh quyết|Ch.2042]], [[Chương 2201-2250#Chương 2250 — Bảo tàng hiện ra|Ch.2250]]
+7 chương: [[pham-nhan-tu-tien/Chương 2001-2050#Chương 2030 — Ám huyết ngũ sắc linh|Ch.2030]], [[pham-nhan-tu-tien/Chương 2001-2050#Chương 2031 — Thánh chuyên và Huyết nha thành chủ|Ch.2031]], [[pham-nhan-tu-tien/Chương 2001-2050#Chương 2035 — Khấp Linh Bí Tàng|Ch.2035]], [[pham-nhan-tu-tien/Chương 2001-2050#Chương 2036 — Thất Sát huyết sát cùng Hắc Cốt ma trùng|Ch.2036]], [[pham-nhan-tu-tien/Chương 2001-2050#Chương 2038 — Thú triều cùng Trùng triều|Ch.2038]], [[pham-nhan-tu-tien/Chương 2001-2050#Chương 2042 — Trùng tu linh quyết|Ch.2042]], [[pham-nhan-tu-tien/Chương 2201-2250#Chương 2250 — Bảo tàng hiện ra|Ch.2250]]
 %%tu-dong-ket-thuc%%

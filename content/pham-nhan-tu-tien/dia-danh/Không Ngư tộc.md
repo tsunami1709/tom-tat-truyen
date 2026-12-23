@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-8 chương: [[Chương 2251-2300#Chương 2274 — Theo đuôi|Ch.2274]], [[Chương 2251-2300#Chương 2276 — Bí ẩn|Ch.2276]], [[Chương 2251-2300#Chương 2277 — Huyền Vũ chân huyết|Ch.2277]], [[Chương 2251-2300#Chương 2292 — Thánh vật của Không Ngư tộc|Ch.2292]], [[Chương 2251-2300#Chương 2297 — Kiện thánh vật thứ hai|Ch.2297]], [[Chương 2251-2300#Chương 2298 — Không Ngư tộc trưởng|Ch.2298]], [[Chương 2301-2350#Chương 2301 — Gặp lại Linh Vương|Ch.2301]], [[Chương 2301-2350#Chương 2303 — Tâm đắc về pháp tắc|Ch.2303]]
+8 chương: [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2274 — Theo đuôi|Ch.2274]], [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2276 — Bí ẩn|Ch.2276]], [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2277 — Huyền Vũ chân huyết|Ch.2277]], [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2292 — Thánh vật của Không Ngư tộc|Ch.2292]], [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2297 — Kiện thánh vật thứ hai|Ch.2297]], [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2298 — Không Ngư tộc trưởng|Ch.2298]], [[pham-nhan-tu-tien/Chương 2301-2350#Chương 2301 — Gặp lại Linh Vương|Ch.2301]], [[pham-nhan-tu-tien/Chương 2301-2350#Chương 2303 — Tâm đắc về pháp tắc|Ch.2303]]
 %%tu-dong-ket-thuc%%

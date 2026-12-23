@@ -21,5 +21,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 901-950#Chương 907 — Hỏa Dung Tinh|Ch.907]], [[Chương 901-950#Chương 908 — Tinh Hóa Yêu Đan|Ch.908]]
+2 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 907 — Hỏa Dung Tinh|Ch.907]], [[pham-nhan-tu-tien/Chương 901-950#Chương 908 — Tinh Hóa Yêu Đan|Ch.908]]
 %%tu-dong-ket-thuc%%

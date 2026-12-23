@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 1101-1150#Chương 1119 — Hoàng Tuyền Quỷ Mẫu|Ch.1119]], [[Chương 1101-1150#Chương 1120 — Truyền tống chi chiến|Ch.1120]], [[Chương 1101-1150#Chương 1121 — Trọng phản cố địa Hư Thiên điện|Ch.1121]]
+3 chương: [[pham-nhan-tu-tien/Chương 1101-1150#Chương 1119 — Hoàng Tuyền Quỷ Mẫu|Ch.1119]], [[pham-nhan-tu-tien/Chương 1101-1150#Chương 1120 — Truyền tống chi chiến|Ch.1120]], [[pham-nhan-tu-tien/Chương 1101-1150#Chương 1121 — Trọng phản cố địa Hư Thiên điện|Ch.1121]]
 %%tu-dong-ket-thuc%%

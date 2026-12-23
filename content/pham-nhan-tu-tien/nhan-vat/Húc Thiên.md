@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 1251-1300#Chương 1297 — Linh Tộc viện quân|Ch.1297]], [[Chương 1251-1300#Chương 1299 — Phệ Viêm|Ch.1299]], [[Chương 1301-1350#Chương 1301 — Đại hiển thần thông|Ch.1301]], [[Chương 1301-1350#Chương 1305 — Cự nhân chi chiến|Ch.1305]], [[Chương 1301-1350#Chương 1306 — Thần huyết chi tranh|Ch.1306]], [[Chương 1301-1350#Chương 1307 — Sơ chiến Luyện Hư|Ch.1307]], [[Chương 1301-1350#Chương 1308 — Phệ Linh chi uy|Ch.1308]]
+7 chương: [[pham-nhan-tu-tien/Chương 1251-1300#Chương 1297 — Linh Tộc viện quân|Ch.1297]], [[pham-nhan-tu-tien/Chương 1251-1300#Chương 1299 — Phệ Viêm|Ch.1299]], [[pham-nhan-tu-tien/Chương 1301-1350#Chương 1301 — Đại hiển thần thông|Ch.1301]], [[pham-nhan-tu-tien/Chương 1301-1350#Chương 1305 — Cự nhân chi chiến|Ch.1305]], [[pham-nhan-tu-tien/Chương 1301-1350#Chương 1306 — Thần huyết chi tranh|Ch.1306]], [[pham-nhan-tu-tien/Chương 1301-1350#Chương 1307 — Sơ chiến Luyện Hư|Ch.1307]], [[pham-nhan-tu-tien/Chương 1301-1350#Chương 1308 — Phệ Linh chi uy|Ch.1308]]
 %%tu-dong-ket-thuc%%

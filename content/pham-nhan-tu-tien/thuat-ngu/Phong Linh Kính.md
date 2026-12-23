@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 501-550#Chương 546 — Phong lôi hợp|Ch.546]], [[Chương 501-550#Chương 550 — Đào nặc dữ truy sát|Ch.550]], [[Chương 551-600#Chương 551 — Lôi độn thuật|Ch.551]], [[Chương 551-600#Chương 557 — Ý ngoại sậu khởi|Ch.557]], [[Chương 551-600#Chương 558 — Liệt phong tái hiện|Ch.558]], [[Chương 601-650#Chương 601 — Giải trừ hậu hoạn|Ch.601]], [[Chương 601-650#Chương 602 — Huyết Ảnh Độn|Ch.602]]
+7 chương: [[pham-nhan-tu-tien/Chương 501-550#Chương 546 — Phong lôi hợp|Ch.546]], [[pham-nhan-tu-tien/Chương 501-550#Chương 550 — Đào nặc dữ truy sát|Ch.550]], [[pham-nhan-tu-tien/Chương 551-600#Chương 551 — Lôi độn thuật|Ch.551]], [[pham-nhan-tu-tien/Chương 551-600#Chương 557 — Ý ngoại sậu khởi|Ch.557]], [[pham-nhan-tu-tien/Chương 551-600#Chương 558 — Liệt phong tái hiện|Ch.558]], [[pham-nhan-tu-tien/Chương 601-650#Chương 601 — Giải trừ hậu hoạn|Ch.601]], [[pham-nhan-tu-tien/Chương 601-650#Chương 602 — Huyết Ảnh Độn|Ch.602]]
 %%tu-dong-ket-thuc%%

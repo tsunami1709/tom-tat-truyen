@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 2401-2446#Chương 2425 — Chưởng Thiên Bình|Ch.2425]], [[Chương 2401-2446#Chương 2432 — Gặp Lại Linh Vương|Ch.2432]], [[Chương 2401-2446#Chương 2435 — Bình Linh trở về|Ch.2435]]
+3 chương: [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2425 — Chưởng Thiên Bình|Ch.2425]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2432 — Gặp Lại Linh Vương|Ch.2432]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2435 — Bình Linh trở về|Ch.2435]]
 %%tu-dong-ket-thuc%%

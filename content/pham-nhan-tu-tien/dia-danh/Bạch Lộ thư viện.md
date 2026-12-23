@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 901-950#Chương 920 — Bạch Lộ Thư Viện|Ch.920]]
+1 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 920 — Bạch Lộ Thư Viện|Ch.920]]
 %%tu-dong-ket-thuc%%

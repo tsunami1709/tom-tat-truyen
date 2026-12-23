@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-5 chương: [[Chương 2301-2350#Chương 2335 — Yểm Long và Điền Phi Nhi|Ch.2335]], [[Chương 2301-2350#Chương 2339 — Thành Huyết Hạc|Ch.2339]], [[Chương 2401-2446#Chương 2436 — Sứ giả Long đảo|Ch.2436]], [[Chương 2401-2446#Chương 2437 — Long đảo|Ch.2437]], [[Chương 2401-2446#Chương 2439 — Trao đổi, đại hội|Ch.2439]]
+5 chương: [[pham-nhan-tu-tien/Chương 2301-2350#Chương 2335 — Yểm Long và Điền Phi Nhi|Ch.2335]], [[pham-nhan-tu-tien/Chương 2301-2350#Chương 2339 — Thành Huyết Hạc|Ch.2339]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2436 — Sứ giả Long đảo|Ch.2436]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2437 — Long đảo|Ch.2437]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2439 — Trao đổi, đại hội|Ch.2439]]
 %%tu-dong-ket-thuc%%

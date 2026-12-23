@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-9 chương: [[Chương 1351-1400#Chương 1375 — Mộc phượng|Ch.1375]], [[Chương 1351-1400#Chương 1376 — Hoàn thành nhiệm vụ|Ch.1376]], [[Chương 1351-1400#Chương 1377 — Hồn phách Chân linh|Ch.1377]], [[Chương 1351-1400#Chương 1378 — Huyết Tinh Ma Ha Kiếm|Ch.1378]], [[Chương 1351-1400#Chương 1379 — Xích quỷ|Ch.1379]], [[Chương 1351-1400#Chương 1380 — Lực áp Hắc Phượng|Ch.1380]], [[Chương 1351-1400#Chương 1382 — Kiếm trận vs huyết kiếm|Ch.1382]], [[Chương 1351-1400#Chương 1383 — Thiên phượng chi linh|Ch.1383]], [[Chương 1351-1400#Chương 1384 — Ám thủ|Ch.1384]]
+9 chương: [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1375 — Mộc phượng|Ch.1375]], [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1376 — Hoàn thành nhiệm vụ|Ch.1376]], [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1377 — Hồn phách Chân linh|Ch.1377]], [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1378 — Huyết Tinh Ma Ha Kiếm|Ch.1378]], [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1379 — Xích quỷ|Ch.1379]], [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1380 — Lực áp Hắc Phượng|Ch.1380]], [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1382 — Kiếm trận vs huyết kiếm|Ch.1382]], [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1383 — Thiên phượng chi linh|Ch.1383]], [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1384 — Ám thủ|Ch.1384]]
 %%tu-dong-ket-thuc%%

@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 2101-2150#Chương 2131 — Thu lấy tinh thể|Ch.2131]], [[Chương 2101-2150#Chương 2135 — Đại chiến trong tuyệt trận (thượng)|Ch.2135]], [[Chương 2101-2150#Chương 2137 — Linh vực lại xuất hiện|Ch.2137]], [[Chương 2101-2150#Chương 2138 — Sợ hãi thối lui|Ch.2138]]
+4 chương: [[pham-nhan-tu-tien/Chương 2101-2150#Chương 2131 — Thu lấy tinh thể|Ch.2131]], [[pham-nhan-tu-tien/Chương 2101-2150#Chương 2135 — Đại chiến trong tuyệt trận (thượng)|Ch.2135]], [[pham-nhan-tu-tien/Chương 2101-2150#Chương 2137 — Linh vực lại xuất hiện|Ch.2137]], [[pham-nhan-tu-tien/Chương 2101-2150#Chương 2138 — Sợ hãi thối lui|Ch.2138]]
 %%tu-dong-ket-thuc%%

@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-5 chương: [[Chương 2351-2400#Chương 2374 — Đại chiến sắp bắt đầu|Ch.2374]], [[Chương 2351-2400#Chương 2380 — Liên Thai Huyết Cốt|Ch.2380]], [[Chương 2351-2400#Chương 2381 — Chuyển Luân Vương|Ch.2381]], [[Chương 2351-2400#Chương 2382 — Thắng bại|Ch.2382]], [[Chương 2351-2400#Chương 2383 — Thảo Ma|Ch.2383]]
+5 chương: [[pham-nhan-tu-tien/Chương 2351-2400#Chương 2374 — Đại chiến sắp bắt đầu|Ch.2374]], [[pham-nhan-tu-tien/Chương 2351-2400#Chương 2380 — Liên Thai Huyết Cốt|Ch.2380]], [[pham-nhan-tu-tien/Chương 2351-2400#Chương 2381 — Chuyển Luân Vương|Ch.2381]], [[pham-nhan-tu-tien/Chương 2351-2400#Chương 2382 — Thắng bại|Ch.2382]], [[pham-nhan-tu-tien/Chương 2351-2400#Chương 2383 — Thảo Ma|Ch.2383]]
 %%tu-dong-ket-thuc%%

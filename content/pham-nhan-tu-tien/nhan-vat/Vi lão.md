@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 901-950#Chương 923 — Luyện Khí Điện|Ch.923]], [[Chương 901-950#Chương 927 — Phong Khởi Sạ Khởi|Ch.927]]
+2 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 923 — Luyện Khí Điện|Ch.923]], [[pham-nhan-tu-tien/Chương 901-950#Chương 927 — Phong Khởi Sạ Khởi|Ch.927]]
 %%tu-dong-ket-thuc%%

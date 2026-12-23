@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 1201-1250#Chương 1235 — Ma Đà Sơn|Ch.1235]], [[Chương 1201-1250#Chương 1236 — Khách tới Ma Cung|Ch.1236]], [[Chương 1201-1250#Chương 1241 — Bát Xích Linh và Đề Hồn Thú|Ch.1241]], [[Chương 1201-1250#Chương 1242 — Hỏa Ngục|Ch.1242]]
+4 chương: [[pham-nhan-tu-tien/Chương 1201-1250#Chương 1235 — Ma Đà Sơn|Ch.1235]], [[pham-nhan-tu-tien/Chương 1201-1250#Chương 1236 — Khách tới Ma Cung|Ch.1236]], [[pham-nhan-tu-tien/Chương 1201-1250#Chương 1241 — Bát Xích Linh và Đề Hồn Thú|Ch.1241]], [[pham-nhan-tu-tien/Chương 1201-1250#Chương 1242 — Hỏa Ngục|Ch.1242]]
 %%tu-dong-ket-thuc%%

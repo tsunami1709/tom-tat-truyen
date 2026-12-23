@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 1051-1100#Chương 1094 — Hàn Diễm Tẩy Tủy|Ch.1094]], [[Chương 1051-1100#Chương 1095 — Nghi Kỵ|Ch.1095]], [[Chương 1051-1100#Chương 1099 — Phản Bội|Ch.1099]], [[Chương 1051-1100#Chương 1100 — Chiến Khởi|Ch.1100]], [[Chương 1101-1150#Chương 1104 — Khắc địch|Ch.1104]], [[Chương 1101-1150#Chương 1105 — Cấm Anh|Ch.1105]], [[Chương 1101-1150#Chương 1109 — Trầm Thủy và Huyền Ngọc|Ch.1109]]
+7 chương: [[pham-nhan-tu-tien/Chương 1051-1100#Chương 1094 — Hàn Diễm Tẩy Tủy|Ch.1094]], [[pham-nhan-tu-tien/Chương 1051-1100#Chương 1095 — Nghi Kỵ|Ch.1095]], [[pham-nhan-tu-tien/Chương 1051-1100#Chương 1099 — Phản Bội|Ch.1099]], [[pham-nhan-tu-tien/Chương 1051-1100#Chương 1100 — Chiến Khởi|Ch.1100]], [[pham-nhan-tu-tien/Chương 1101-1150#Chương 1104 — Khắc địch|Ch.1104]], [[pham-nhan-tu-tien/Chương 1101-1150#Chương 1105 — Cấm Anh|Ch.1105]], [[pham-nhan-tu-tien/Chương 1101-1150#Chương 1109 — Trầm Thủy và Huyền Ngọc|Ch.1109]]
 %%tu-dong-ket-thuc%%

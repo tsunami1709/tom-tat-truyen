@@ -20,5 +20,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-9 chương: [[Chương 901-950#Chương 905 — Tam Thi|Ch.905]], [[Chương 901-950#Chương 918 — Thu Bảo|Ch.918]], [[Chương 901-950#Chương 919 — Cam Gia|Ch.919]], [[Chương 1001-1050#Chương 1021 — Dương Hoàn Chi Oai|Ch.1021]], [[Chương 1001-1050#Chương 1027 — Phản Phệ|Ch.1027]], [[Chương 1051-1100#Chương 1059 — Ma Uy Vô Song|Ch.1059]], [[Chương 1051-1100#Chương 1073 — Mật Thất Luyện Bảo|Ch.1073]], [[Chương 1201-1250#Chương 1210 — Tinh Cung chi chiến (11)|Ch.1210]], [[Chương 1201-1250#Chương 1240 — Thúy Phong|Ch.1240]]
+9 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 905 — Tam Thi|Ch.905]], [[pham-nhan-tu-tien/Chương 901-950#Chương 918 — Thu Bảo|Ch.918]], [[pham-nhan-tu-tien/Chương 901-950#Chương 919 — Cam Gia|Ch.919]], [[pham-nhan-tu-tien/Chương 1001-1050#Chương 1021 — Dương Hoàn Chi Oai|Ch.1021]], [[pham-nhan-tu-tien/Chương 1001-1050#Chương 1027 — Phản Phệ|Ch.1027]], [[pham-nhan-tu-tien/Chương 1051-1100#Chương 1059 — Ma Uy Vô Song|Ch.1059]], [[pham-nhan-tu-tien/Chương 1051-1100#Chương 1073 — Mật Thất Luyện Bảo|Ch.1073]], [[pham-nhan-tu-tien/Chương 1201-1250#Chương 1210 — Tinh Cung chi chiến (11)|Ch.1210]], [[pham-nhan-tu-tien/Chương 1201-1250#Chương 1240 — Thúy Phong|Ch.1240]]
 %%tu-dong-ket-thuc%%

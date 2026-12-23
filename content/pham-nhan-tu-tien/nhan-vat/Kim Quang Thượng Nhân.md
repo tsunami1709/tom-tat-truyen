@@ -20,5 +20,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-10 chương: [[Chương 51-100#Chương 82 — Kim Quang Thượng Nhân|Ch.82]], [[Chương 51-100#Chương 84 — Địa động sơn diao|Ch.84]], [[Chương 51-100#Chương 86 — Đột biến|Ch.86]], [[Chương 51-100#Chương 88 — Kim Quang Tráo|Ch.88]], [[Chương 51-100#Chương 89 — Mâu dữ thuẫn|Ch.89]], [[Chương 51-100#Chương 90 — Phi Kiếm|Ch.90]], [[Chương 51-100#Chương 91 — Thưởng bảo|Ch.91]], [[Chương 51-100#Chương 92 — Kiếm Phù|Ch.92]], [[Chương 51-100#Chương 95 — Ma danh hách khởi|Ch.95]], [[Chương 101-150#Chương 141 — Thăng tiên lệnh|Ch.141]]
+10 chương: [[pham-nhan-tu-tien/Chương 51-100#Chương 82 — Kim Quang Thượng Nhân|Ch.82]], [[pham-nhan-tu-tien/Chương 51-100#Chương 84 — Địa động sơn diao|Ch.84]], [[pham-nhan-tu-tien/Chương 51-100#Chương 86 — Đột biến|Ch.86]], [[pham-nhan-tu-tien/Chương 51-100#Chương 88 — Kim Quang Tráo|Ch.88]], [[pham-nhan-tu-tien/Chương 51-100#Chương 89 — Mâu dữ thuẫn|Ch.89]], [[pham-nhan-tu-tien/Chương 51-100#Chương 90 — Phi Kiếm|Ch.90]], [[pham-nhan-tu-tien/Chương 51-100#Chương 91 — Thưởng bảo|Ch.91]], [[pham-nhan-tu-tien/Chương 51-100#Chương 92 — Kiếm Phù|Ch.92]], [[pham-nhan-tu-tien/Chương 51-100#Chương 95 — Ma danh hách khởi|Ch.95]], [[pham-nhan-tu-tien/Chương 101-150#Chương 141 — Thăng tiên lệnh|Ch.141]]
 %%tu-dong-ket-thuc%%

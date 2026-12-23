@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 851-900#Chương 887 — Phùng Gia Mật Quật|Ch.887]], [[Chương 901-950#Chương 903 — Thiên Cơ Ốc|Ch.903]]
+2 chương: [[pham-nhan-tu-tien/Chương 851-900#Chương 887 — Phùng Gia Mật Quật|Ch.887]], [[pham-nhan-tu-tien/Chương 901-950#Chương 903 — Thiên Cơ Ốc|Ch.903]]
 %%tu-dong-ket-thuc%%

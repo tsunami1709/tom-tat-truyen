@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 901-950#Chương 921 — Đạo Cô Và Hoàng Thanh Quan|Ch.921]], [[Chương 901-950#Chương 922 — Phệ Chân Hợp Nguyên Quyết|Ch.922]], [[Chương 901-950#Chương 923 — Luyện Khí Điện|Ch.923]]
+3 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 921 — Đạo Cô Và Hoàng Thanh Quan|Ch.921]], [[pham-nhan-tu-tien/Chương 901-950#Chương 922 — Phệ Chân Hợp Nguyên Quyết|Ch.922]], [[pham-nhan-tu-tien/Chương 901-950#Chương 923 — Luyện Khí Điện|Ch.923]]
 %%tu-dong-ket-thuc%%

@@ -23,5 +23,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 901-950#Chương 904 — Thượng Cổ Cự Mộ|Ch.904]], [[Chương 901-950#Chương 911 — Vào Mật Quật|Ch.911]], [[Chương 901-950#Chương 913 — Nhất Xúc Tức Phát|Ch.913]], [[Chương 901-950#Chương 914 — Tham Chiến|Ch.914]], [[Chương 901-950#Chương 916 — Kinh Sợ Thối Lui|Ch.916]], [[Chương 901-950#Chương 917 — Song Châu|Ch.917]], [[Chương 901-950#Chương 935 — Ra Oai|Ch.935]]
+7 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 904 — Thượng Cổ Cự Mộ|Ch.904]], [[pham-nhan-tu-tien/Chương 901-950#Chương 911 — Vào Mật Quật|Ch.911]], [[pham-nhan-tu-tien/Chương 901-950#Chương 913 — Nhất Xúc Tức Phát|Ch.913]], [[pham-nhan-tu-tien/Chương 901-950#Chương 914 — Tham Chiến|Ch.914]], [[pham-nhan-tu-tien/Chương 901-950#Chương 916 — Kinh Sợ Thối Lui|Ch.916]], [[pham-nhan-tu-tien/Chương 901-950#Chương 917 — Song Châu|Ch.917]], [[pham-nhan-tu-tien/Chương 901-950#Chương 935 — Ra Oai|Ch.935]]
 %%tu-dong-ket-thuc%%

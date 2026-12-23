@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 1551-1600#Chương 1597 — Lưu Ly Thiên Hỏa Dịch|Ch.1597]], [[Chương 1551-1600#Chương 1598 — Hà tỳ phẩm|Ch.1598]], [[Chương 1601-1650#Chương 1604 — Phệ Linh hỏa điểu cùng Lưu Ly Thiên Hỏa Dịch|Ch.1604]]
+3 chương: [[pham-nhan-tu-tien/Chương 1551-1600#Chương 1597 — Lưu Ly Thiên Hỏa Dịch|Ch.1597]], [[pham-nhan-tu-tien/Chương 1551-1600#Chương 1598 — Hà tỳ phẩm|Ch.1598]], [[pham-nhan-tu-tien/Chương 1601-1650#Chương 1604 — Phệ Linh hỏa điểu cùng Lưu Ly Thiên Hỏa Dịch|Ch.1604]]
 %%tu-dong-ket-thuc%%

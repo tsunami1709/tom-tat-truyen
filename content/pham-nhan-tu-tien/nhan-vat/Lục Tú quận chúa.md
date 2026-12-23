@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 901-950#Chương 924 — Lục Tú Quận Chúa|Ch.924]]
+1 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 924 — Lục Tú Quận Chúa|Ch.924]]
 %%tu-dong-ket-thuc%%

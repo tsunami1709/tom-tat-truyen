@@ -19,3 +19,4 @@ Chào bạn! Đây là nơi tóm tắt **truyện chữ** theo từng đợt ch�
 | Truyện | Thể loại | Đã tóm tắt | Trạng thái |
 |---|---|---|---|
 | [[pham-nhan-tu-tien/index\|Phàm Nhân Tu Tiên Truyện (Phần 1)]] | Tiên hiệp | Chương 1–2446 và ngoại truyện | Đã hết truyện |
+| [[pham-nhan-tu-tien-2/index\|Phàm Nhân Tu Tiên — Phần 2: Tiên Giới Thiên]] | Tiên hiệp | Chương 1–1394 | Đã hết truyện |

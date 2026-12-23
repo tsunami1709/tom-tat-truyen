@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 851-900#Chương 887 — Phùng Gia Mật Quật|Ch.887]], [[Chương 851-900#Chương 897 — Kinh Chuyến|Ch.897]], [[Chương 851-900#Chương 899 — Tào Mộng Dung|Ch.899]], [[Chương 851-900#Chương 900 — Ác Khách|Ch.900]]
+4 chương: [[pham-nhan-tu-tien/Chương 851-900#Chương 887 — Phùng Gia Mật Quật|Ch.887]], [[pham-nhan-tu-tien/Chương 851-900#Chương 897 — Kinh Chuyến|Ch.897]], [[pham-nhan-tu-tien/Chương 851-900#Chương 899 — Tào Mộng Dung|Ch.899]], [[pham-nhan-tu-tien/Chương 851-900#Chương 900 — Ác Khách|Ch.900]]
 %%tu-dong-ket-thuc%%

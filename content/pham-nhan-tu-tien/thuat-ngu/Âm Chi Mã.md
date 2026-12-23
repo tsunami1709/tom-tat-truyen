@@ -20,5 +20,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 951-1000#Chương 972 — Bội Anh Đan Và Âm Chi Mã|Ch.972]], [[Chương 951-1000#Chương 973 — Minh Hà Chi Hiệt|Ch.973]], [[Chương 951-1000#Chương 977 — Phân Công Hành Sự|Ch.977]], [[Chương 951-1000#Chương 980 — Hắc Tinh|Ch.980]], [[Chương 951-1000#Chương 981 — Thi Lang|Ch.981]], [[Chương 951-1000#Chương 984 — Ngân Đồng Huyễn Thuật|Ch.984]], [[Chương 951-1000#Chương 991 — Kình Thiên Cự Sơn|Ch.991]]
+7 chương: [[pham-nhan-tu-tien/Chương 951-1000#Chương 972 — Bội Anh Đan Và Âm Chi Mã|Ch.972]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 973 — Minh Hà Chi Hiệt|Ch.973]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 977 — Phân Công Hành Sự|Ch.977]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 980 — Hắc Tinh|Ch.980]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 981 — Thi Lang|Ch.981]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 984 — Ngân Đồng Huyễn Thuật|Ch.984]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 991 — Kình Thiên Cự Sơn|Ch.991]]
 %%tu-dong-ket-thuc%%

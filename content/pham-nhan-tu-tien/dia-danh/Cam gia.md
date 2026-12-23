@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 901-950#Chương 919 — Cam Gia|Ch.919]]
+1 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 919 — Cam Gia|Ch.919]]
 %%tu-dong-ket-thuc%%

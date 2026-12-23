@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 51-100#Chương 74 — Ngự Phong Quyết|Ch.74]], [[Chương 151-200#Chương 192 — Phi Xà|Ch.192]]
+2 chương: [[pham-nhan-tu-tien/Chương 51-100#Chương 74 — Ngự Phong Quyết|Ch.74]], [[pham-nhan-tu-tien/Chương 151-200#Chương 192 — Phi Xà|Ch.192]]
 %%tu-dong-ket-thuc%%

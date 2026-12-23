@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 851-900#Chương 858 — Trở Về Lạc Vân Tông|Ch.858]], [[Chương 901-950#Chương 926 — Ô Phong Linh|Ch.926]], [[Chương 901-950#Chương 928 — Nhạc Dương Cung|Ch.928]]
+3 chương: [[pham-nhan-tu-tien/Chương 851-900#Chương 858 — Trở Về Lạc Vân Tông|Ch.858]], [[pham-nhan-tu-tien/Chương 901-950#Chương 926 — Ô Phong Linh|Ch.926]], [[pham-nhan-tu-tien/Chương 901-950#Chương 928 — Nhạc Dương Cung|Ch.928]]
 %%tu-dong-ket-thuc%%

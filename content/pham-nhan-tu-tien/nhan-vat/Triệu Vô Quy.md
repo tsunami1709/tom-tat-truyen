@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 1301-1350#Chương 1314 — Triệu Vô Quy|Ch.1314]], [[Chương 1301-1350#Chương 1343 — Không gian không hiểu|Ch.1343]], [[Chương 1351-1400#Chương 1351 — Tụ hội|Ch.1351]], [[Chương 1351-1400#Chương 1352 — Phi thăng tu sĩ|Ch.1352]], [[Chương 1351-1400#Chương 1353 — Linh trùng đại thành|Ch.1353]], [[Chương 1351-1400#Chương 1354 — Nhiệm vụ|Ch.1354]]
+6 chương: [[pham-nhan-tu-tien/Chương 1301-1350#Chương 1314 — Triệu Vô Quy|Ch.1314]], [[pham-nhan-tu-tien/Chương 1301-1350#Chương 1343 — Không gian không hiểu|Ch.1343]], [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1351 — Tụ hội|Ch.1351]], [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1352 — Phi thăng tu sĩ|Ch.1352]], [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1353 — Linh trùng đại thành|Ch.1353]], [[pham-nhan-tu-tien/Chương 1351-1400#Chương 1354 — Nhiệm vụ|Ch.1354]]
 %%tu-dong-ket-thuc%%

@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-5 chương: [[Chương 351-400#Chương 372 — Tiểu Hoàn Đảo|Ch.372]], [[Chương 351-400#Chương 374 — Tu luyện vô tuế nguyệt|Ch.374]], [[Chương 351-400#Chương 385 — Hải Viên đảo|Ch.385]], [[Chương 351-400#Chương 386 — Tứ niên kết đan|Ch.386]], [[Chương 1151-1200#Chương 1163 — Trọng Lâm Cố Địa|Ch.1163]]
+5 chương: [[pham-nhan-tu-tien/Chương 351-400#Chương 372 — Tiểu Hoàn Đảo|Ch.372]], [[pham-nhan-tu-tien/Chương 351-400#Chương 374 — Tu luyện vô tuế nguyệt|Ch.374]], [[pham-nhan-tu-tien/Chương 351-400#Chương 385 — Hải Viên đảo|Ch.385]], [[pham-nhan-tu-tien/Chương 351-400#Chương 386 — Tứ niên kết đan|Ch.386]], [[pham-nhan-tu-tien/Chương 1151-1200#Chương 1163 — Trọng Lâm Cố Địa|Ch.1163]]
 %%tu-dong-ket-thuc%%

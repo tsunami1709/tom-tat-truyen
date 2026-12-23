@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 851-900#Chương 896 — Song Đỉnh|Ch.896]], [[Chương 1101-1150#Chương 1104 — Khắc địch|Ch.1104]]
+2 chương: [[pham-nhan-tu-tien/Chương 851-900#Chương 896 — Song Đỉnh|Ch.896]], [[pham-nhan-tu-tien/Chương 1101-1150#Chương 1104 — Khắc địch|Ch.1104]]
 %%tu-dong-ket-thuc%%

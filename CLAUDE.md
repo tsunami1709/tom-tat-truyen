@@ -32,6 +32,12 @@ content/<slug>/                 slug viết không dấu, ví dụ pham-nhan-tu-
   */index.md                    do script tự sinh danh sách, không sửa tay phần nằm giữa %%tu-dong...%%
 ```
 
+Các truyện đang có: `pham-nhan-tu-tien` (Phần 1), `pham-nhan-tu-tien-2` (Phần 2: Tiên Giới Thiên). Chương của Phần 2 đánh số lại từ 1.
+
+## Liên kết: luôn dùng đường dẫn đầy đủ
+
+Hai truyện có nhiều trang trùng tên (`Hàn Lập`, `Chương 1-50`…), nên link ngắn `[[Hàn Lập]]` sẽ trỏ sai. Luôn viết `[[<slug>/nhan-vat/Hàn Lập|Hàn Lập]]`, `[[<slug>/Chương 1-50#Chương 7 — Tên|Ch.7]]`; trong bảng thì dùng `\|` thay cho `|`. Lỡ viết link ngắn trong file chương, trang tra cứu hay trang giới thiệu của truyện thì `scripts/cap-nhat.py` tự đổi giúp. Trang trùng tên với truyện khác thì `title` thêm "(Phần 2)" để dễ phân biệt khi tìm kiếm.
+
 ## Mẫu trang tra cứu
 
 ```markdown

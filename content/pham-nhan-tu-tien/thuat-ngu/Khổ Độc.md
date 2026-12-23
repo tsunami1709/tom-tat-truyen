@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 801-850#Chương 814 — Thập Tuyệt Độc|Ch.814]], [[Chương 851-900#Chương 885 — Khổ Độc|Ch.885]], [[Chương 851-900#Chương 889 — Cự Phúc|Ch.889]]
+3 chương: [[pham-nhan-tu-tien/Chương 801-850#Chương 814 — Thập Tuyệt Độc|Ch.814]], [[pham-nhan-tu-tien/Chương 851-900#Chương 885 — Khổ Độc|Ch.885]], [[pham-nhan-tu-tien/Chương 851-900#Chương 889 — Cự Phúc|Ch.889]]
 %%tu-dong-ket-thuc%%

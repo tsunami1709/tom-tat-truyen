@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 1501-1550#Chương 1537 — Đại Tế Ti|Ch.1537]], [[Chương 1501-1550#Chương 1538 — Liệt Dương Thần Đan|Ch.1538]], [[Chương 1501-1550#Chương 1540 — Huyền kiếm phụ tí|Ch.1540]], [[Chương 1501-1550#Chương 1543 — Địch hiện|Ch.1543]]
+4 chương: [[pham-nhan-tu-tien/Chương 1501-1550#Chương 1537 — Đại Tế Ti|Ch.1537]], [[pham-nhan-tu-tien/Chương 1501-1550#Chương 1538 — Liệt Dương Thần Đan|Ch.1538]], [[pham-nhan-tu-tien/Chương 1501-1550#Chương 1540 — Huyền kiếm phụ tí|Ch.1540]], [[pham-nhan-tu-tien/Chương 1501-1550#Chương 1543 — Địch hiện|Ch.1543]]
 %%tu-dong-ket-thuc%%

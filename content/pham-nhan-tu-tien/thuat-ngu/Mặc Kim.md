@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 901-950#Chương 948 — Mặc Kim|Ch.948]], [[Chương 901-950#Chương 949 — Diệu Âm Bảo Kính|Ch.949]]
+2 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 948 — Mặc Kim|Ch.948]], [[pham-nhan-tu-tien/Chương 901-950#Chương 949 — Diệu Âm Bảo Kính|Ch.949]]
 %%tu-dong-ket-thuc%%

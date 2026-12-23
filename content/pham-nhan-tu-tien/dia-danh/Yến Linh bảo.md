@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 201-250#Chương 247 — Yến thị huynh muội|Ch.247]], [[Chương 201-250#Chương 250 — Cố nhân ngộ|Ch.250]], [[Chương 251-300#Chương 251 — Hủy diệt|Ch.251]], [[Chương 251-300#Chương 253 — Quỷ linh môn|Ch.253]], [[Chương 251-300#Chương 254 — Yến gia Lão tổn|Ch.254]], [[Chương 251-300#Chương 259 — Phong động|Ch.259]], [[Chương 251-300#Chương 263 — Thực lực|Ch.263]]
+7 chương: [[pham-nhan-tu-tien/Chương 201-250#Chương 247 — Yến thị huynh muội|Ch.247]], [[pham-nhan-tu-tien/Chương 201-250#Chương 250 — Cố nhân ngộ|Ch.250]], [[pham-nhan-tu-tien/Chương 251-300#Chương 251 — Hủy diệt|Ch.251]], [[pham-nhan-tu-tien/Chương 251-300#Chương 253 — Quỷ linh môn|Ch.253]], [[pham-nhan-tu-tien/Chương 251-300#Chương 254 — Yến gia Lão tổn|Ch.254]], [[pham-nhan-tu-tien/Chương 251-300#Chương 259 — Phong động|Ch.259]], [[pham-nhan-tu-tien/Chương 251-300#Chương 263 — Thực lực|Ch.263]]
 %%tu-dong-ket-thuc%%

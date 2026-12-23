@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 901-950#Chương 929 — Hạo Dương Điểu|Ch.929]], [[Chương 901-950#Chương 930 — Đắc Linh|Ch.930]]
+2 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 929 — Hạo Dương Điểu|Ch.929]], [[pham-nhan-tu-tien/Chương 901-950#Chương 930 — Đắc Linh|Ch.930]]
 %%tu-dong-ket-thuc%%

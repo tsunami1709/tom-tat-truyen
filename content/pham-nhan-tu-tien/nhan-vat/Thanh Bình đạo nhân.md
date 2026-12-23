@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-5 chương: [[Chương 2301-2350#Chương 2342 — Thanh Bình đạo nhân và Vạn Hoa phu nhân|Ch.2342]], [[Chương 2301-2350#Chương 2344 — Trận đồ|Ch.2344]], [[Chương 2301-2350#Chương 2345 — Thiên Đỉnh cung|Ch.2345]], [[Chương 2301-2350#Chương 2348 — Đại môn|Ch.2348]], [[Chương 2351-2400#Chương 2351 — Mặt quỷ, cự hoa, khôi lỗi|Ch.2351]]
+5 chương: [[pham-nhan-tu-tien/Chương 2301-2350#Chương 2342 — Thanh Bình đạo nhân và Vạn Hoa phu nhân|Ch.2342]], [[pham-nhan-tu-tien/Chương 2301-2350#Chương 2344 — Trận đồ|Ch.2344]], [[pham-nhan-tu-tien/Chương 2301-2350#Chương 2345 — Thiên Đỉnh cung|Ch.2345]], [[pham-nhan-tu-tien/Chương 2301-2350#Chương 2348 — Đại môn|Ch.2348]], [[pham-nhan-tu-tien/Chương 2351-2400#Chương 2351 — Mặt quỷ, cự hoa, khôi lỗi|Ch.2351]]
 %%tu-dong-ket-thuc%%

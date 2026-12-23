@@ -20,5 +20,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 1201-1250#Chương 1231 — Lôi Chấn Tử|Ch.1231]], [[Chương 1201-1250#Chương 1234 — Hợp tác|Ch.1234]], [[Chương 1201-1250#Chương 1238 — Viện Thủ|Ch.1238]], [[Chương 1201-1250#Chương 1239 — Hàn Lập trao đổi|Ch.1239]], [[Chương 1251-1300#Chương 1267 — Cự trùng lai tập|Ch.1267]], [[Chương 1251-1300#Chương 1287 — Truyền Thừa Châu|Ch.1287]]
+6 chương: [[pham-nhan-tu-tien/Chương 1201-1250#Chương 1231 — Lôi Chấn Tử|Ch.1231]], [[pham-nhan-tu-tien/Chương 1201-1250#Chương 1234 — Hợp tác|Ch.1234]], [[pham-nhan-tu-tien/Chương 1201-1250#Chương 1238 — Viện Thủ|Ch.1238]], [[pham-nhan-tu-tien/Chương 1201-1250#Chương 1239 — Hàn Lập trao đổi|Ch.1239]], [[pham-nhan-tu-tien/Chương 1251-1300#Chương 1267 — Cự trùng lai tập|Ch.1267]], [[pham-nhan-tu-tien/Chương 1251-1300#Chương 1287 — Truyền Thừa Châu|Ch.1287]]
 %%tu-dong-ket-thuc%%

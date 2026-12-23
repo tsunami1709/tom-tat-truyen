@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 2401-2446#Chương 2408 — Minh Sát chi địa|Ch.2408]], [[Chương 2401-2446#Chương 2409 — Thiên Ngoại Thiên|Ch.2409]], [[Chương 2401-2446#Chương 2413 — Đánh cược|Ch.2413]], [[Chương 2401-2446#Chương 2424 — Huyết Tế|Ch.2424]], [[Chương 2401-2446#Chương 2431 — Đệ nhất Đại Thừa|Ch.2431]], [[Chương 2401-2446#Chương 2432 — Gặp Lại Linh Vương|Ch.2432]]
+6 chương: [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2408 — Minh Sát chi địa|Ch.2408]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2409 — Thiên Ngoại Thiên|Ch.2409]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2413 — Đánh cược|Ch.2413]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2424 — Huyết Tế|Ch.2424]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2431 — Đệ nhất Đại Thừa|Ch.2431]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2432 — Gặp Lại Linh Vương|Ch.2432]]
 %%tu-dong-ket-thuc%%

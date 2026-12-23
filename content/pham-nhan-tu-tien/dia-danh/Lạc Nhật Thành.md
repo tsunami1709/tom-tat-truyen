@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[Chương 1251-1300#Chương 1291 — Thiên Nguyên Vũ Cụ|Ch.1291]], [[Chương 1251-1300#Chương 1292 — Hoàng Lương linh quân|Ch.1292]], [[Chương 1251-1300#Chương 1295 — Phi Nga|Ch.1295]]
+3 chương: [[pham-nhan-tu-tien/Chương 1251-1300#Chương 1291 — Thiên Nguyên Vũ Cụ|Ch.1291]], [[pham-nhan-tu-tien/Chương 1251-1300#Chương 1292 — Hoàng Lương linh quân|Ch.1292]], [[pham-nhan-tu-tien/Chương 1251-1300#Chương 1295 — Phi Nga|Ch.1295]]
 %%tu-dong-ket-thuc%%

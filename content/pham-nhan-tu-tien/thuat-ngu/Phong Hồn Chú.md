@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-5 chương: [[Chương 851-900#Chương 859 — Uy Đan|Ch.859]], [[Chương 851-900#Chương 868 — Luyện Hóa|Ch.868]], [[Chương 851-900#Chương 876 — Rời Xa|Ch.876]], [[Chương 1051-1100#Chương 1071 — Băng Hàn Chi Địa|Ch.1071]], [[Chương 1051-1100#Chương 1079 — Kim Phong Ly Thú|Ch.1079]]
+5 chương: [[pham-nhan-tu-tien/Chương 851-900#Chương 859 — Uy Đan|Ch.859]], [[pham-nhan-tu-tien/Chương 851-900#Chương 868 — Luyện Hóa|Ch.868]], [[pham-nhan-tu-tien/Chương 851-900#Chương 876 — Rời Xa|Ch.876]], [[pham-nhan-tu-tien/Chương 1051-1100#Chương 1071 — Băng Hàn Chi Địa|Ch.1071]], [[pham-nhan-tu-tien/Chương 1051-1100#Chương 1079 — Kim Phong Ly Thú|Ch.1079]]
 %%tu-dong-ket-thuc%%

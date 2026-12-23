@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 951-1000#Chương 965 — Khôi Lỗi Đại Thành|Ch.965]], [[Chương 951-1000#Chương 966 — Khô Trúc Đảo|Ch.966]]
+2 chương: [[pham-nhan-tu-tien/Chương 951-1000#Chương 965 — Khôi Lỗi Đại Thành|Ch.965]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 966 — Khô Trúc Đảo|Ch.966]]
 %%tu-dong-ket-thuc%%

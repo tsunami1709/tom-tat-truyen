@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-5 chương: [[Chương 1001-1050#Chương 1027 — Phản Phệ|Ch.1027]], [[Chương 1101-1150#Chương 1106 — Thu diễm|Ch.1106]], [[Chương 1101-1150#Chương 1116 — Lực lượng tương đương|Ch.1116]], [[Chương 1101-1150#Chương 1117 — Oai lực của Băng Phượng|Ch.1117]], [[Chương 1201-1250#Chương 1211 — Tinh Cung chi chiến (12)|Ch.1211]]
+5 chương: [[pham-nhan-tu-tien/Chương 1001-1050#Chương 1027 — Phản Phệ|Ch.1027]], [[pham-nhan-tu-tien/Chương 1101-1150#Chương 1106 — Thu diễm|Ch.1106]], [[pham-nhan-tu-tien/Chương 1101-1150#Chương 1116 — Lực lượng tương đương|Ch.1116]], [[pham-nhan-tu-tien/Chương 1101-1150#Chương 1117 — Oai lực của Băng Phượng|Ch.1117]], [[pham-nhan-tu-tien/Chương 1201-1250#Chương 1211 — Tinh Cung chi chiến (12)|Ch.1211]]
 %%tu-dong-ket-thuc%%

@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 851-900#Chương 859 — Uy Đan|Ch.859]], [[Chương 851-900#Chương 860 — Thản Ngôn|Ch.860]], [[Chương 851-900#Chương 876 — Rời Xa|Ch.876]], [[Chương 1151-1200#Chương 1185 — Trong phủ (An bài môn sự)|Ch.1185]]
+4 chương: [[pham-nhan-tu-tien/Chương 851-900#Chương 859 — Uy Đan|Ch.859]], [[pham-nhan-tu-tien/Chương 851-900#Chương 860 — Thản Ngôn|Ch.860]], [[pham-nhan-tu-tien/Chương 851-900#Chương 876 — Rời Xa|Ch.876]], [[pham-nhan-tu-tien/Chương 1151-1200#Chương 1185 — Trong phủ (An bài môn sự)|Ch.1185]]
 %%tu-dong-ket-thuc%%

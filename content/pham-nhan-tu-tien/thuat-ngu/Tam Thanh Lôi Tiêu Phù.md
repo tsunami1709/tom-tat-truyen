@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 2251-2300#Chương 2254 — Tam Thanh Lôi Tiêu Phù|Ch.2254]], [[Chương 2251-2300#Chương 2262 — Cứ điểm Linh Thiên|Ch.2262]], [[Chương 2251-2300#Chương 2266 — Huyết Nhiên và Hắc Lân|Ch.2266]], [[Chương 2251-2300#Chương 2267 — Tiểu Tu La giới|Ch.2267]], [[Chương 2251-2300#Chương 2295 — Bảo vật bên trong Hàn Đàm|Ch.2295]], [[Chương 2301-2350#Chương 2302 — Nguyên hồn đăng|Ch.2302]]
+6 chương: [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2254 — Tam Thanh Lôi Tiêu Phù|Ch.2254]], [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2262 — Cứ điểm Linh Thiên|Ch.2262]], [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2266 — Huyết Nhiên và Hắc Lân|Ch.2266]], [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2267 — Tiểu Tu La giới|Ch.2267]], [[pham-nhan-tu-tien/Chương 2251-2300#Chương 2295 — Bảo vật bên trong Hàn Đàm|Ch.2295]], [[pham-nhan-tu-tien/Chương 2301-2350#Chương 2302 — Nguyên hồn đăng|Ch.2302]]
 %%tu-dong-ket-thuc%%

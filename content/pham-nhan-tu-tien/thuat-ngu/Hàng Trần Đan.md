@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 351-400#Chương 377 — Đan Phương và Yêu Đan|Ch.377]], [[Chương 351-400#Chương 378 — Xuất hải (Thượng)|Ch.378]], [[Chương 351-400#Chương 380 — Anh Lý Thú|Ch.380]], [[Chương 351-400#Chương 384 — Trảm sát cao giai|Ch.384]], [[Chương 351-400#Chương 385 — Hải Viên đảo|Ch.385]], [[Chương 351-400#Chương 388 — Khúc Hồn ma uy|Ch.388]]
+6 chương: [[pham-nhan-tu-tien/Chương 351-400#Chương 377 — Đan Phương và Yêu Đan|Ch.377]], [[pham-nhan-tu-tien/Chương 351-400#Chương 378 — Xuất hải (Thượng)|Ch.378]], [[pham-nhan-tu-tien/Chương 351-400#Chương 380 — Anh Lý Thú|Ch.380]], [[pham-nhan-tu-tien/Chương 351-400#Chương 384 — Trảm sát cao giai|Ch.384]], [[pham-nhan-tu-tien/Chương 351-400#Chương 385 — Hải Viên đảo|Ch.385]], [[pham-nhan-tu-tien/Chương 351-400#Chương 388 — Khúc Hồn ma uy|Ch.388]]
 %%tu-dong-ket-thuc%%

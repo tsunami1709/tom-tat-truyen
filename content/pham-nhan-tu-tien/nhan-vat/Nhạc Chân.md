@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 951-1000#Chương 957 — Thiên Phù Môn|Ch.957]], [[Chương 951-1000#Chương 958 — Lý Sư Điệt|Ch.958]]
+2 chương: [[pham-nhan-tu-tien/Chương 951-1000#Chương 957 — Thiên Phù Môn|Ch.957]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 958 — Lý Sư Điệt|Ch.958]]
 %%tu-dong-ket-thuc%%

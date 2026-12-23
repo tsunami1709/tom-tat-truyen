@@ -21,5 +21,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 951-1000#Chương 972 — Bội Anh Đan Và Âm Chi Mã|Ch.972]], [[Chương 951-1000#Chương 973 — Minh Hà Chi Hiệt|Ch.973]], [[Chương 951-1000#Chương 991 — Kình Thiên Cự Sơn|Ch.991]], [[Chương 1001-1050#Chương 1029 — Ma Nhận Nghi Vấn|Ch.1029]], [[Chương 1051-1100#Chương 1071 — Băng Hàn Chi Địa|Ch.1071]], [[Chương 1051-1100#Chương 1072 — Hóa Đan|Ch.1072]], [[Chương 1051-1100#Chương 1073 — Mật Thất Luyện Bảo|Ch.1073]]
+7 chương: [[pham-nhan-tu-tien/Chương 951-1000#Chương 972 — Bội Anh Đan Và Âm Chi Mã|Ch.972]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 973 — Minh Hà Chi Hiệt|Ch.973]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 991 — Kình Thiên Cự Sơn|Ch.991]], [[pham-nhan-tu-tien/Chương 1001-1050#Chương 1029 — Ma Nhận Nghi Vấn|Ch.1029]], [[pham-nhan-tu-tien/Chương 1051-1100#Chương 1071 — Băng Hàn Chi Địa|Ch.1071]], [[pham-nhan-tu-tien/Chương 1051-1100#Chương 1072 — Hóa Đan|Ch.1072]], [[pham-nhan-tu-tien/Chương 1051-1100#Chương 1073 — Mật Thất Luyện Bảo|Ch.1073]]
 %%tu-dong-ket-thuc%%

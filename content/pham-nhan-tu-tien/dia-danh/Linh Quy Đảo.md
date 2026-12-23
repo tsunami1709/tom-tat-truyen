@@ -12,5 +12,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[Chương 851-900#Chương 870 — Vô Biên Ma Khí|Ch.870]]
+1 chương: [[pham-nhan-tu-tien/Chương 851-900#Chương 870 — Vô Biên Ma Khí|Ch.870]]
 %%tu-dong-ket-thuc%%

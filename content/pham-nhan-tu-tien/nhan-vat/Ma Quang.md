@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-5 chương: [[Chương 2401-2446#Chương 2429 — Thiên Ma khế ước|Ch.2429]], [[Chương 2401-2446#Chương 2430 — Bổn Mệnh Bài|Ch.2430]], [[Chương 2401-2446#Chương 2431 — Đệ nhất Đại Thừa|Ch.2431]], [[Chương 2401-2446#Chương 2445 — Phi Thăng chi kiếp|Ch.2445]], [[Chương 2401-2446#Chương 2446 — Đại Kết Cục (Phi Thăng Tiên Giới)|Ch.2446]]
+5 chương: [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2429 — Thiên Ma khế ước|Ch.2429]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2430 — Bổn Mệnh Bài|Ch.2430]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2431 — Đệ nhất Đại Thừa|Ch.2431]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2445 — Phi Thăng chi kiếp|Ch.2445]], [[pham-nhan-tu-tien/Chương 2401-2446#Chương 2446 — Đại Kết Cục (Phi Thăng Tiên Giới)|Ch.2446]]
 %%tu-dong-ket-thuc%%

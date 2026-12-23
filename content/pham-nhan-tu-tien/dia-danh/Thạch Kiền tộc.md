@@ -22,5 +22,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-9 chương: [[Chương 1551-1600#Chương 1576 — Vân Thành|Ch.1576]], [[Chương 1551-1600#Chương 1578 — Gặp lại người quen|Ch.1578]], [[Chương 1551-1600#Chương 1583 — Khôi lỗi song bội nguyệt|Ch.1583]], [[Chương 1551-1600#Chương 1590 — Tứ tộc đấu giá|Ch.1590]], [[Chương 1551-1600#Chương 1592 — Quái nhân|Ch.1592]], [[Chương 1651-1700#Chương 1670 — Quảng Hàn Giới|Ch.1670]], [[Chương 1701-1750#Chương 1725 — Giác Xi mưu đồ|Ch.1725]], [[Chương 1701-1750#Chương 1726 — Phi hồng ngư|Ch.1726]], [[Chương 1701-1750#Chương 1727 — Linh hỏa khắc địch|Ch.1727]]
+9 chương: [[pham-nhan-tu-tien/Chương 1551-1600#Chương 1576 — Vân Thành|Ch.1576]], [[pham-nhan-tu-tien/Chương 1551-1600#Chương 1578 — Gặp lại người quen|Ch.1578]], [[pham-nhan-tu-tien/Chương 1551-1600#Chương 1583 — Khôi lỗi song bội nguyệt|Ch.1583]], [[pham-nhan-tu-tien/Chương 1551-1600#Chương 1590 — Tứ tộc đấu giá|Ch.1590]], [[pham-nhan-tu-tien/Chương 1551-1600#Chương 1592 — Quái nhân|Ch.1592]], [[pham-nhan-tu-tien/Chương 1651-1700#Chương 1670 — Quảng Hàn Giới|Ch.1670]], [[pham-nhan-tu-tien/Chương 1701-1750#Chương 1725 — Giác Xi mưu đồ|Ch.1725]], [[pham-nhan-tu-tien/Chương 1701-1750#Chương 1726 — Phi hồng ngư|Ch.1726]], [[pham-nhan-tu-tien/Chương 1701-1750#Chương 1727 — Linh hỏa khắc địch|Ch.1727]]
 %%tu-dong-ket-thuc%%

@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-6 chương: [[Chương 701-750#Chương 726 — Hoàng Long Sơn|Ch.726]], [[Chương 701-750#Chương 735 — Tương kế tựu kế|Ch.735]], [[Chương 701-750#Chương 745 — Hồi quy|Ch.745]], [[Chương 701-750#Chương 748 — Ý ngoại chi ước|Ch.748]], [[Chương 751-800#Chương 756 — Lợi dụ|Ch.756]], [[Chương 801-850#Chương 801 — Cốc hiện|Ch.801]]
+6 chương: [[pham-nhan-tu-tien/Chương 701-750#Chương 726 — Hoàng Long Sơn|Ch.726]], [[pham-nhan-tu-tien/Chương 701-750#Chương 735 — Tương kế tựu kế|Ch.735]], [[pham-nhan-tu-tien/Chương 701-750#Chương 745 — Hồi quy|Ch.745]], [[pham-nhan-tu-tien/Chương 701-750#Chương 748 — Ý ngoại chi ước|Ch.748]], [[pham-nhan-tu-tien/Chương 751-800#Chương 756 — Lợi dụ|Ch.756]], [[pham-nhan-tu-tien/Chương 801-850#Chương 801 — Cốc hiện|Ch.801]]
 %%tu-dong-ket-thuc%%

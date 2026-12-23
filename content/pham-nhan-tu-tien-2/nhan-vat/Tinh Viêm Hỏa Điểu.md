@@ -1,0 +1,30 @@
+---
+title: "Tinh Viêm Hỏa Điểu"
+description: "Hỏa điểu bạc của Hàn Lập, còn hiện thành tiểu nhân lửa bạc, giúp luyện đan."
+nhom: "Hàn Lập và người thân cận"
+aliases:
+  - "Tinh Viêm tiểu nhân"
+  - "Tinh Viêm đồng tử"
+  - "Tinh Viêm Đồng Tử"
+  - "Ngân diễm tiểu nhân"
+  - "Ngân Diễm Tiểu Nhân"
+  - "Ngân Sắc Hỏa Điểu"
+tags:
+  - nhan-vat
+---
+
+> [!abstract] Nhân vật
+> Hỏa điểu bạc của Hàn Lập, còn hiện thành tiểu nhân lửa bạc, giúp luyện đan.
+
+## Diễn biến
+
+- Ch.48: Liễu Nhạc Nhi thả ra đánh địch.
+- Ch.309: góp lửa bạc luyện đan.
+- Ch.768: cùng Hàn Lập thoát ra từ bụng Âm Quát.
+- Ch.1369: nuốt lửa cứu Hàn Lập, bị bỏng nặng.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+70 chương: [[pham-nhan-tu-tien-2/Chương 1-50#Chương 48 — Bắt cóc|Ch.48]], [[pham-nhan-tu-tien-2/Chương 51-100#Chương 69 — Ngân Nguyệt chi biến|Ch.69]], [[pham-nhan-tu-tien-2/Chương 51-100#Chương 83 — Cái khó ló cái khôn|Ch.83]], [[pham-nhan-tu-tien-2/Chương 101-150#Chương 115 — Tái chiến Cừu Ngũ|Ch.115]], [[pham-nhan-tu-tien-2/Chương 101-150#Chương 116 — Kinh sợ nhị tiên thối lui|Ch.116]], [[pham-nhan-tu-tien-2/Chương 151-200#Chương 195 — Hỏa mạch xuất hiện|Ch.195]], [[pham-nhan-tu-tien-2/Chương 151-200#Chương 196 — Bố trí|Ch.196]], [[pham-nhan-tu-tien-2/Chương 201-250#Chương 202 — Trọng Thủy Chân Luân|Ch.202]], [[pham-nhan-tu-tien-2/Chương 201-250#Chương 216 — Tiếng chuông vang lên|Ch.216]], [[pham-nhan-tu-tien-2/Chương 251-300#Chương 256 — Việc của người khác|Ch.256]], [[pham-nhan-tu-tien-2/Chương 251-300#Chương 259 — Bận rộn|Ch.259]], [[pham-nhan-tu-tien-2/Chương 251-300#Chương 260 — Luyện kiếm|Ch.260]], [[pham-nhan-tu-tien-2/Chương 251-300#Chương 264 — Phó thác hậu sự|Ch.264]], [[pham-nhan-tu-tien-2/Chương 251-300#Chương 288 — Viện thủ|Ch.288]], [[pham-nhan-tu-tien-2/Chương 251-300#Chương 290 — Yên lặng theo dõi kỳ biến|Ch.290]], [[pham-nhan-tu-tien-2/Chương 301-350#Chương 306 — Không có cũng được|Ch.306]], [[pham-nhan-tu-tien-2/Chương 301-350#Chương 309 — Tiến giai Hậu Kỳ|Ch.309]], [[pham-nhan-tu-tien-2/Chương 301-350#Chương 322 — Tranh đoạt giá trên trời|Ch.322]], [[pham-nhan-tu-tien-2/Chương 601-650#Chương 602 — Đi ra ngoài một chút|Ch.602]], [[pham-nhan-tu-tien-2/Chương 601-650#Chương 605 — Ở ẩn|Ch.605]], [[pham-nhan-tu-tien-2/Chương 601-650#Chương 626 — Sắp xếp|Ch.626]], [[pham-nhan-tu-tien-2/Chương 601-650#Chương 627 — Tìm phương pháp khác|Ch.627]], [[pham-nhan-tu-tien-2/Chương 651-700#Chương 666 — Tinh liên|Ch.666]], [[pham-nhan-tu-tien-2/Chương 651-700#Chương 679 — Khúc Không Linh Trúc|Ch.679]], [[pham-nhan-tu-tien-2/Chương 651-700#Chương 680 — Quái nhân|Ch.680]], [[pham-nhan-tu-tien-2/Chương 651-700#Chương 681 — Sinh vật Hôi Giới|Ch.681]], [[pham-nhan-tu-tien-2/Chương 651-700#Chương 695 — Không đề|Ch.695]], [[pham-nhan-tu-tien-2/Chương 651-700#Chương 697 — Nuốt đan sa|Ch.697]], [[pham-nhan-tu-tien-2/Chương 701-750#Chương 707 — Kiểm kê|Ch.707]], [[pham-nhan-tu-tien-2/Chương 751-800#Chương 768 — Xuất kỳ chế thắng|Ch.768]], [[pham-nhan-tu-tien-2/Chương 751-800#Chương 782 — Chiến Song Vũ|Ch.782]], [[pham-nhan-tu-tien-2/Chương 801-850#Chương 804 — Thủ đoạn quỷ dị|Ch.804]], [[pham-nhan-tu-tien-2/Chương 801-850#Chương 821 — Tuyển cử đại điển|Ch.821]], [[pham-nhan-tu-tien-2/Chương 801-850#Chương 841 — Cứu chủ|Ch.841]], [[pham-nhan-tu-tien-2/Chương 1001-1050#Chương 1011 — Người không tưởng tượng nổi|Ch.1011]], [[pham-nhan-tu-tien-2/Chương 1001-1050#Chương 1030 — Kim Chúc thú|Ch.1030]], [[pham-nhan-tu-tien-2/Chương 1001-1050#Chương 1031 — Thú tao nhã|Ch.1031]], [[pham-nhan-tu-tien-2/Chương 1001-1050#Chương 1032 — Nghe mà kinh sợ|Ch.1032]], [[pham-nhan-tu-tien-2/Chương 1001-1050#Chương 1037 — Khua chiêng gióng trống|Ch.1037]], [[pham-nhan-tu-tien-2/Chương 1001-1050#Chương 1040 — Dốc sức khuyển mã|Ch.1040]], [[pham-nhan-tu-tien-2/Chương 1001-1050#Chương 1041 — Một màn mạo hiểm|Ch.1041]], [[pham-nhan-tu-tien-2/Chương 1001-1050#Chương 1042 — Phá trận|Ch.1042]], [[pham-nhan-tu-tien-2/Chương 1001-1050#Chương 1049 — Phá băng|Ch.1049]], [[pham-nhan-tu-tien-2/Chương 1051-1100#Chương 1065 — Dùng trí|Ch.1065]], [[pham-nhan-tu-tien-2/Chương 1051-1100#Chương 1072 — Luyện tơ|Ch.1072]], [[pham-nhan-tu-tien-2/Chương 1051-1100#Chương 1094 — Lui Ma|Ch.1094]], [[pham-nhan-tu-tien-2/Chương 1051-1100#Chương 1098 — Đơn độc xông vào|Ch.1098]], [[pham-nhan-tu-tien-2/Chương 1051-1100#Chương 1099 — Đánh lén|Ch.1099]], [[pham-nhan-tu-tien-2/Chương 1051-1100#Chương 1100 — Âm thầm hành động|Ch.1100]], [[pham-nhan-tu-tien-2/Chương 1101-1150#Chương 1101 — Thực lực tăng mạnh|Ch.1101]], [[pham-nhan-tu-tien-2/Chương 1101-1150#Chương 1102 — Do dự chuyện Thần Đăng|Ch.1102]], [[pham-nhan-tu-tien-2/Chương 1101-1150#Chương 1104 — Xông vào kiếm trận|Ch.1104]], [[pham-nhan-tu-tien-2/Chương 1101-1150#Chương 1125 — Truy sát Kỳ Ma Tử|Ch.1125]], [[pham-nhan-tu-tien-2/Chương 1101-1150#Chương 1128 — Thần đăng vào tay|Ch.1128]], [[pham-nhan-tu-tien-2/Chương 1101-1150#Chương 1141 — Đạp không mà đi|Ch.1141]], [[pham-nhan-tu-tien-2/Chương 1101-1150#Chương 1143 — Tai kiếp khó thoát|Ch.1143]], [[pham-nhan-tu-tien-2/Chương 1101-1150#Chương 1144 — Cơ hội duy nhất|Ch.1144]], [[pham-nhan-tu-tien-2/Chương 1101-1150#Chương 1146 — Bình Linh hiện thân|Ch.1146]], [[pham-nhan-tu-tien-2/Chương 1151-1200#Chương 1156 — Vô tình gặp Tiểu Bạch|Ch.1156]], [[pham-nhan-tu-tien-2/Chương 1151-1200#Chương 1160 — Đan kiếp hàng lâm|Ch.1160]], [[pham-nhan-tu-tien-2/Chương 1151-1200#Chương 1171 — Bồ Đề thịnh yến|Ch.1171]], [[pham-nhan-tu-tien-2/Chương 1151-1200#Chương 1184 — Ta muốn thử một chút|Ch.1184]], [[pham-nhan-tu-tien-2/Chương 1151-1200#Chương 1194 — Tiến giai Đại La|Ch.1194]], [[pham-nhan-tu-tien-2/Chương 1151-1200#Chương 1199 — Không kịp nhìn|Ch.1199]], [[pham-nhan-tu-tien-2/Chương 1201-1250#Chương 1201 — Lộ ra manh mối|Ch.1201]], [[pham-nhan-tu-tien-2/Chương 1201-1250#Chương 1210 — Mười tám vạn năm|Ch.1210]], [[pham-nhan-tu-tien-2/Chương 1201-1250#Chương 1229 — Bại lộ|Ch.1229]], [[pham-nhan-tu-tien-2/Chương 1251-1300#Chương 1251 — Hỗn chiến trong điện|Ch.1251]], [[pham-nhan-tu-tien-2/Chương 1251-1300#Chương 1285 — Đồng hành cùng quỷ|Ch.1285]], [[pham-nhan-tu-tien-2/Chương 1351-1394#Chương 1369 — Xuất Thủ|Ch.1369]]
+%%tu-dong-ket-thuc%%

@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 851-900#Chương 858 — Trở Về Lạc Vân Tông|Ch.858]], [[Chương 901-950#Chương 928 — Nhạc Dương Cung|Ch.928]], [[Chương 901-950#Chương 930 — Đắc Linh|Ch.930]], [[Chương 901-950#Chương 931 — Ám Lưu|Ch.931]]
+4 chương: [[pham-nhan-tu-tien/Chương 851-900#Chương 858 — Trở Về Lạc Vân Tông|Ch.858]], [[pham-nhan-tu-tien/Chương 901-950#Chương 928 — Nhạc Dương Cung|Ch.928]], [[pham-nhan-tu-tien/Chương 901-950#Chương 930 — Đắc Linh|Ch.930]], [[pham-nhan-tu-tien/Chương 901-950#Chương 931 — Ám Lưu|Ch.931]]
 %%tu-dong-ket-thuc%%

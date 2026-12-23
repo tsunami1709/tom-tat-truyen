@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 901-950#Chương 928 — Nhạc Dương Cung|Ch.928]], [[Chương 901-950#Chương 930 — Đắc Linh|Ch.930]]
+2 chương: [[pham-nhan-tu-tien/Chương 901-950#Chương 928 — Nhạc Dương Cung|Ch.928]], [[pham-nhan-tu-tien/Chương 901-950#Chương 930 — Đắc Linh|Ch.930]]
 %%tu-dong-ket-thuc%%

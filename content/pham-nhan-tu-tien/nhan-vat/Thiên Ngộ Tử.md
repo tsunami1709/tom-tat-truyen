@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-8 chương: [[Chương 401-450#Chương 434 — Tụ tập|Ch.434]], [[Chương 451-500#Chương 472 — Đường lang, Hoàng tước|Ch.472]], [[Chương 451-500#Chương 476 — Kim Tằm thủ bảo|Ch.476]], [[Chương 451-500#Chương 477 — Kim Ti Tằm dữ Thiên Thanh Hoa|Ch.477]], [[Chương 451-500#Chương 480 — Đại chiến khởi|Ch.480]], [[Chương 451-500#Chương 481 — Hóa hình chi bảo|Ch.481]], [[Chương 451-500#Chương 482 — Cổ bảo chi tranh|Ch.482]], [[Chương 451-500#Chương 486 — Đan dược chi tranh|Ch.486]]
+8 chương: [[pham-nhan-tu-tien/Chương 401-450#Chương 434 — Tụ tập|Ch.434]], [[pham-nhan-tu-tien/Chương 451-500#Chương 472 — Đường lang, Hoàng tước|Ch.472]], [[pham-nhan-tu-tien/Chương 451-500#Chương 476 — Kim Tằm thủ bảo|Ch.476]], [[pham-nhan-tu-tien/Chương 451-500#Chương 477 — Kim Ti Tằm dữ Thiên Thanh Hoa|Ch.477]], [[pham-nhan-tu-tien/Chương 451-500#Chương 480 — Đại chiến khởi|Ch.480]], [[pham-nhan-tu-tien/Chương 451-500#Chương 481 — Hóa hình chi bảo|Ch.481]], [[pham-nhan-tu-tien/Chương 451-500#Chương 482 — Cổ bảo chi tranh|Ch.482]], [[pham-nhan-tu-tien/Chương 451-500#Chương 486 — Đan dược chi tranh|Ch.486]]
 %%tu-dong-ket-thuc%%

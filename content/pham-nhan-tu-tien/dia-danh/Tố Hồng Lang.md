@@ -14,5 +14,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 851-900#Chương 882 — Viên Thứu|Ch.882]], [[Chương 851-900#Chương 888 — Nguy Cơ|Ch.888]]
+2 chương: [[pham-nhan-tu-tien/Chương 851-900#Chương 882 — Viên Thứu|Ch.882]], [[pham-nhan-tu-tien/Chương 851-900#Chương 888 — Nguy Cơ|Ch.888]]
 %%tu-dong-ket-thuc%%

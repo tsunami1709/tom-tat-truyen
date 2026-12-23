@@ -8,6 +8,9 @@ Script làm 3 việc:
    của các trang trong nhan-vat/, thuat-ngu/, dia-danh/.
 2. Ghi danh sách "Xuất hiện ở: Ch.858, Ch.863..." vào từng trang (giữa 2 dấu %%tu-dong...%%).
 3. Ghi lại danh sách trong index.md của mỗi thư mục, xếp theo trường `nhom`.
+Link luôn ghi ĐƯỜNG DẪN ĐẦY ĐỦ, ví dụ [[pham-nhan-tu-tien/nhan-vat/Hàn Lập|Hàn Lập]], vì các truyện
+có thể trùng tên trang (Hàn Lập, Chương 1-50...). Link viết ngắn [[Hàn Lập]] trong thư mục của truyện
+sẽ được script tự đổi sang đường dẫn đầy đủ.
 Chạy lại bao nhiêu lần cũng được (không gắn trùng).
 """
 import os, re, sys, unicodedata
@@ -82,9 +85,30 @@ def protected_spans(text):
     return spans
 
 
+LINK = re.compile(r"\[\[([^\]|#\\]+)(#[^\]|\\]*)?(?:(\\?\|)([^\]]*))?\]\]")
+
+
+def full_links(text, paths):
+    """Đổi link ngắn [[Tên]] thành [[<slug>/<thư mục>/Tên|Tên]]. paths: tên ngắn -> đường dẫn đầy đủ."""
+    def fix_line(line):
+        in_table = line.lstrip().startswith("|")
+
+        def sub(m):
+            target = m.group(1).strip()
+            if target not in paths:
+                return m.group(0)
+            bar = m.group(3) or ("\\|" if in_table else "|")
+            return f"[[{paths[target]}{m.group(2) or ''}{bar}{m.group(4) or target}]]"
+
+        return LINK.sub(sub, line)
+
+    return "\n".join(fix_line(x) for x in text.split("\n"))
+
+
 def link_section(text, ents):
     """Gắn link lần đầu cho mỗi thực thể trong 1 đoạn văn (không đụng tiêu đề)."""
-    already = {m.group(1).split("|")[0].split("#")[0].strip() for m in re.finditer(r"\[\[(.*?)\]\]", text)}
+    full = {e["full"]: e["file"] for e in ents}
+    already = {full[m.group(1).strip()] for m in LINK.finditer(text) if m.group(1).strip() in full}
     pats = []
     for e in ents:
         for n in e["names"]:
@@ -100,7 +124,7 @@ def link_section(text, ents):
         prot = protected_spans(line)
         cands = []
         for n, e in pats:
-            if e["file"] in done:
+            if n not in line:
                 continue
             for m in re.finditer(re.escape(n), line):
                 s, t = m.span()
@@ -112,15 +136,18 @@ def link_section(text, ents):
         cands.sort(key=lambda c: (c[0], -(c[1] - c[0])))
         chosen, used = [], list(prot)
         for s, t, n, e in cands:
-            if e["file"] in done:
-                continue
             if any(s < b and t > a for a, b in used):
+                continue
+            if e["file"] in done:
+                # Đã gắn link rồi, nhưng vẫn giữ chỗ để tên ngắn nằm bên trong
+                # (ví dụ "Kim Tiên" trong "Phệ Kim Tiên") không bị gắn nhầm.
+                used.append((s, t))
                 continue
             chosen.append((s, t, n, e))
             used.append((s, t))
             done.add(e["file"])
         for s, t, n, e in sorted(chosen, key=lambda c: -c[0]):
-            link = f"[[{e['file']}]]" if n == e["file"] else f"[[{e['file']}|{n}]]"
+            link = f"[[{e['full']}|{n}]]"
             line = line[:s] + link + line[t:]
         out_lines.append(line)
     return "\n".join(out_lines)
@@ -135,21 +162,34 @@ def chapter_files(base):
 
 
 def process(base):
+    slug = os.path.basename(base)
     ents = load_entities(base)
+    for e in ents:
+        e["full"] = f"{slug}/{e['folder']}/{e['file']}"
     by_file = {e["file"]: e for e in ents}
+    by_full = {e["full"]: e["file"] for e in ents}
+    paths = {e["file"]: e["full"] for e in ents}
+    paths.update({fn[:-3]: f"{slug}/{fn[:-3]}" for fn in chapter_files(base)})
+
+    # Trang giới thiệu truyện và các trang tra cứu: đổi link viết tay dạng ngắn sang đường dẫn đầy đủ.
+    for p in [os.path.join(base, "index.md")] + [e["path"] for e in ents]:
+        if os.path.exists(p):
+            fm, body = split_fm(read(p))
+            write(p, fm + full_links(body, paths))
     appear = {e["file"]: [] for e in ents}
 
     for fn in chapter_files(base):
         p = os.path.join(base, fn)
         fm, body = split_fm(read(p))
+        body = full_links(body, paths)
         # Frontmatter "khong-gan-link": các trang KHÔNG gắn link trong file này (trùng tên người khác).
         skip = set()
         m_skip = re.search(r"(?m)^khong-gan-link:\s*\n((?:\s+- .*\n?)+)", fm)
         if m_skip:
             skip = {x.strip().strip('"') for x in re.findall(r"- (.*)", m_skip.group(1))}
             for s_ in skip:
-                body = re.sub(r"\[\[" + re.escape(s_) + r"\|([^\]]+)\]\]", r"\1", body)
-                body = body.replace("[[" + s_ + "]]", s_)
+                if s_ in paths:
+                    body = re.sub(r"\[\[" + re.escape(paths[s_]) + r"\|([^\]]+)\]\]", r"\1", body)
         file_ents = [e for e in ents if e["file"] not in skip]
         parts = re.split(r"(?m)^(?=## )", body)
         new_parts = []
@@ -163,9 +203,9 @@ def process(base):
             num = re.match(r"Chương\s+([\d–-]+)", heading)
             nt = re.match(r"Ngoại truyện\s+(\d+)", heading)
             label = f"Ch.{num.group(1)}" if num else f"Ngoại truyện {nt.group(1)}" if nt else heading
-            for m in re.finditer(r"\[\[(.*?)\]\]", new):
-                target = m.group(1).split("|")[0].split("#")[0].strip()
-                if target in appear:
+            for m in LINK.finditer(new):
+                target = by_full.get(m.group(1).strip())
+                if target:
                     ref = (fn[:-3], heading, label)
                     if ref not in appear[target]:
                         appear[target].append(ref)
@@ -176,7 +216,7 @@ def process(base):
         text = read(e["path"])
         refs = appear[e["file"]]
         if refs:
-            items = ", ".join(f"[[{f}#{h}|{lab}]]" for f, h, lab in refs)
+            items = ", ".join(f"[[{slug}/{f}#{h}|{lab}]]" for f, h, lab in refs)
             block = f"{START}\n{len(refs)} chương: {items}\n{END}"
         else:
             block = f"{START}\n*Chưa xuất hiện trong phần đã tóm tắt.*\n{END}"
@@ -198,7 +238,7 @@ def process(base):
             for e in items:
                 fm, _ = split_fm(read(e["path"]))
                 desc = fm_value(fm, "description") or ""
-                lines.append(f"- [[{e['file']}]] — {desc}")
+                lines.append(f"- [[{e['full']}|{e['file']}]] — {desc}")
             lines.append("")
         block = START + "\n" + "\n".join(lines) + END
         text = read(p)

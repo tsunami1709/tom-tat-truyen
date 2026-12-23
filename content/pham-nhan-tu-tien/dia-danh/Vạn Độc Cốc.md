@@ -18,5 +18,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[Chương 951-1000#Chương 973 — Minh Hà Chi Hiệt|Ch.973]], [[Chương 951-1000#Chương 974 — Quái Nhân|Ch.974]]
+2 chương: [[pham-nhan-tu-tien/Chương 951-1000#Chương 973 — Minh Hà Chi Hiệt|Ch.973]], [[pham-nhan-tu-tien/Chương 951-1000#Chương 974 — Quái Nhân|Ch.974]]
 %%tu-dong-ket-thuc%%

@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-7 chương: [[Chương 301-350#Chương 326 — Huyết Linh Toản|Ch.326]], [[Chương 301-350#Chương 330 — Sát Đan|Ch.330]], [[Chương 301-350#Chương 342 — Kinh nghi|Ch.342]], [[Chương 301-350#Chương 343 — Lục Hoàng Kiếm|Ch.343]], [[Chương 401-450#Chương 408 — Yêu Thi|Ch.408]], [[Chương 401-450#Chương 424 — Yêu Xà|Ch.424]], [[Chương 401-450#Chương 427 — Huyền hồn luyện yêu|Ch.427]]
+7 chương: [[pham-nhan-tu-tien/Chương 301-350#Chương 326 — Huyết Linh Toản|Ch.326]], [[pham-nhan-tu-tien/Chương 301-350#Chương 330 — Sát Đan|Ch.330]], [[pham-nhan-tu-tien/Chương 301-350#Chương 342 — Kinh nghi|Ch.342]], [[pham-nhan-tu-tien/Chương 301-350#Chương 343 — Lục Hoàng Kiếm|Ch.343]], [[pham-nhan-tu-tien/Chương 401-450#Chương 408 — Yêu Thi|Ch.408]], [[pham-nhan-tu-tien/Chương 401-450#Chương 424 — Yêu Xà|Ch.424]], [[pham-nhan-tu-tien/Chương 401-450#Chương 427 — Huyền hồn luyện yêu|Ch.427]]
 %%tu-dong-ket-thuc%%

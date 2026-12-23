@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-4 chương: [[Chương 2201-2250#Chương 2202 — Hắc Kiêu Vương|Ch.2202]], [[Chương 2201-2250#Chương 2203 — Dao mổ trâu giết gà|Ch.2203]], [[Chương 2201-2250#Chương 2204 — Chém Đại Thừa|Ch.2204]], [[Chương 2201-2250#Chương 2209 — Trở lại Ma giới|Ch.2209]]
+4 chương: [[pham-nhan-tu-tien/Chương 2201-2250#Chương 2202 — Hắc Kiêu Vương|Ch.2202]], [[pham-nhan-tu-tien/Chương 2201-2250#Chương 2203 — Dao mổ trâu giết gà|Ch.2203]], [[pham-nhan-tu-tien/Chương 2201-2250#Chương 2204 — Chém Đại Thừa|Ch.2204]], [[pham-nhan-tu-tien/Chương 2201-2250#Chương 2209 — Trở lại Ma giới|Ch.2209]]
 %%tu-dong-ket-thuc%%
