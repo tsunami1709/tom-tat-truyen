@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[tower-of-god/Chương 41-60#Chương 41 — S1 Ep 40|Ch.41]]
+5 chương: [[tower-of-god/Chương 41-60#Chương 41 — S1 Ep 40|Ch.41]], [[tower-of-god/Chương 101-120#Chương 103 — S2 Ep 23|Ch.103]], [[tower-of-god/Chương 101-120#Chương 104 — S2 Ep 24|Ch.104]], [[tower-of-god/Chương 141-160#Chương 141 — S2 Ep 61|Ch.141]], [[tower-of-god/Chương 141-160#Chương 142 — S2 Ep 62|Ch.142]]
 %%tu-dong-ket-thuc%%

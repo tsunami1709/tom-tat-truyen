@@ -11,10 +11,10 @@ tags:
 
 ## Diễn biến
 
-- Ch.80: xuất hiện lần đầu.
+- Ch.193–194: bình thản uống ca cao, nói chuyện với Evan.
 
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-1 chương: [[tower-of-god/Chương 61-80#Chương 80 — S2 Ep 0|Ch.80]]
+3 chương: [[tower-of-god/Chương 61-80#Chương 80 — S2 Ep 0|Ch.80]], [[tower-of-god/Chương 181-200#Chương 193 — S2 Ep 113|Ch.193]], [[tower-of-god/Chương 181-200#Chương 194 — S2 Ep 114|Ch.194]]
 %%tu-dong-ket-thuc%%

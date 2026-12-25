@@ -4,7 +4,7 @@ description: "Cửa vào Tháp · Black March · Bài thử tầng 2 · Trò ch�
 tags:
   - tower-of-god
 khong-gan-link:
-  - Tin
+  - "Tin"
 ---
 
 > [!summary] Tóm tắt nhanh — Cửa vào Tháp · [[tower-of-god/thuat-ngu/Black March|Black March]] · Bài thử [[tower-of-god/dia-danh/Tầng 2|tầng 2]] · [[tower-of-god/thuat-ngu/Trò chơi vương miện|Trò chơi vương miện]]
@@ -847,7 +847,7 @@ Lero Ro chọn [[tower-of-god/nhan-vat/Anaak|Anaak]]. Nhìn kỹ đám đông, B
 
 Ngoài kia, [[tower-of-god/nhan-vat/Shibisu|Shibisu]] bị tường đẩy dội ra trong khi [[tower-of-god/nhan-vat/Hatz|Hatz]] và Anaak đã qua cả. Cô gái tóc đen váy ống (tức [[tower-of-god/nhan-vat/Serena Linnen|Serena Linnen]], chap 19 mới nêu tên) cười nhạo anh, bảo Tháp chỉ dành cho người được chọn, rồi chính cô cũng đập đầu vào tường tới chảy máu. Hai người vừa đấm tường vừa chửi nhau, còn [[tower-of-god/nhan-vat/Laure|Laure]] ngáp dài, quấn chăn đi thẳng qua, trải nệm nằm ngủ. Cả hai tức điên, đập tường dữ hơn.
 
-Lero Ro mở một khối hộp vàng để giảng giải. Tháp chia làm Tháp ngoài cho cư dân, Tháp trong cho tuyển thủ, và vùng ở giữa. Tuyển thủ đều do [[tower-of-god/nhan-vat/Headon|Headon]] chọn, còn kẻ ngoại lệ là người tự vào mà không được chọn. Họ không hẳn xấu, nhưng những người từng tới như [[tower-of-god/nhan-vat/Phantaminum|Phantaminum]], Enryu và [[tower-of-god/nhan-vat/Urek Mazino|Urek Mazino]] đều quá mạnh nên ai cũng sợ. Muốn gặp họ, Bam chỉ có cách đi lên.
+Lero Ro mở một khối hộp vàng để giảng giải. Tháp chia làm Tháp ngoài cho cư dân, Tháp trong cho tuyển thủ, và vùng ở giữa. Tuyển thủ đều do [[tower-of-god/nhan-vat/Headon|Headon]] chọn, còn kẻ ngoại lệ là người tự vào mà không được chọn. Họ không hẳn xấu, nhưng những người từng tới như [[tower-of-god/nhan-vat/Phantaminum|Phantaminum]], [[tower-of-god/nhan-vat/Enryu|Enryu]] và [[tower-of-god/nhan-vat/Urek Mazino|Urek Mazino]] đều quá mạnh nên ai cũng sợ. Muốn gặp họ, Bam chỉ có cách đi lên.
 
 Đúng lúc đó gã lực lưỡng tóc xanh (đến chap 100 vẫn chưa nêu tên) gào lên phản đối, chê Bam yếu ớt chỉ ăn may và bảo Lero Ro cũng yếu nốt. Lero Ro đứng dậy, chậm rãi bước xuyên qua tường ra trước mặt gã. Ông nói bức tường là chút lòng thương cuối cùng của mình, rồi để tia điện lách tách quanh người, định cho gã thấy vì sao gã không thể đi lên.
 
@@ -938,7 +938,7 @@ Lero Ro mở một khối hộp vàng để giảng giải. Tháp chia làm Thá
 
 ## Chương 12 — S1 Ep 11
 
-[[tower-of-god/nhan-vat/Lero Ro|Lero Ro]] nói [[tower-of-god/thuat-ngu/Shinsu|Shinsu]] là vô hạn, còn mỗi sinh vật đều có giới hạn riêng. Ông trút một luồng Shinsu đặc lên gã lực lưỡng tóc xanh. Gã ôm đầu gào thét, quỵ xuống khóc và nôn mửa, trong khi Lero Ro lạnh lùng bảo mức này chỉ là chuyện thường ở trên tầng 30. Gã không yếu, chỉ là không được chọn. Gã nức nở rằng mình đã bỏ cả vợ con để tới đây. [[tower-of-god/nhan-vat/Bam|Bam]] nhìn mà đau lòng, hỏi liệu mình có xứng đáng leo Tháp không. Lero Ro bảo ông không biết, nhưng rồi cũng sẽ tới lúc cậu phải dừng lại, chỉ mong khi ấy cậu đã tìm thấy điều mình cần.
+[[tower-of-god/nhan-vat/Lero Ro|Lero Ro]] nói [[tower-of-god/thuat-ngu/Shinsu|Shinsu]] là vô hạn, còn mỗi sinh vật đều có giới hạn riêng. Ông trút một luồng Shinsu đặc lên gã lực lưỡng tóc xanh. Gã ôm đầu gào thét, quỵ xuống khóc và nôn mửa, trong khi Lero Ro lạnh lùng bảo mức này chỉ là chuyện thường ở trên [[tower-of-god/dia-danh/Tầng 30|tầng 30]]. Gã không yếu, chỉ là không được chọn. Gã nức nở rằng mình đã bỏ cả vợ con để tới đây. [[tower-of-god/nhan-vat/Bam|Bam]] nhìn mà đau lòng, hỏi liệu mình có xứng đáng leo Tháp không. Lero Ro bảo ông không biết, nhưng rồi cũng sẽ tới lúc cậu phải dừng lại, chỉ mong khi ấy cậu đã tìm thấy điều mình cần.
 
 Gã lực lưỡng tóc xanh lầm lũi bỏ đi. Nhìn theo bóng gã, [[tower-of-god/nhan-vat/Shibisu|Shibisu]] nghiến răng ép mặt vào tường tới méo mó, gầm lên rằng chẳng ai chọn ai hết. [[tower-of-god/nhan-vat/Serena Linnen|Serena Linnen]] nhếch mép cười rồi cũng dồn sức đẩy. Cuối cùng cả hai mặt đầy máu nhảy cẫng lên vì đã qua được, còn [[tower-of-god/nhan-vat/Laure|Laure]] co ro nằm trong chăn. [[tower-of-god/nhan-vat/Khun|Khun]] thong thả bước qua tường, chỉ chiếc cặp bị kẹt lại một chút. Trước khi Bam đi, Lero Ro khuyên cậu đừng quá thân với Khun, vì anh thuộc một gia tộc nguy hiểm.
 
@@ -1613,7 +1613,7 @@ Anaak vẫn còn sống. Cô nghiến răng, nói miếng mồi này không dàn
 
 [[tower-of-god/nhan-vat/Laure|Laure]] bay người né được lưỡi hái xanh khổng lồ, đáp xuống nép vào góc tường. Cậu bực bội nhận ra vũ khí ấy đổi được cả độ lớn lẫn độ dài, vươn tới hết đấu trường, nên [[tower-of-god/nhan-vat/Anaak|Anaak]] mới thản nhiên chọn ngồi ngai. Bên trên, [[tower-of-god/nhan-vat/Lero Ro|Lero Ro]] nhìn xuống, khẽ gọi tên cô: Anaak [[tower-of-god/nhan-vat/Jahad|Jahad]]. Ông hơi thất vọng, vì cứ mong cô khiến ông nhớ lại lần đầu gặp [[tower-of-god/nhan-vat/Yuri|Yuri]], nhưng cũng thấy món vũ khí kia có phần nguy hiểm.
 
-Anaak nhại lại lời Laure, nói từ ngai này cô tấn công được mọi chỗ. Lưỡi móc quất tới, cậu nhảy tránh thì nó tách ra thành nhiều nhánh, đâm xuống tới tấp. Cậu trượt dài, tuột cả chăn. [[tower-of-god/nhan-vat/Khun|Khun]] tái mặt: chỉ là một tuyển thủ mới mà cô đã có vũ khí kích hoạt, đội anh không có cửa thắng, nên bỏ trò này thôi. Đúng lúc đó [[tower-of-god/nhan-vat/Bam|Bam]] thét lên. Cậu gục xuống thở dốc, thanh [[tower-of-god/thuat-ngu/Black March|Black March]] dưới tay rung lên bần bật. Trên ngai, chuôi móc của Anaak cũng rung theo. Cô khựng lại, mắt mở to khi nhận ra đó là Black March.
+Anaak nhại lại lời Laure, nói từ ngai này cô tấn công được mọi chỗ. Lưỡi móc quất tới, cậu nhảy tránh thì nó tách ra thành nhiều nhánh, đâm xuống tới tấp. Cậu trượt dài, tuột cả chăn. [[tower-of-god/nhan-vat/Khun|Khun]] tái mặt: chỉ là một tuyển thủ mới mà cô đã có [[tower-of-god/thuat-ngu/Vũ khí kích hoạt|vũ khí kích hoạt]], đội anh không có cửa thắng, nên bỏ trò này thôi. Đúng lúc đó [[tower-of-god/nhan-vat/Bam|Bam]] thét lên. Cậu gục xuống thở dốc, thanh [[tower-of-god/thuat-ngu/Black March|Black March]] dưới tay rung lên bần bật. Trên ngai, chuôi móc của Anaak cũng rung theo. Cô khựng lại, mắt mở to khi nhận ra đó là Black March.
 
 Laure còn đang ngẩn ra thì bị [[tower-of-god/nhan-vat/Serena Linnen|Serena Linnen]] túm chăn kéo chạy, vừa chạy vừa quát đây chỉ là trò chơi thưởng, không đáng liều mạng. Cậu trách cô bỏ cuộc quá nhanh, cô đáp mình chạy trốn cả đời nên biết rõ lúc nào phải chạy. Họ lao về phòng, tức là bỏ cuộc. Trong phòng, [[tower-of-god/nhan-vat/Hoh|Hoh]] hỏi thăm từng người, Serena Linnen vươn vai kêu mỏi chân, còn Laure trùm kín chăn dỗi, bị cô mắng là trẻ con.
 

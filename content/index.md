@@ -20,4 +20,4 @@ Chào bạn! Đây là nơi tóm tắt **truyện chữ** và **truyện tranh**
 |---|---|---|---|
 | [[pham-nhan-tu-tien/index\|Phàm Nhân Tu Tiên Truyện (Phần 1)]] | Tiên hiệp | Chương 1–2446 và ngoại truyện | Đã hết truyện |
 | [[pham-nhan-tu-tien-2/index\|Phàm Nhân Tu Tiên — Phần 2: Tiên Giới Thiên]] | Tiên hiệp | Chương 1–1394 | Đã hết truyện |
-| [[tower-of-god/index\|Tower of God]] | Truyện tranh | Chương 1–100 | Đang cập nhật |
+| [[tower-of-god/index\|Tower of God]] | Truyện tranh | Chương 1–200 | Đang cập nhật |
