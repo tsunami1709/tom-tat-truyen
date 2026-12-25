@@ -1,0 +1,26 @@
+---
+title: "Shibisu"
+description: "Thanh niên tóc nâu cắt ngắn, có tàn nhang, mặc bộ đồ thể thao tím sọc cam. Nói nhiều, giỏi lấy lòng người khác."
+nhom: "Tuyển thủ tầng 2"
+tags:
+  - nhan-vat
+---
+
+> [!abstract] Nhân vật
+> Thanh niên tóc nâu cắt ngắn, có tàn nhang, mặc bộ đồ thể thao tím sọc cam. Nói nhiều, giỏi lấy lòng người khác.
+
+## Diễn biến
+
+- Ch.8: đứng giữa trận đấu của Hatz và Anaak.
+- Ch.14: giải được cả ba gợi ý của Han Sung Yu.
+- Ch.18: ôm giữ Hoh để bảo vệ Anaak.
+- Ch.37–38: làm mồi nhử Quant.
+- Ch.40: ôm chặt chân Quant cho Anaak chạy.
+- Ch.62: làm mồi cho Con Bò Mộng.
+- Ch.68: gặp Yuri trong hang.
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+50 chương: [[tower-of-god/Chương 1-20#Chương 8 — S1 Ep 7|Ch.8]], [[tower-of-god/Chương 1-20#Chương 9 — S1 Ep 8|Ch.9]], [[tower-of-god/Chương 1-20#Chương 10 — S1 Ep 9|Ch.10]], [[tower-of-god/Chương 1-20#Chương 11 — S1 Ep 10|Ch.11]], [[tower-of-god/Chương 1-20#Chương 12 — S1 Ep 11|Ch.12]], [[tower-of-god/Chương 1-20#Chương 14 — S1 Ep 13|Ch.14]], [[tower-of-god/Chương 1-20#Chương 15 — S1 Ep 14|Ch.15]], [[tower-of-god/Chương 1-20#Chương 16 — S1 Ep 15|Ch.16]], [[tower-of-god/Chương 1-20#Chương 17 — S1 Ep 16|Ch.17]], [[tower-of-god/Chương 1-20#Chương 18 — S1 Ep 17|Ch.18]], [[tower-of-god/Chương 1-20#Chương 19 — S1 Ep 18|Ch.19]], [[tower-of-god/Chương 1-20#Chương 20 — S1 Ep 19|Ch.20]], [[tower-of-god/Chương 21-40#Chương 21 — S1 Ep 20|Ch.21]], [[tower-of-god/Chương 21-40#Chương 22 — S1 Ep 21|Ch.22]], [[tower-of-god/Chương 21-40#Chương 23 — S1 Ep 22|Ch.23]], [[tower-of-god/Chương 21-40#Chương 24 — S1 Ep 23|Ch.24]], [[tower-of-god/Chương 21-40#Chương 25 — S1 Ep 24|Ch.25]], [[tower-of-god/Chương 21-40#Chương 28 — S1 Ep 27|Ch.28]], [[tower-of-god/Chương 21-40#Chương 29 — S1 Ep 28|Ch.29]], [[tower-of-god/Chương 21-40#Chương 31 — S1 Ep 30|Ch.31]], [[tower-of-god/Chương 21-40#Chương 32 — S1 Ep 31|Ch.32]], [[tower-of-god/Chương 21-40#Chương 35 — S1 Ep 34|Ch.35]], [[tower-of-god/Chương 21-40#Chương 36 — S1 Ep 35|Ch.36]], [[tower-of-god/Chương 21-40#Chương 37 — S1 Ep 36|Ch.37]], [[tower-of-god/Chương 21-40#Chương 38 — S1 Ep 37|Ch.38]], [[tower-of-god/Chương 21-40#Chương 39 — S1 Ep 38|Ch.39]], [[tower-of-god/Chương 21-40#Chương 40 — S1 Ep 39|Ch.40]], [[tower-of-god/Chương 41-60#Chương 42 — S1 Ep 41|Ch.42]], [[tower-of-god/Chương 41-60#Chương 43 — S1 Ep 42|Ch.43]], [[tower-of-god/Chương 41-60#Chương 44 — S1 Ep 43|Ch.44]], [[tower-of-god/Chương 41-60#Chương 49 — S1 Ep 48|Ch.49]], [[tower-of-god/Chương 41-60#Chương 51 — S1 Ep 50|Ch.51]], [[tower-of-god/Chương 41-60#Chương 52 — S1 Ep 51|Ch.52]], [[tower-of-god/Chương 41-60#Chương 53 — S1 Ep 52|Ch.53]], [[tower-of-god/Chương 41-60#Chương 55 — S1 Ep 54|Ch.55]], [[tower-of-god/Chương 41-60#Chương 58 — S1 Ep 57|Ch.58]], [[tower-of-god/Chương 41-60#Chương 59 — S1 Ep 58|Ch.59]], [[tower-of-god/Chương 41-60#Chương 60 — S1 Ep 59|Ch.60]], [[tower-of-god/Chương 61-80#Chương 61 — S1 Ep 60|Ch.61]], [[tower-of-god/Chương 61-80#Chương 62 — S1 Ep 61|Ch.62]], [[tower-of-god/Chương 61-80#Chương 63 — S1 Ep 62|Ch.63]], [[tower-of-god/Chương 61-80#Chương 64 — S1 Ep 63|Ch.64]], [[tower-of-god/Chương 61-80#Chương 66 — S1 Ep 65|Ch.66]], [[tower-of-god/Chương 61-80#Chương 68 — S1 Ep 67|Ch.68]], [[tower-of-god/Chương 61-80#Chương 70 — S1 Ep 69|Ch.70]], [[tower-of-god/Chương 61-80#Chương 71 — S1 Ep 70|Ch.71]], [[tower-of-god/Chương 61-80#Chương 72 — S1 Ep 71|Ch.72]], [[tower-of-god/Chương 61-80#Chương 73 — S1 Ep 72|Ch.73]], [[tower-of-god/Chương 61-80#Chương 75 — S1 Ep 74|Ch.75]], [[tower-of-god/Chương 61-80#Chương 76 — S1 Ep 75|Ch.76]]
+%%tu-dong-ket-thuc%%

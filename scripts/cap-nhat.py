@@ -183,6 +183,7 @@ def process(base):
         fm, body = split_fm(read(p))
         body = full_links(body, paths)
         # Frontmatter "khong-gan-link": các trang KHÔNG gắn link trong file này (trùng tên người khác).
+        # Viết "Tên @82" thì chỉ chặn ở chương 82.
         skip = set()
         m_skip = re.search(r"(?m)^khong-gan-link:\s*\n((?:\s+- .*\n?)+)", fm)
         if m_skip:
@@ -194,7 +195,11 @@ def process(base):
         parts = re.split(r"(?m)^(?=## )", body)
         new_parts = []
         for part in parts:
-            new = link_section(part, file_ents)
+            so = re.match(r"## Chương\s+(\d+)", part)
+            chan = {e["file"] for e in file_ents if so and f"{e['file']} @{so.group(1)}" in skip}
+            for f_ in chan:
+                part = re.sub(r"\[\[" + re.escape(paths[f_]) + r"\|([^\]]+)\]\]", r"\1", part)
+            new = link_section(part, [e for e in file_ents if e["file"] not in chan])
             new_parts.append(new)
             h = re.match(r"## (.+)", new)
             if not h:

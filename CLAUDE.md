@@ -34,6 +34,13 @@ content/<slug>/                 slug viết không dấu, ví dụ pham-nhan-tu-
 
 Các truyện đang có: `pham-nhan-tu-tien` (Phần 1), `pham-nhan-tu-tien-2` (Phần 2: Tiên Giới Thiên). Chương của Phần 2 đánh số lại từ 1.
 
+`tower-of-god` (truyện tranh) khác 2 bộ trên ở các điểm sau:
+- **20 chap một file** (`Chương 1-20.md`, `Chương 21-40.md`…). Nguồn là các file `tom_tat_chap_*.docx` trong thư mục Drive "Tower of god"; bỏ qua thư mục con "old - không dùng".
+- Tiêu đề: `## Chương N — S1 Ep M` (chap không có tên riêng).
+- Mỗi chap gồm: đoạn tóm tắt (giữ nguyên lời), callout thu gọn `> [!info]- Nhân vật xuất hiện`, callout thu gọn `> [!note]- Nội dung chi tiết (dịch từ tiếng Anh)`.
+- Không đăng ảnh cắt từ truyện có trong docx.
+- Nhân vật "Tin" trùng chữ "tin" thường, nên file nào không có nhân vật này thì thêm `Tin` vào `khong-gan-link`; muốn chặn ở đúng 1 chương thì ghi `"Tin @82"`.
+
 ## Liên kết: luôn dùng đường dẫn đầy đủ
 
 Hai truyện có nhiều trang trùng tên (`Hàn Lập`, `Chương 1-50`…), nên link ngắn `[[Hàn Lập]]` sẽ trỏ sai. Luôn viết `[[<slug>/nhan-vat/Hàn Lập|Hàn Lập]]`, `[[<slug>/Chương 1-50#Chương 7 — Tên|Ch.7]]`; trong bảng thì dùng `\|` thay cho `|`. Lỡ viết link ngắn trong file chương, trang tra cứu hay trang giới thiệu của truyện thì `scripts/cap-nhat.py` tự đổi giúp. Trang trùng tên với truyện khác thì `title` thêm "(Phần 2)" để dễ phân biệt khi tìm kiếm.
