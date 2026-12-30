@@ -20,5 +20,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[tower-of-god/Chương 21-40#Chương 30 — S1 Ep 29|Ch.30]], [[tower-of-god/Chương 41-60#Chương 59 — S1 Ep 58|Ch.59]]
+3 chương: [[tower-of-god/Chương 21-40#Chương 30 — S1 Ep 29|Ch.30]], [[tower-of-god/Chương 41-60#Chương 59 — S1 Ep 58|Ch.59]], [[tower-of-god/Chương 381-400#Chương 395 — S2 Ep 314|Ch.395]]
 %%tu-dong-ket-thuc%%

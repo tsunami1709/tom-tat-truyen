@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[tower-of-god/Chương 81-100#Chương 89 — S2 Ep 9|Ch.89]], [[tower-of-god/Chương 101-120#Chương 102 — S2 Ep 22|Ch.102]]
+8 chương: [[tower-of-god/Chương 81-100#Chương 89 — S2 Ep 9|Ch.89]], [[tower-of-god/Chương 101-120#Chương 102 — S2 Ep 22|Ch.102]], [[tower-of-god/Chương 481-500#Chương 484 — S3 Ep 66|Ch.484]], [[tower-of-god/Chương 481-500#Chương 485 — S3 Ep 67|Ch.485]], [[tower-of-god/Chương 481-500#Chương 486 — S3 Ep 68|Ch.486]], [[tower-of-god/Chương 481-500#Chương 487 — S3 Ep 69|Ch.487]], [[tower-of-god/Chương 541-560#Chương 544 — S3 Ep 126|Ch.544]], [[tower-of-god/Chương 541-560#Chương 550 — S3 Ep 132|Ch.550]]
 %%tu-dong-ket-thuc%%

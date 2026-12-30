@@ -16,5 +16,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[tower-of-god/Chương 21-40#Chương 22 — S1 Ep 21|Ch.22]], [[tower-of-god/Chương 21-40#Chương 23 — S1 Ep 22|Ch.23]]
+4 chương: [[tower-of-god/Chương 21-40#Chương 22 — S1 Ep 21|Ch.22]], [[tower-of-god/Chương 21-40#Chương 23 — S1 Ep 22|Ch.23]], [[tower-of-god/Chương 581-600#Chương 586 — S3 Ep 168|Ch.586]], [[tower-of-god/Chương 581-600#Chương 592 — S3 Ep 174|Ch.592]]
 %%tu-dong-ket-thuc%%

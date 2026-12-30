@@ -17,5 +17,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[tower-of-god/Chương 181-200#Chương 185 — S2 Ep 105|Ch.185]], [[tower-of-god/Chương 181-200#Chương 186 — S2 Ep 106|Ch.186]], [[tower-of-god/Chương 181-200#Chương 187 — S2 Ep 107|Ch.187]]
+5 chương: [[tower-of-god/Chương 181-200#Chương 185 — S2 Ep 105|Ch.185]], [[tower-of-god/Chương 181-200#Chương 186 — S2 Ep 106|Ch.186]], [[tower-of-god/Chương 181-200#Chương 187 — S2 Ep 107|Ch.187]], [[tower-of-god/Chương 441-460#Chương 445 — S3 Ep 27|Ch.445]], [[tower-of-god/Chương 441-460#Chương 446 — S3 Ep 28|Ch.446]]
 %%tu-dong-ket-thuc%%

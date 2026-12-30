@@ -5,6 +5,10 @@ tags:
   - tower-of-god
 khong-gan-link:
   - "Tin"
+  - "Ai"
+  - "Cha"
+  - "Chung"
+  - "V"
 ---
 
 > [!summary] Tóm tắt nhanh — Cửa vào Tháp · [[tower-of-god/thuat-ngu/Black March|Black March]] · Bài thử [[tower-of-god/dia-danh/Tầng 2|tầng 2]] · [[tower-of-god/thuat-ngu/Trò chơi vương miện|Trò chơi vương miện]]
@@ -1700,7 +1704,7 @@ Dưới sân, [[tower-of-god/nhan-vat/Shibisu|Shibisu]] vẫy tay gọi Anaak xu
 
 [[tower-of-god/nhan-vat/Khun|Khun]] rút dao quát [[tower-of-god/nhan-vat/Anaak|Anaak]] vì đang thi mà dám phá vào phòng đội khác. Cô không thèm nhìn anh, chỉ hỏi [[tower-of-god/nhan-vat/Bam|Bam]] lấy cây kim kia ở đâu. Khun giật mình: sao cô biết đó là [[tower-of-god/thuat-ngu/Black March|Black March]]? Bam còn ngập ngừng thì [[tower-of-god/nhan-vat/Shibisu|Shibisu]] hồng hộc chạy tới, mặt đỏ gay, gào lên rằng cô rời ngai nên cả đội thua rồi. Anh gọi thứ kia là món vũ khí ngớ ngẩn, liền bị cô bóp ngón tay tới thét lên. Cô nói đó là một trong mười ba thanh kiếm [[tower-of-god/thuat-ngu/Mười Ba Tháng|Mười Ba Tháng]] do Ashul Edwaru rèn. Shibisu ngớ người, vì loại vũ khí ấy chỉ được vua Tháp ban cho các con gái, sao cô lại biết. Cô đáp gọn: vì cô là con gái của [[tower-of-god/nhan-vat/Jahad|Jahad]].
 
-Tất cả sững sờ. Cô chỉ vào chiếc móc của mình, đó là [[tower-of-god/thuat-ngu/Green April|Green April]], cùng một bộ với Black March, nên khi ở gần nhau chúng cộng hưởng. Cô đòi Bam giao ra, vì cậu không đủ tư cách giữ. Khun vẫn thấy có gì đó không đúng. Bam ôm chặt thanh kiếm từ chối: [[tower-of-god/nhan-vat/Yuri|Yuri]] cho cậu mượn nên cậu chỉ trả cho chính chị ấy.
+Tất cả sững sờ. Cô chỉ vào chiếc móc của mình, đó là [[tower-of-god/nhan-vat/Green April|Green April]], cùng một bộ với Black March, nên khi ở gần nhau chúng cộng hưởng. Cô đòi Bam giao ra, vì cậu không đủ tư cách giữ. Khun vẫn thấy có gì đó không đúng. Bam ôm chặt thanh kiếm từ chối: [[tower-of-god/nhan-vat/Yuri|Yuri]] cho cậu mượn nên cậu chỉ trả cho chính chị ấy.
 
 Anaak cười khẩy, kích hoạt Green April. Khun ôm cặp, [[tower-of-god/nhan-vat/Rak|Rak]] nắm giáo, Bam nâng kiếm thủ thế. Nhưng cô vừa lao lên thì bị ai đó tóm từ phía sau. Cô ngoái lại, là [[tower-of-god/nhan-vat/Lero Ro|Lero Ro]]. Một tay ông giữ lưỡi móc, bảo cô mới là kẻ không biết thân biết phận, rồi đuổi cô về phòng vì đội cô đã thua. Cô lườm ông một lúc rồi chịu thua, khiến Shibisu ngẩn người vì xưa nay cô có nghe lời ai đâu.
 

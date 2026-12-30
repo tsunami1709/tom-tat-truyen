@@ -19,5 +19,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-3 chương: [[tower-of-god/Chương 61-80#Chương 80 — S2 Ep 0|Ch.80]], [[tower-of-god/Chương 181-200#Chương 193 — S2 Ep 113|Ch.193]], [[tower-of-god/Chương 181-200#Chương 194 — S2 Ep 114|Ch.194]]
+5 chương: [[tower-of-god/Chương 61-80#Chương 80 — S2 Ep 0|Ch.80]], [[tower-of-god/Chương 181-200#Chương 193 — S2 Ep 113|Ch.193]], [[tower-of-god/Chương 181-200#Chương 194 — S2 Ep 114|Ch.194]], [[tower-of-god/Chương 241-260#Chương 252 — S2 Ep 171|Ch.252]], [[tower-of-god/Chương 261-280#Chương 278 — S2 Ep 197|Ch.278]]
 %%tu-dong-ket-thuc%%

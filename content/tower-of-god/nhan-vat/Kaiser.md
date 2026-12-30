@@ -1,0 +1,17 @@
+---
+title: "Kaiser"
+description: "Tóc đen dài ánh xanh, mắt xám xanh, đeo mặt nạ trắng đen viền vàng, váy xanh rêu, áo choàng nâu. Đứng đầu Mười Ông Trùm ga Săn Tên, người nhà Lo Po Bia từng được chọn làm công chúa Jahad. Tên thật là Elaine (chap 301), từ Lễ Hội chap 301 bỏ mặt nạ."
+nhom: "Nhà ga Săn Tên"
+tags:
+  - nhan-vat
+---
+
+> [!abstract] Nhân vật
+> Tóc đen dài ánh xanh, mắt xám xanh, đeo mặt nạ trắng đen viền vàng, váy xanh rêu, áo choàng nâu. Đứng đầu Mười Ông Trùm ga Săn Tên, người nhà Lo Po Bia từng được chọn làm công chúa Jahad. Tên thật là Elaine (chap 301), từ Lễ Hội chap 301 bỏ mặt nạ.
+
+
+## Xuất hiện ở
+
+%%tu-dong-bat-dau%%
+44 chương: [[tower-of-god/Chương 261-280#Chương 279 — S2 Ep 198|Ch.279]], [[tower-of-god/Chương 261-280#Chương 280 — S2 Ep 199|Ch.280]], [[tower-of-god/Chương 281-300#Chương 281 — S2 Ep 200|Ch.281]], [[tower-of-god/Chương 281-300#Chương 282 — S2 Ep 201|Ch.282]], [[tower-of-god/Chương 281-300#Chương 283 — S2 Ep 202|Ch.283]], [[tower-of-god/Chương 281-300#Chương 284 — S2 Ep 203|Ch.284]], [[tower-of-god/Chương 281-300#Chương 285 — S2 Ep 204|Ch.285]], [[tower-of-god/Chương 281-300#Chương 286 — S2 Ep 205|Ch.286]], [[tower-of-god/Chương 281-300#Chương 287 — S2 Ep 206|Ch.287]], [[tower-of-god/Chương 281-300#Chương 288 — S2 Ep 207|Ch.288]], [[tower-of-god/Chương 281-300#Chương 289 — S2 Ep 208|Ch.289]], [[tower-of-god/Chương 281-300#Chương 290 — S2 Ep 209|Ch.290]], [[tower-of-god/Chương 281-300#Chương 291 — S2 Ep 210|Ch.291]], [[tower-of-god/Chương 281-300#Chương 292 — S2 Ep 211|Ch.292]], [[tower-of-god/Chương 281-300#Chương 293 — S2 Ep 212|Ch.293]], [[tower-of-god/Chương 281-300#Chương 294 — S2 Ep 213|Ch.294]], [[tower-of-god/Chương 281-300#Chương 295 — S2 Ep 214|Ch.295]], [[tower-of-god/Chương 281-300#Chương 296 — S2 Ep 215|Ch.296]], [[tower-of-god/Chương 281-300#Chương 297 — S2 Ep 216|Ch.297]], [[tower-of-god/Chương 281-300#Chương 298 — S2 Ep 217|Ch.298]], [[tower-of-god/Chương 281-300#Chương 299 — S2 Ep 218|Ch.299]], [[tower-of-god/Chương 281-300#Chương 300 — S2 Ep 219|Ch.300]], [[tower-of-god/Chương 301-320#Chương 301 — S2 Ep 220|Ch.301]], [[tower-of-god/Chương 301-320#Chương 302 — S2 Ep 221|Ch.302]], [[tower-of-god/Chương 301-320#Chương 303 — S2 Ep 222|Ch.303]], [[tower-of-god/Chương 401-420#Chương 416 — S2 Ep 335|Ch.416]], [[tower-of-god/Chương 401-420#Chương 418 — S2 Ep 337|Ch.418]], [[tower-of-god/Chương 421-440#Chương 421 — S3 Ep 3|Ch.421]], [[tower-of-god/Chương 421-440#Chương 423 — S3 Ep 5|Ch.423]], [[tower-of-god/Chương 421-440#Chương 424 — S3 Ep 6|Ch.424]], [[tower-of-god/Chương 441-460#Chương 456 — S3 Ep 38|Ch.456]], [[tower-of-god/Chương 461-480#Chương 464 — S3 Ep 46|Ch.464]], [[tower-of-god/Chương 461-480#Chương 466 — S3 Ep 48|Ch.466]], [[tower-of-god/Chương 481-500#Chương 491 — S3 Ep 73|Ch.491]], [[tower-of-god/Chương 501-520#Chương 501 — S3 Ep 83|Ch.501]], [[tower-of-god/Chương 501-520#Chương 502 — S3 Ep 84|Ch.502]], [[tower-of-god/Chương 501-520#Chương 504 — S3 Ep 86|Ch.504]], [[tower-of-god/Chương 501-520#Chương 507 — S3 Ep 89|Ch.507]], [[tower-of-god/Chương 501-520#Chương 512 — S3 Ep 94|Ch.512]], [[tower-of-god/Chương 521-540#Chương 526 — S3 Ep 108|Ch.526]], [[tower-of-god/Chương 541-560#Chương 542 — S3 Ep 124|Ch.542]], [[tower-of-god/Chương 541-560#Chương 543 — S3 Ep 125|Ch.543]], [[tower-of-god/Chương 561-580#Chương 578 — S3 Ep 160|Ch.578]], [[tower-of-god/Chương 581-600#Chương 595 — S3 Ep 177|Ch.595]]
+%%tu-dong-ket-thuc%%

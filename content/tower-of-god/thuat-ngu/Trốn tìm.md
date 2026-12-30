@@ -20,5 +20,5 @@ tags:
 ## Xuất hiện ở
 
 %%tu-dong-bat-dau%%
-2 chương: [[tower-of-god/Chương 21-40#Chương 37 — S1 Ep 36|Ch.37]], [[tower-of-god/Chương 41-60#Chương 56 — S1 Ep 55|Ch.56]]
+4 chương: [[tower-of-god/Chương 21-40#Chương 37 — S1 Ep 36|Ch.37]], [[tower-of-god/Chương 41-60#Chương 56 — S1 Ep 55|Ch.56]], [[tower-of-god/Chương 201-220#Chương 213 — S2 Ep 133|Ch.213]], [[tower-of-god/Chương 321-340#Chương 331 — S2 Ep 250|Ch.331]]
 %%tu-dong-ket-thuc%%
